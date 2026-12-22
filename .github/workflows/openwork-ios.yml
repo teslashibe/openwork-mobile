@@ -1,0 +1,37 @@
+name: OpenWork iOS build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: openwork-ios-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    if: github.repository == 'teslashibe/openwork-mobile' && github.ref == 'refs/heads/dev'
+    runs-on: macos-26
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        sdk: [iphoneos, iphonesimulator]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Prepare a private build directory on the hosted Mac
+        run: |
+          mkdir -p "$HOME/bin"
+          install -m 755 .github/openwork/mac-sim-lease "$HOME/bin/mac-sim-lease"
+          python3 ios/scripts/correct-check.py
+          python3 ios/scripts/test-plans.py --check
+      - name: Build and inspect the native app
+        run: ~/bin/mac-sim-lease -- bash .github/openwork/build-ios.sh "${{ matrix.sdk }}"
+      - name: Save the app, dependency versions and simulator evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: openwork-${{ matrix.sdk }}-${{ github.sha }}
+          path: out/
+          retention-days: 7
+          if-no-files-found: warn

@@ -1,0 +1,58 @@
+#!/bin/bash
+set -euo pipefail
+sdk=${1:?expected iphoneos or iphonesimulator}
+case "$sdk" in
+  iphoneos) dest="generic/platform=iOS"; kind=unsigned-device ;;
+  iphonesimulator) dest="platform=iOS Simulator,id=${SIM_UDID:?}"; kind=simulator ;;
+  *) exit 2 ;;
+esac
+out="$PWD/out"
+mkdir -p "$out"
+cd ios
+xcodebuild -version
+xcrun swift --version
+scripts/ensure-project.sh
+common=(-project OpenCode.xcodeproj -scheme OpenCode -destination "$dest" -derivedDataPath "${SIM_DD:?}" -skipMacroValidation)
+# Older Swift versions select the Package@swift-6.1 manifests and use a different
+# issue-reporting package. Resolve once in the disposable workspace, then freeze.
+xcodebuild "${common[@]}" -resolvePackageDependencies
+cp OpenCode.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved "$out/Package.resolved"
+common+=(-disableAutomaticPackageResolution -onlyUsePackageVersionsFromResolvedFile COMPILER_INDEX_STORE_ENABLE=NO)
+xcodebuild "${common[@]}" -quiet -configuration Release CODE_SIGNING_ALLOWED=NO build
+app="$SIM_DD/Build/Products/Release-$sdk/OpenCode.app"
+test -x "$app/OpenCode"
+cmp "$app/OpenCode-Mobile-LICENSE.txt" OpenCode-Mobile-LICENSE.txt
+python3 - "$app" "$sdk" <<'PY'
+from pathlib import Path
+import plistlib,sys
+app=Path(sys.argv[1])
+def info(p): return plistlib.loads((p/'Info.plist').read_bytes())
+p=info(app)
+assert p['CFBundleIdentifier']=='com.makesmores.openwork.mobile'
+assert p['CFBundleDisplayName']=='S’more OpenWork' and p['DTPlatformName']==sys.argv[2]
+assert p['CFBundleShortVersionString']=='0.1.0' and p['CFBundleVersion']=='1'
+assert {info(e)['CFBundleIdentifier'] for e in (app/'PlugIns').glob('*.appex')} == {
+    p['CFBundleIdentifier']+'.'+s for s in ('share','widgets','notifications')
+}
+PY
+if [[ "$sdk" == iphonesimulator ]]; then
+  xcrun simctl boot "$SIM_UDID"
+  xcrun simctl bootstatus "$SIM_UDID" -b
+  xcrun simctl install "$SIM_UDID" "$app"
+  xcrun simctl launch "$SIM_UDID" com.makesmores.openwork.mobile
+  for style in light dark; do
+    xcrun simctl ui "$SIM_UDID" appearance "$style"
+    # Give the first-launch transition time to finish before taking the still.
+    sleep 4
+    xcrun simctl io "$SIM_UDID" screenshot "$out/$style.png"
+  done
+fi
+zip="$out/Smore-OpenWork-0.1.0-ios-$kind.zip"
+ditto -c -k --keepParent "$app" "$zip"
+unzip -tq "$zip"
+if [[ "$sdk" == iphonesimulator ]]; then
+  xcodebuild "${common[@]}" -quiet -configuration Debug ENABLE_TESTABILITY=YES -parallel-testing-enabled NO \
+    -only-testing:OpenCodeTests/PairingLinkNameTests -only-testing:OpenCodeTests/ThemePaletteTests \
+    -only-testing:OpenCodeTests/AppStoreBuildTests -only-testing:OpenCodeTests/BrowserTests \
+    -only-testing:OpenCodeTests/WhatsNewTests test
+fi
