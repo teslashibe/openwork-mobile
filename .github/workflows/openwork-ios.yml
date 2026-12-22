@@ -1,15 +1,21 @@
 name: OpenWork iOS build
 on:
   workflow_dispatch:
+    inputs:
+      host:
+        description: Hosted Mac architecture
+        type: choice
+        options: [arm64, intel]
+        default: arm64
 permissions:
   contents: read
 concurrency:
-  group: openwork-ios-${{ github.ref }}
+  group: openwork-ios-${{ github.ref }}-${{ inputs.host }}
   cancel-in-progress: true
 jobs:
   build:
     if: github.repository == 'teslashibe/openwork-mobile' && github.ref == 'refs/heads/dev'
-    runs-on: macos-26
+    runs-on: ${{ inputs.host == 'intel' && 'macos-26-intel' || 'macos-26' }}
     timeout-minutes: 55
     strategy:
       fail-fast: false
