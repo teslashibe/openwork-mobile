@@ -45,9 +45,18 @@ struct VoicePreviewPlaybackTests {
     #expect(oldPlayer.delegate == nil)
   }
 
-  @Test func cancellingTheWaitStopsThatClip() async throws {
+  @Test func cancellingBeforeTheWaitStartsStopsThatClip() async throws {
     let (player, playback) = try clip()
     let task = Task { try await playback.waitForCompletion() }
+    task.cancel()
+    await #expect(throws: CancellationError.self) { try await task.value }
+    #expect(player.delegate == nil)
+  }
+
+  @Test func cancellingASuspendedWaitStopsThatClip() async throws {
+    let (player, playback) = try clip()
+    // Start on this actor and run up to the continuation's suspension point.
+    let task = Task.immediate { @MainActor in try await playback.waitForCompletion() }
     task.cancel()
     await #expect(throws: CancellationError.self) { try await task.value }
     #expect(player.delegate == nil)
