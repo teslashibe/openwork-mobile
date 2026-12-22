@@ -16,29 +16,29 @@
     <!-- Shortcuts and Ask OpenCode -->
     <string name="system_session_type_name">جلسة</string>
     <string name="system_project_type_name">مشروع</string>
-    <string name="system_intent_open_session_description">يفتح جلسة في OpenCode.</string>
-    <string name="system_intent_new_session_description">يبدأ جلسة جديدة في OpenCode.</string>
+    <string name="system_intent_open_session_description">يفتح جلسة في OpenWork.</string>
+    <string name="system_intent_new_session_description">يبدأ جلسة جديدة في OpenWork.</string>
     <string name="system_intent_start_voice_call_title">بدء مكالمة صوتية</string>
-    <string name="system_intent_start_voice_call_description">يبدأ مكالمة صوتية مع OpenCode في جلسة. من دون تحديد جلسة، تبدأ المكالمة في آخر جلسة عرضتها.</string>
+    <string name="system_intent_start_voice_call_description">يبدأ مكالمة صوتية مع OpenWork في جلسة. من دون تحديد جلسة، تبدأ المكالمة في آخر جلسة عرضتها.</string>
     <string name="system_intent_background_call_title">بدء مكالمة صوتية في الخلفية</string>
-    <string name="system_intent_background_call_description">يبدأ مكالمة صوتية مع OpenCode من دون فتح التطبيق. تظهر المكالمة في شريط الحالة وعلى شاشة القفل.</string>
+    <string name="system_intent_background_call_description">يبدأ مكالمة صوتية مع OpenWork من دون فتح التطبيق. تظهر المكالمة في شريط الحالة وعلى شاشة القفل.</string>
     <string name="system_delivery_type_name">طريقة الإرسال</string>
     <string name="system_delivery_steer">توجيه</string>
     <string name="system_delivery_queue">وضع في قائمة الانتظار</string>
-    <string name="system_ask_title">اسأل OpenCode</string>
-    <string name="system_ask_description">يرسل رسالة إلى جلسة OpenCode من دون فتح التطبيق.</string>
+    <string name="system_ask_title">اسأل OpenWork</string>
+    <string name="system_ask_description">يرسل رسالة إلى جلسة OpenWork من دون فتح التطبيق.</string>
     <string name="system_ask_message_title">رسالة</string>
-    <string name="system_ask_message_placeholder">ماذا تريد أن يفعل OpenCode؟</string>
+    <string name="system_ask_message_placeholder">ماذا تريد أن يفعل OpenWork؟</string>
     <string name="system_ask_session_title">جلسة</string>
     <string name="system_ask_started_new_session">تم بدء جلسة جديدة في %1$s</string>
     <string name="system_ask_queued_for">في قائمة الانتظار لـ «%1$s»</string>
     <string name="system_ask_sent_to">تم الإرسال إلى «%1$s»</string>
     <string name="system_ask_your_session">جلستك</string>
-    <string name="system_ask_no_server">افتح OpenCode واتصل بخادم أولًا.</string>
-    <string name="system_ask_no_project">افتح OpenCode وابدأ جلسة أولًا.</string>
+    <string name="system_ask_no_server">افتح OpenWork واتصل بخادم أولًا.</string>
+    <string name="system_ask_no_project">افتح OpenWork وابدأ جلسة أولًا.</string>
     <string name="system_ask_empty_message">لا يوجد شيء لإرساله.</string>
     <!-- The server's error message follows. -->
-    <string name="system_ask_send_failed">تعذّر الإرسال إلى OpenCode. %1$s</string>
+    <string name="system_ask_send_failed">تعذّر الإرسال إلى OpenWork. %1$s</string>
 
     <!-- Live Updates: voice call -->
     <string name="system_call_muted">مكتومة</string>
@@ -175,11 +175,11 @@
     <string name="system_push_action_reply">رد</string>
     <string name="system_push_action_open">فتح</string>
     <string name="system_push_hint_answer">اكتب إجابتك</string>
-    <string name="system_push_hint_reply">الرد على OpenCode</string>
+    <string name="system_push_hint_reply">الرد على OpenWork</string>
     <string name="system_push_send_failed">تعذر الإرسال. انقر لفتح الجلسة.</string>
 
     <!-- Share sheet: notifications -->
-    <string name="system_share_continue_notification_body">انقر للمتابعة في OpenCode</string>
+    <string name="system_share_continue_notification_body">انقر للمتابعة في OpenWork</string>
 
     <!-- Share sheet -->
     <string name="system_share_your_server">خادمك</string>
@@ -192,7 +192,7 @@
     <string name="system_share_problem_uploads_unsupported">تعذر رفع الملفات إلى %1$s</string>
     <string name="system_share_problem_sign_in">تعذر تسجيل الدخول إلى %1$s</string>
     <string name="system_share_problem_send">تعذر الإرسال إلى %1$s</string>
-    <string name="system_share_problem_no_credentials">افتح OpenCode مرة واحدة للإرسال من هنا</string>
+    <string name="system_share_problem_no_credentials">افتح OpenWork مرة واحدة للإرسال من هنا</string>
     <plurals name="system_share_image_count">
         <item quantity="zero">%d صور</item>
         <item quantity="one">%d صورة</item>
@@ -225,12 +225,12 @@
         <item quantity="many">تعذرت إضافة %d ملفًا</item>
         <item quantity="other">تعذرت إضافة %d ملف</item>
     </plurals>
-    <string name="system_share_save_failed_title">تعذر الحفظ لـ OpenCode</string>
-    <string name="system_share_continue_description">المتابعة في OpenCode</string>
+    <string name="system_share_save_failed_title">تعذر الحفظ لـ OpenWork</string>
+    <string name="system_share_continue_description">المتابعة في OpenWork</string>
     <string name="system_share_no_server_title">اتصل بخادم أولًا</string>
-    <string name="system_share_no_server_message">افتح OpenCode واتصل بحاسوبك، ثم شارك مرة أخرى.</string>
+    <string name="system_share_no_server_message">افتح OpenWork واتصل بحاسوبك، ثم شارك مرة أخرى.</string>
     <string name="system_share_send_later">إرسال لاحقًا</string>
-    <string name="system_share_saved_continue">تم الحفظ. افتح OpenCode للمتابعة</string>
+    <string name="system_share_saved_continue">تم الحفظ. افتح OpenWork للمتابعة</string>
     <string name="system_share_loading_description">جارٍ تحميل العناصر المشتركة</string>
     <string name="system_share_image_description">صورة</string>
     <string name="system_share_image_position_description">الصورة %1$d من %2$d</string>

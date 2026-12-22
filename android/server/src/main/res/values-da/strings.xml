@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Denne server understøtter ikke arkivering. Opdater OpenCode på din computer.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode har ikke tilladelse til at kontakte enheder på dit lokale netværk. Slå Enheder i nærheden til for OpenCode i Indstillinger, og prøv igen.</string>
+    <string name="server_local_network_denied">OpenWork har ikke tilladelse til at kontakte enheder på dit lokale netværk. Slå Enheder i nærheden til for OpenWork i Indstillinger, og prøv igen.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Unavngiven session</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">Kunne ikke indlæse serverdetaljer</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Denne parringskode er udløbet eller allerede brugt. Parringslinks virker kun én gang og udløber hurtigt – forhåndsvisning af links i Beskeder eller Slack kan bruge dem op. Hent en ny kode under Indstillinger › Parring i OpenCode Desktop eller kør `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Denne parringskode er udløbet eller allerede brugt. Parringslinks virker kun én gang og udløber hurtigt – forhåndsvisning af links i Beskeder eller Slack kan bruge dem op. Hent en ny kode under Indstillinger › Parring i OpenWork / OpenCode Desktop eller kør `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Kunne ikke parre, fordi denne server ikke understøtter parringslinks. Opdater OpenCode Desktop eller CLI på din computer, eller indtast serveren manuelt.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

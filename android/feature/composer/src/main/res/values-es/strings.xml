@@ -183,7 +183,7 @@
     <string name="composer_photo_viewer_image_label">Imagen adjunta %1$d de %2$d</string>
     <string name="composer_photo_viewer_image_format">Imagen</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">El acceso al micrófono está desactivado para OpenCode. Actívalo en Ajustes.</string>
+    <string name="composer_dictation_microphone_denied">El acceso al micrófono está desactivado para OpenWork. Actívalo en Ajustes.</string>
     <string name="composer_dictation_locale_unsupported">El dictado aún no está disponible en tu idioma.</string>
     <string name="composer_dictation_audio_unavailable">El dictado no pudo iniciar una sesión de audio.</string>
     <string name="composer_dictation_recognizer_failed">No se pudo transcribir el dictado (error %1$d)</string>
@@ -200,7 +200,7 @@
     <string name="composer_request_reason_description">Motivo</string>
     <string name="composer_request_failed">La solicitud falló</string>
     <!-- Location -->
-    <string name="composer_location_denied">El acceso a la ubicación está desactivado para OpenCode. Actívalo en Ajustes.</string>
+    <string name="composer_location_denied">El acceso a la ubicación está desactivado para OpenWork. Actívalo en Ajustes.</string>
     <string name="composer_location_unavailable">No se pudo encontrar tu ubicación.</string>
     <string name="composer_request_yes">Sí</string>
     <string name="composer_request_no">No</string>

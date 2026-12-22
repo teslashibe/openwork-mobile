@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s සමඟ යුගල කරන්නද?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s වෙත සම්බන්ධ වීමට උත්සාහ කර මුලින්ම ප්‍රතිචාර දෙන ලිපිනයට මාරු වේ.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s සමඟ යුගල වී එයට මාරු වේ.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s සහ %2$s වෙත සම්බන්ධ වීමට උත්සාහ කර මුලින්ම ප්‍රතිචාර දෙන ලිපිනයට මාරු වේ.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s සහ %2$s වෙත සම්බන්ධ වීමට උත්සාහ කර මුලින්ම ප්‍රතිචාර දෙන ලිපිනයට මාරු වේ.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s වෙත සම්බන්ධ වීමට උත්සාහ කර මුලින්ම ප්‍රතිචාර දෙන ලිපිනයට මාරු වේ.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s සමඟ යුගල වී එයට මාරු වේ.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s සහ %2$s වෙත සම්බන්ධ වීමට උත්සාහ කර මුලින්ම ප්‍රතිචාර දෙන ලිපිනයට මාරු වේ.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s සහ %2$s වෙත සම්බන්ධ වීමට උත්සාහ කර මුලින්ම ප්‍රතිචාර දෙන ලිපිනයට මාරු වේ.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s සඳහා සුරැකි පිවිසුම් තොරතුරු ප්‍රතිස්ථාපනය විය හැකියි.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

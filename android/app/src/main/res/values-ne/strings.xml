@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s सँग जोड्ने?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode ले %1$s मा प्रयास गर्नेछ र पहिले जवाफ दिने ठेगानामा सर्नेछ।</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode ले %1$s सँग जोडेर त्यसमा सर्नेछ।</string>
-    <string name="app_pairing_confirm_try_two">OpenCode ले %1$s र %2$s मा प्रयास गर्नेछ र पहिले जवाफ दिने ठेगानामा सर्नेछ।</string>
-    <string name="app_pairing_confirm_try_many">OpenCode ले %1$s र %2$s मा प्रयास गर्नेछ र पहिले जवाफ दिने ठेगानामा सर्नेछ।</string>
+    <string name="app_pairing_confirm_try_one">OpenWork ले %1$s मा प्रयास गर्नेछ र पहिले जवाफ दिने ठेगानामा सर्नेछ।</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork ले %1$s सँग जोडेर त्यसमा सर्नेछ।</string>
+    <string name="app_pairing_confirm_try_two">OpenWork ले %1$s र %2$s मा प्रयास गर्नेछ र पहिले जवाफ दिने ठेगानामा सर्नेछ।</string>
+    <string name="app_pairing_confirm_try_many">OpenWork ले %1$s र %2$s मा प्रयास गर्नेछ र पहिले जवाफ दिने ठेगानामा सर्नेछ।</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s का बचत गरिएका लगइन विवरणहरू बदलिन सक्छन्।</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

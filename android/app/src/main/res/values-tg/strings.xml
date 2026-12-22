@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Бо %1$s ҷуфт мекунед?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s-ро месанҷад ва ба аввалин суроғае, ки ҷавоб медиҳад, мегузарад.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode бо %1$s ҷуфт шуда, ба он мегузарад.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s ва %2$s-ро месанҷад ва ба аввалине, ки ҷавоб медиҳад, мегузарад.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s ва %2$s-ро месанҷад ва ба аввалине, ки ҷавоб медиҳад, мегузарад.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s-ро месанҷад ва ба аввалин суроғае, ки ҷавоб медиҳад, мегузарад.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork бо %1$s ҷуфт шуда, ба он мегузарад.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s ва %2$s-ро месанҷад ва ба аввалине, ки ҷавоб медиҳад, мегузарад.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s ва %2$s-ро месанҷад ва ба аввалине, ки ҷавоб медиҳад, мегузарад.</string>
     <string name="app_pairing_confirm_replaces">%1$s Маълумоти вуруди захирашудаи %2$s метавонад иваз шавад.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

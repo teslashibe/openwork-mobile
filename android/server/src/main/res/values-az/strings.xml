@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Bu server arxivləməni dəstəkləmir. Kompüterinizdə OpenCode-u yeniləyin.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode-un yerli şəbəkənizdəki cihazlara qoşulmasına icazə verilməyib. Tənzimləmələrdə OpenCode üçün Yaxınlıqdakı cihazlar icazəsini aktivləşdirin və yenidən cəhd edin.</string>
+    <string name="server_local_network_denied">OpenWork-un yerli şəbəkənizdəki cihazlara qoşulmasına icazə verilməyib. Tənzimləmələrdə OpenWork üçün Yaxınlıqdakı cihazlar icazəsini aktivləşdirin və yenidən cəhd edin.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Adsız sessiya</string>

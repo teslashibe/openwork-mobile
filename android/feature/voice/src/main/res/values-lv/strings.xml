@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Zvani</string>
-    <string name="voice_notification_channel_description">Notiekošie OpenCode zvani</string>
+    <string name="voice_notification_channel_description">Notiekošie OpenWork zvani</string>
     <string name="voice_notification_connecting">Veido savienojumu…</string>
     <string name="voice_notification_reconnecting">Atjauno savienojumu…</string>
     <string name="voice_notification_call_ended">Zvans beidzies</string>

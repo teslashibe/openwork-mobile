@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Энэ сервер архивлахыг дэмждэггүй. Компьютер дээрх OpenCode-ийг шинэчилнэ үү.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode-д дотоод сүлжээний төхөөрөмжүүдтэй холбогдох зөвшөөрөл алга. Тохиргооноос OpenCode-ийн «Ойролцоох төхөөрөмжүүд» зөвшөөрлийг идэвхжүүлээд дахин оролдоно уу.</string>
+    <string name="server_local_network_denied">OpenWork-д дотоод сүлжээний төхөөрөмжүүдтэй холбогдох зөвшөөрөл алга. Тохиргооноос OpenWork-ийн «Ойролцоох төхөөрөмжүүд» зөвшөөрлийг идэвхжүүлээд дахин оролдоно уу.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Гарчиггүй сесс</string>

@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">བོད་བརྡ་ཚུ།</string>
-    <string name="voice_notification_channel_description">འཕྲོ་མཐུད་ཡོད་པའི་ OpenCode བོད་བརྡ་ཚུ།</string>
+    <string name="voice_notification_channel_description">འཕྲོ་མཐུད་ཡོད་པའི་ OpenWork བོད་བརྡ་ཚུ།</string>
     <string name="voice_notification_connecting">མཐུད་དོ…</string>
     <string name="voice_notification_reconnecting">ལོག་མཐུད་དོ…</string>
     <string name="voice_notification_call_ended">བོད་བརྡ་མཇུག་བསྡུ་ཡོདཔ།</string>

@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">與 %1$s 配對？</string>
-    <string name="app_pairing_confirm_try_one">OpenCode 會嘗試連線至 %1$s，並切換至最先回應的位址。</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode 會與 %1$s 配對並切換至該伺服器。</string>
-    <string name="app_pairing_confirm_try_two">OpenCode 會嘗試連線至 %1$s 和 %2$s，並切換至最先回應的位址。</string>
-    <string name="app_pairing_confirm_try_many">OpenCode 會嘗試連線至 %1$s 及 %2$s，並切換至最先回應的位址。</string>
+    <string name="app_pairing_confirm_try_one">OpenWork 會嘗試連線至 %1$s，並切換至最先回應的位址。</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork 會與 %1$s 配對並切換至該伺服器。</string>
+    <string name="app_pairing_confirm_try_two">OpenWork 會嘗試連線至 %1$s 和 %2$s，並切換至最先回應的位址。</string>
+    <string name="app_pairing_confirm_try_many">OpenWork 會嘗試連線至 %1$s 及 %2$s，並切換至最先回應的位址。</string>
     <string name="app_pairing_confirm_replaces">%1$s 已儲存的 %2$s 認證資訊可能會被取代。</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

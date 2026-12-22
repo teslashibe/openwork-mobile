@@ -58,7 +58,7 @@
     <string name="settings_notifications_level_all">Everything</string>
     <string name="settings_notifications_level_attention">Only When It Needs Me</string>
     <string name="settings_notifications_off_footer">Get a notification when a session finishes, asks a question or needs permission.</string>
-    <string name="settings_notifications_blocked_footer">Notifications are turned off for OpenCode in Android settings.</string>
+    <string name="settings_notifications_blocked_footer">Notifications are turned off for OpenWork in Android settings.</string>
     <string name="settings_notifications_unsupported_footer">This server doesn’t support notifications. Update OpenCode on your computer.</string>
     <string name="settings_notifications_open_android_settings">Open Android Settings</string>
 
@@ -129,7 +129,7 @@
     <string name="settings_connections_connect_title">Connect %1$s</string>
     <string name="settings_connections_methods_description">Choose how to connect %1$s.</string>
     <string name="settings_connections_environment_only">%1$s is set up with environment variables on %2$s. There is nothing to connect from this %3$s.</string>
-    <string name="settings_connections_key_description">Enter your %1$s API key to use %1$s models in OpenCode.</string>
+    <string name="settings_connections_key_description">Enter your %1$s API key to use %1$s models in OpenWork.</string>
     <string name="settings_connections_key_label">%1$s API key</string>
     <string name="settings_connections_continue">Continue</string>
     <string name="settings_connections_skip">Skip</string>
@@ -328,5 +328,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Your clipboard doesn’t have a pairing link. Copy the link that opencode pair prints, then try again.</string>
     <string name="settings_pairing_point_camera">Point your camera at the QR code</string>
     <string name="settings_pairing_paste_link">Paste Pairing Link</string>
-    <string name="settings_pairing_computer_hint">On your computer, open OpenCode’s Settings → Pairing, or run %1$s in a terminal.</string>
+    <string name="settings_pairing_computer_hint">On your computer, open Settings → Pairing in OpenWork or OpenCode, or run %1$s in a terminal.</string>
 </resources>

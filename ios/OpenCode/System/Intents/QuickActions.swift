@@ -10,9 +10,9 @@ nonisolated struct SystemQuickAction: Equatable, Sendable {
   static let staticCount = 1
 
   enum Kind: String, Sendable {
-    case newSession = "ai.opencode.mobilecode.new-session"
-    case startCall = "ai.opencode.mobilecode.start-call"
-    case openSession = "ai.opencode.mobilecode.open-session"
+    case newSession = "com.makesmores.openwork.mobile.new-session"
+    case startCall = "com.makesmores.openwork.mobile.start-call"
+    case openSession = "com.makesmores.openwork.mobile.open-session"
   }
 
   var kind: Kind

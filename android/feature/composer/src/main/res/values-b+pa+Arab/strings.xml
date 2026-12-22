@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">تصویر منسلکہ %2$d وچوں %1$d</string>
     <string name="composer_photo_viewer_image_format">تصویر</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode لئی مائیکروفون دی رسائی بند اے۔ ایس نوں ترتیبات وچ چالو کرو۔</string>
+    <string name="composer_dictation_microphone_denied">OpenWork لئی مائیکروفون دی رسائی بند اے۔ ایس نوں ترتیبات وچ چالو کرو۔</string>
     <string name="composer_dictation_locale_unsupported">تہاڈی بولی لئی ڈکٹیشن ہلے دستیاب نئیں اے۔</string>
     <string name="composer_dictation_audio_unavailable">ڈکٹیشن آڈیو سیشن شروع نئیں کر سکیا۔</string>
     <string name="composer_dictation_recognizer_failed">ڈکٹیشن نوں لکھت وچ نئیں بدلیا جا سکیا (غلطی %1$d)</string>
@@ -196,7 +196,7 @@
     <string name="composer_request_reason_description">وجہ</string>
     <string name="composer_request_failed">درخواست ناکام ہو گئی</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode لئی مقام دی رسائی بند اے۔ ایس نوں ترتیبات وچ چالو کرو۔</string>
+    <string name="composer_location_denied">OpenWork لئی مقام دی رسائی بند اے۔ ایس نوں ترتیبات وچ چالو کرو۔</string>
     <string name="composer_location_unavailable">تہاڈا مقام نئیں لبھ سکیا۔</string>
     <string name="composer_request_yes">ہاں</string>
     <string name="composer_request_no">نئیں</string>

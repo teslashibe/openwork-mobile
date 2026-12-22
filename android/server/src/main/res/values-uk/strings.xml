@@ -80,7 +80,7 @@
     <string name="server_error_archiving_unsupported">Цей сервер не підтримує архівування. Оновіть OpenCode на комп’ютері.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode не має дозволу на доступ до пристроїв у локальній мережі. У налаштуваннях увімкніть для OpenCode дозвіл «Пристрої поблизу» й повторіть спробу.</string>
+    <string name="server_local_network_denied">OpenWork не має дозволу на доступ до пристроїв у локальній мережі. У налаштуваннях увімкніть для OpenWork дозвіл «Пристрої поблизу» й повторіть спробу.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Сесія без назви</string>
@@ -125,7 +125,7 @@
     <string name="server_error_load_server_details">Не вдалося завантажити дані сервера</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Термін дії цього коду сполучення минув, або його вже використано. Посилання для сполучення одноразові й швидко втрачають чинність — попередній перегляд у «Повідомленнях» чи Slack може їх використати. Отримайте новий код у розділі «Налаштування › Сполучення» в OpenCode Desktop або виконайте `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Термін дії цього коду сполучення минув, або його вже використано. Посилання для сполучення одноразові й швидко втрачають чинність — попередній перегляд у «Повідомленнях» чи Slack може їх використати. Отримайте новий код у розділі «Налаштування › Сполучення» в OpenWork / OpenCode Desktop або виконайте `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Не вдалося сполучити: цей сервер не підтримує посилання для сполучення. Оновіть OpenCode Desktop чи CLI на комп’ютері або додайте сервер вручну.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

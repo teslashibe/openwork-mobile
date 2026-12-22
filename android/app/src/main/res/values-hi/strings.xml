@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s से पेयर करें?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s से कनेक्ट करने की कोशिश करेगा और सबसे पहले जवाब देने वाले पते पर स्विच करेगा।</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s से पेयर होकर उस पर स्विच करेगा।</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s और %2$s से कनेक्ट करने की कोशिश करेगा और सबसे पहले जवाब देने वाले पते पर स्विच करेगा।</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s और %2$s से कनेक्ट करने की कोशिश करेगा और सबसे पहले जवाब देने वाले पते पर स्विच करेगा।</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s से कनेक्ट करने की कोशिश करेगा और सबसे पहले जवाब देने वाले पते पर स्विच करेगा।</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s से पेयर होकर उस पर स्विच करेगा।</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s और %2$s से कनेक्ट करने की कोशिश करेगा और सबसे पहले जवाब देने वाले पते पर स्विच करेगा।</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s और %2$s से कनेक्ट करने की कोशिश करेगा और सबसे पहले जवाब देने वाले पते पर स्विच करेगा।</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s के लिए सहेजी गई लॉगिन जानकारी बदली जा सकती है।</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

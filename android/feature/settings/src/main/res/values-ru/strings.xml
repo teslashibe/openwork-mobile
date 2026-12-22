@@ -58,7 +58,7 @@
     <string name="settings_notifications_level_all">Всё</string>
     <string name="settings_notifications_level_attention">Только когда требуется внимание</string>
     <string name="settings_notifications_off_footer">Получайте уведомления, когда сессия завершится, задаст вопрос или запросит разрешение.</string>
-    <string name="settings_notifications_blocked_footer">Уведомления для OpenCode отключены в настройках Android.</string>
+    <string name="settings_notifications_blocked_footer">Уведомления для OpenWork отключены в настройках Android.</string>
     <string name="settings_notifications_unsupported_footer">Этот сервер не поддерживает уведомления. Обновите OpenCode на компьютере.</string>
     <string name="settings_notifications_open_android_settings">Открыть настройки Android</string>
 
@@ -132,7 +132,7 @@
     <string name="settings_connections_connect_title">Подключить %1$s</string>
     <string name="settings_connections_methods_description">Выберите способ подключения %1$s.</string>
     <string name="settings_connections_environment_only">%1$s настроен через переменные среды на %2$s. Ничего подключать через этот %3$s не нужно.</string>
-    <string name="settings_connections_key_description">Введите ключ API %1$s, чтобы использовать модели %1$s в OpenCode.</string>
+    <string name="settings_connections_key_description">Введите ключ API %1$s, чтобы использовать модели %1$s в OpenWork.</string>
     <string name="settings_connections_key_label">Ключ API %1$s</string>
     <string name="settings_connections_continue">Продолжить</string>
     <string name="settings_connections_skip">Пропустить</string>
@@ -328,5 +328,5 @@
     <string name="settings_pairing_nothing_to_paste_message">В буфере обмена нет ссылки для сопряжения. Скопируйте ссылку, которую выводит opencode pair, и попробуйте снова.</string>
     <string name="settings_pairing_point_camera">Наведите камеру на QR-код</string>
     <string name="settings_pairing_paste_link">Вставить ссылку сопряжения</string>
-    <string name="settings_pairing_computer_hint">На компьютере откройте настройки OpenCode → Сопряжение или выполните %1$s в терминале.</string>
+    <string name="settings_pairing_computer_hint">На компьютере откройте настройки OpenWork / OpenCode → Сопряжение или выполните %1$s в терминале.</string>
 </resources>

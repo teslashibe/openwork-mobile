@@ -5,6 +5,21 @@ import Testing
 /// A pairing QR payload or deep link's optional `name` names the server it pairs.
 struct PairingLinkNameTests {
   @Test
+  func sharedLANAddressesDoNotTransferSettingsAcrossComputers() {
+    let original = OpenCodeServer(url: "http://192.168.1.2:4096", username: "opencode", password: "old",
+                                  alternateURLs: ["https://a.example"], name: "Work", headers: [.init(name: "X-Workspace", value: "A")])
+    var paired = OpenCodeServer(url: original.url, username: original.username, password: "new", alternateURLs: ["https://b.example"])
+    #expect(!paired.supersedes(original))
+    #expect(paired.keepingLocalSettings(of: [original]) == paired)
+    paired.url = "https://a.example"
+    paired.alternateURLs = [original.url]
+    #expect(paired.supersedes(original))
+    #expect(paired.keepingLocalSettings(of: [original]).headers == original.headers)
+    paired.username = "someone-else"
+    #expect(!paired.supersedes(original))
+  }
+
+  @Test
   func theQRPayloadAndDeepLinkCarryAName() throws {
     let qr = try #require(OpenCodePairingLink.decode(#"{"code":"abc","urls":["https://box.example"],"name":" Anomaly Box "}"#))
     #expect(qr.name == "Anomaly Box")
@@ -24,7 +39,7 @@ struct PairingLinkNameTests {
   func withoutANameNothingChanges(text: String) throws {
     let link = try #require(OpenCodePairingLink.decode(text))
     #expect(link == OpenCodePairingLink(origin: "https://box.example", code: "abc"))
-    #expect(link.deepLinkURL?.absoluteString == "opencode-ios://pair?code=abc&url=https://box.example")
+    #expect(link.deepLinkURL?.absoluteString == "openwork://pair?code=abc&url=https://box.example")
   }
 
   @Test(arguments: [

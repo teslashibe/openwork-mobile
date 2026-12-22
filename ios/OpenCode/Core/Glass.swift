@@ -19,6 +19,7 @@ extension View {
   /// from drifting away from the platform's interaction and accessibility states.
   func openCodePrimaryButton() -> some View {
     buttonStyle(.glassProminent)
+      .tint(ThemePalette.accent)
       .controlSize(.large)
   }
 

@@ -10,15 +10,12 @@ import ai.opencode.server.retry.NetworkRetry
 import ai.opencode.server.retry.RequestIdempotency
 import ai.opencode.server.retry.RetryPolicy
 import ai.opencode.server.retry.TransportFailure
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import okhttp3.MediaType.Companion.toMediaType
-import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
 import okhttp3.RequestBody.Companion.toRequestBody
@@ -29,14 +26,12 @@ import java.time.temporal.ChronoUnit
 import java.util.Base64
 import java.util.Locale
 import java.util.UUID
-import java.util.concurrent.TimeUnit
 
 /**
- * With Developer Mode on, finished voice calls and problem reports go to the log server under this
- * phone's random owner key. Anyone with [webURL] can view them; they expire after 30 days.
+ * OpenWork has no diagnostic upload service. Local reports and transport fixtures remain available.
  */
 object DeveloperModeUploads {
-    const val BASE = "https://opencode-voice-logs.anomalyco.workers.dev"
+    const val BASE = "https://diagnostics.invalid"
 
     /** This phone's owner key, made once (32 random bytes, hex). Never log it. Call from a reducer or effect. */
     fun owner(): String {
@@ -54,12 +49,10 @@ object DeveloperModeUploads {
     /** One trace's page. Carries the owner key: never log it. */
     fun traceURL(id: UUID): String = "${webURL()}/t/${id.toString().uppercase(Locale.ROOT)}"
 
-    private val client by lazy { OkHttpClient.Builder().callTimeout(30, TimeUnit.SECONDS).build() }
-
     /**
      * Uploads a problem report (`PUT v1/traces/<owner>/<id>`, 201 expected) under the send retry
      * policy. [perform] stands in for the HTTP call, throwing an [IOException] for a transport
-     * failure; null sends it.
+     * failure; without a transport the report stays local.
      */
     suspend fun upload(bundle: ProblemReportBundle, perform: (suspend (Request) -> Response)? = null): Boolean {
         val body = traceBody(bundle).toString().toByteArray()
@@ -98,13 +91,14 @@ object DeveloperModeUploads {
         policy: RetryPolicy,
         perform: (suspend (Request) -> Response)? = null,
     ): Boolean {
+        if (perform == null) return false
         val owner = owner()
         val url = "$BASE/$path/$owner/${id.toString().uppercase(Locale.ROOT)}"
         return try {
             NetworkRetry.run(NetworkRetry.currentPolicy(policy), idempotency = RequestIdempotency.Idempotent, label = "PUT /$path") {
                 val request = Request.Builder().url(url).put(body.toRequestBody("application/json".toMediaType())).build()
                 val (status, retryAfter) = try {
-                    val response = perform?.invoke(request) ?: withContext(Dispatchers.IO) { client.newCall(request).execute() }
+                    val response = perform(request)
                     response.use { it.code to it.header("Retry-After") }
                 } catch (error: IOException) {
                     val transport = TransportFailure.of(error)

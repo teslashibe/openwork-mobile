@@ -82,7 +82,7 @@ data class ResonancePalette(
             val lift = increasedContrast
             if (dark) {
                 return ResonancePalette(
-                    canvas = Color.Black,
+                    canvas = Color(0xFF080808),
                     fg = Color(0xFFF7F7F8),
                     fg2 = Color(235, 235, 245).copy(alpha = if (lift) 0.8f else 0.62f),
                     fg3 = Color(235, 235, 245).copy(alpha = if (lift) 0.6f else 0.34f),
@@ -91,9 +91,9 @@ data class ResonancePalette(
                     track = Color(118, 118, 128).copy(alpha = 0.22f),
                     thumb = Color.White.copy(alpha = 0.15f),
                     well = Color.White.copy(alpha = 0.045f),
-                    ctaBackground = Color.White,
-                    ctaForeground = Color(0xFF0A0A0C),
-                    sheet = Color(0xFF1C1C1E),
+                    ctaBackground = Color(0xFFFF6A2B),
+                    ctaForeground = Color(0xFF161616),
+                    sheet = Color(0xFF161616),
                     group = Color(118, 118, 128).copy(alpha = 0.18f),
                     scrim = Color.Black.copy(alpha = 0.5f),
                     glass = Color(38, 38, 41).copy(alpha = 0.78f),
@@ -102,7 +102,7 @@ data class ResonancePalette(
                 )
             }
             return ResonancePalette(
-                canvas = Color(0xFFF6F6F4),
+                canvas = Color(0xFFFBFAF6),
                 fg = Color(0xFF111113),
                 fg2 = Color(17, 17, 19).copy(alpha = if (lift) 0.8f else 0.62f),
                 fg3 = Color(17, 17, 19).copy(alpha = if (lift) 0.6f else 0.38f),
@@ -111,9 +111,9 @@ data class ResonancePalette(
                 track = Color(118, 118, 128).copy(alpha = 0.14f),
                 thumb = Color.White,
                 well = Color.Black.copy(alpha = 0.035f),
-                ctaBackground = Color(0xFF111113),
-                ctaForeground = Color.White,
-                sheet = Color(0xFFF2F2F4),
+                ctaBackground = Color(0xFFFF6A2B),
+                ctaForeground = Color(0xFF161616),
+                sheet = Color(0xFFF5F4EE),
                 group = Color.White,
                 scrim = Color.Black.copy(alpha = 0.22f),
                 glass = Color(250, 250, 250).copy(alpha = 0.8f),

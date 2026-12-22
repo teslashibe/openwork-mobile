@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Savienot pārī ar %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode izmēģinās %1$s un pārslēgsies uz pirmo adresi, kas atbildēs.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode izveidos pāri ar %1$s un pārslēgsies uz to.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode izmēģinās %1$s un %2$s un pārslēgsies uz pirmo adresi, kas atbildēs.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode izmēģinās %1$s un %2$s un pārslēgsies uz pirmo adresi, kas atbildēs.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork izmēģinās %1$s un pārslēgsies uz pirmo adresi, kas atbildēs.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork izveidos pāri ar %1$s un pārslēgsies uz to.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork izmēģinās %1$s un %2$s un pārslēgsies uz pirmo adresi, kas atbildēs.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork izmēģinās %1$s un %2$s un pārslēgsies uz pirmo adresi, kas atbildēs.</string>
     <string name="app_pairing_confirm_replaces">%1$s Var tikt aizstāti saglabātie piekļuves dati serverim %2$s.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

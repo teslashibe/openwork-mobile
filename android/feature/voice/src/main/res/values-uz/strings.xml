@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Qo‘ng‘iroqlar</string>
-    <string name="voice_notification_channel_description">Davom etayotgan OpenCode qo‘ng‘iroqlari</string>
+    <string name="voice_notification_channel_description">Davom etayotgan OpenWork qo‘ng‘iroqlari</string>
     <string name="voice_notification_connecting">Ulanmoqda…</string>
     <string name="voice_notification_reconnecting">Qayta ulanmoqda…</string>
     <string name="voice_notification_call_ended">Qo‘ng‘iroq tugadi</string>

@@ -177,7 +177,7 @@
     <string name="composer_photo_viewer_image_label">Hình ảnh đính kèm %1$d trên %2$d</string>
     <string name="composer_photo_viewer_image_format">Hình ảnh</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Quyền truy cập micrô của OpenCode đang tắt. Hãy bật trong cài đặt.</string>
+    <string name="composer_dictation_microphone_denied">Quyền truy cập micrô của OpenWork đang tắt. Hãy bật trong cài đặt.</string>
     <string name="composer_dictation_locale_unsupported">Chưa hỗ trợ nhập bằng giọng nói cho ngôn ngữ của bạn.</string>
     <string name="composer_dictation_audio_unavailable">Không thể bắt đầu phiên âm thanh để nhập bằng giọng nói.</string>
     <string name="composer_dictation_recognizer_failed">Không thể chuyển giọng nói thành văn bản (lỗi %1$d)</string>
@@ -194,7 +194,7 @@
     <string name="composer_request_reason_description">Lý do</string>
     <string name="composer_request_failed">Không thực hiện được yêu cầu</string>
     <!-- Location -->
-    <string name="composer_location_denied">Quyền truy cập vị trí của OpenCode đang tắt. Hãy bật trong cài đặt.</string>
+    <string name="composer_location_denied">Quyền truy cập vị trí của OpenWork đang tắt. Hãy bật trong cài đặt.</string>
     <string name="composer_location_unavailable">Không thể tìm vị trí của bạn.</string>
     <string name="composer_request_yes">Có</string>
     <string name="composer_request_no">Không</string>

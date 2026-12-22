@@ -515,13 +515,33 @@ class OpenCodeClientDecodingTests {
     fun forgettingModelCatalogsDropsOnlyThatServersCatalogs() {
         val cache = OpenCodeReadCache()
         val catalog = OpenCodeModelCatalog(listOf(OpenCodeModel(modelID = "m", providerID = "p", name = "M")), defaultModel = null)
-        cache.storeModelCatalog(catalog, "srv|")
-        cache.storeModelCatalog(catalog, "srv|/work/repo")
-        cache.storeModelCatalog(catalog, "other|/work/repo")
+        val generation = cache.catalogGeneration("srv")
+        cache.storeModelCatalog(catalog, "srv|", "srv", generation)
+        cache.storeModelCatalog(catalog, "srv|/work/repo", "srv", generation)
+        cache.storeModelCatalog(catalog, "other|/work/repo", "other", cache.catalogGeneration("other"))
         cache.forgetModelCatalogs("srv")
+        cache.storeModelCatalog(catalog, "srv|", "srv", generation)
         assertNull(cache.modelCatalog("srv|"))
         assertNull(cache.modelCatalog("srv|/work/repo"))
         assertEquals(catalog, cache.modelCatalog("other|/work/repo"))
+    }
+
+    @Test
+    fun changingOneComputersVersionRejectsStaleReadsAndPreservesTheOther() {
+        val cache = OpenCodeReadCache()
+        val catalog = OpenCodeModelCatalog(listOf(OpenCodeModel(modelID = "m", providerID = "p", name = "M")), defaultModel = null)
+        cache.storeServerVersion("2.5.0", "laptop")
+        cache.storeServerVersion("2.6.6", "desktop")
+        val first = cache.catalogGeneration("laptop")
+        cache.storeModelCatalog(catalog, "laptop|/work", "laptop", first)
+        cache.storeModelCatalog(catalog, "desktop|/work", "desktop", cache.catalogGeneration("desktop"))
+        cache.storeServerVersion("2.6.7", "laptop")
+        cache.storeModelCatalog(catalog, "laptop|/work", "laptop", first)
+        assertNull(cache.modelCatalog("laptop|/work"))
+        assertEquals("2.6.6", cache.serverVersion("desktop"))
+        assertEquals(catalog, cache.modelCatalog("desktop|/work"))
+        cache.storeModelCatalog(catalog, "laptop|/work", "laptop", cache.catalogGeneration("laptop"))
+        assertEquals(catalog, cache.modelCatalog("laptop|/work"))
     }
 
     @Test

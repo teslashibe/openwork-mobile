@@ -35,11 +35,11 @@ object ShareConversation {
      * where to go. `SystemAction.fromUrl` doesn't know the host, so it routes nowhere and only
      * the share is delivered.
      */
-    const val CONTINUE_URL = "opencode://share"
+    const val CONTINUE_URL = "openwork://share"
 
     fun isContinueURL(url: String): Boolean {
         val uri = runCatching { java.net.URI(url) }.getOrNull() ?: return false
-        return uri.scheme?.lowercase() == "opencode" && uri.host?.lowercase() == "share"
+        return uri.scheme?.lowercase() == "openwork" && uri.host?.lowercase() == "share"
     }
 
     /** The extras key of a share sheet's notification: tapping it opens the session it sent to. */

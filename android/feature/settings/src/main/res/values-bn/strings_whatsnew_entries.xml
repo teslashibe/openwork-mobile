@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">অ্যাপ অ্যাকশন ও শর্টকাট</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant-এর অ্যাপ অ্যাকশন, অ্যাপ শর্টকাট বা দ্রুত সেটিংস থেকে কল বা সেশন শুরু করুন, কিংবা বার্তা পাঠান।</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">সাম্প্রতিক সেশন দেখতে অ্যাপের আইকন চেপে ধরুন।</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">বলুন “Hey Google, OpenCode-এ একটি ভয়েস কল শুরু করো”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">বলুন “Hey Google, OpenWork-এ একটি ভয়েস কল শুরু করো”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">অবস্থার গোলক</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">শেয়ার প্যানেল থেকেই পাঠান</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenCode-এ যেকোনো কিছু শেয়ার করে সেশন বেছে নিন, বার্তা যোগ করুন, আর অ্যাপ না খুলেই পাঠান।</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenWork-এ যেকোনো কিছু শেয়ার করে সেশন বেছে নিন, বার্তা যোগ করুন, আর অ্যাপ না খুলেই পাঠান।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">সাম্প্রতিক সেশনগুলো শেয়ার প্যানেলের ওপরের সারিতে দেখা যায়।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON ফাইল ও রপ্তানি করা তথ্য ফাইল হিসেবে যুক্ত হয়, নাম অপরিবর্তিত থাকে।</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">‘OpenCode-এ চালিয়ে যান’ চাপলে সেশন খুলবে, আর শেয়ার করা বিষয়টি বার্তার ঘরে থাকবে।</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">‘OpenWork-এ চালিয়ে যান’ চাপলে সেশন খুলবে, আর শেয়ার করা বিষয়টি বার্তার ঘরে থাকবে।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">পাঠানো না গেলে ‘পরে পাঠান’ বেছে নিন। পরের বার অ্যাপ খুললে তা পাঠানো হবে।</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenCode-এ একটি স্ক্রিনশট শেয়ার করুন, প্রশ্ন লিখুন, তারপর ‘পাঠান’ চাপুন</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenWork-এ একটি স্ক্রিনশট শেয়ার করুন, প্রশ্ন লিখুন, তারপর ‘পাঠান’ চাপুন</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ড্রয়ারের সঙ্গে সরে কীবোর্ড</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">কল শুরু করুন দিয়ে বেছে নেওয়া বা নতুন সেশনে কল করা যায়। বদলে না দিলে এটি আপনার শেষ দেখা সেশনে কল করে।</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">পিন করা ও সাম্প্রতিক সেশন থেকে বেছে নিন; টাইলে সেশনের বর্তমান শিরোনাম দেখা যায়।</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">টাইল শুধু অ্যাপ খোলে: আপনি কথা না বলা বা না লেখা পর্যন্ত কিছুই পাঠানো হয় না।</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">দ্রুত সেটিংস খুলুন, সম্পাদনা করুন-এ ট্যাপ করুন, আর OpenCode-এর সেশন খুলুন টাইলটি টেনে জায়গামতো রাখুন</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">দ্রুত সেটিংস খুলুন, সম্পাদনা করুন-এ ট্যাপ করুন, আর OpenWork-এর সেশন খুলুন টাইলটি টেনে জায়গামতো রাখুন</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">সেটিংস আর কিবোর্ডে ঢাকা পড়বে না</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">খোলার সময় ফুটে ওঠা</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">অ্যাপ নতুন করে চালু হলে OpenCode চিহ্নটি সংকুচিত হয়ে আপনার সেশনে প্রস্ফুটিত হয়।</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">অ্যাপ নতুন করে চালু হলে OpenWork চিহ্নটি সংকুচিত হয়ে আপনার সেশনে প্রস্ফুটিত হয়।</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">টেনে সেশন পিন করুন</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">সাদামাটা শুরু</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode একটি সাদামাটা পর্দায় খোলে এবং সেশন প্রস্তুত হলেই সরাসরি সেটি দেখায়, কোনো লোডিং অ্যানিমেশন ছাড়াই।</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork একটি সাদামাটা পর্দায় খোলে এবং সেশন প্রস্তুত হলেই সরাসরি সেটি দেখায়, কোনো লোডিং অ্যানিমেশন ছাড়াই।</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">কলের আরও কোমল শব্দ</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">আরও স্থিতিশীল সার্ভার সংযোগ</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode সার্ভারের সব ঠিকানায় একসঙ্গে চেষ্টা করে, যেটি আগে সাড়া দেয় সেটি ব্যবহার করে। তাই বাড়ি থেকে বেরোলে VPN বন্ধ করে আবার চালু না করেই সংযোগ ফিরে আসে।</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork সার্ভারের সব ঠিকানায় একসঙ্গে চেষ্টা করে, যেটি আগে সাড়া দেয় সেটি ব্যবহার করে। তাই বাড়ি থেকে বেরোলে VPN বন্ধ করে আবার চালু না করেই সংযোগ ফিরে আসে।</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">বাড়ির নেটওয়ার্কে কাজ করা ঠিকানাটি এখন আর অন্য সব জায়গায় আগে চেষ্টা করা হয় না।</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">সংযোগ সাময়িকভাবে বিচ্ছিন্ন হলে, আপনার %1$s আনলক করলে বা কুইক সেটিংস নিচে টানলে আর হঠাৎ ব্যানার দেখাবে না। কয়েক সেকেন্ড পর ‘আবার সংযোগ করা হচ্ছে’ এবং প্রায় ১২ সেকেন্ড পর ‘অফলাইন’ দেখাবে, অথবা আপনার %1$s-এ নেটওয়ার্ক না থাকলে ৪ সেকেন্ড পর।</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale দিয়ে পেয়ার করা সার্ভারে সেশন খোলা রেখে Wi-Fi বন্ধ করুন, তারপরও কাজ চালিয়ে যান</string>

@@ -729,7 +729,7 @@ Working, Speaking, Both Speaking and Needs Your Input, silently.
   ([system-integrations.md](system-integrations.md#client-tools-and-share-screen-with-agents-experimental)),
   to put an Uber ride, a boarding pass or a lounge pass on the phone.
 - Only https links with a host and app links: `http`, `javascript`, `file`, `data`,
-  `tel`, `sms`, `facetime`, `mailto`, `shortcuts`, OpenCode’s own and the rest of
+  `tel`, `sms`, `facetime`, `mailto`, `shortcuts`, `openwork`, `opencode`, `opencode-ios` and the rest of
   `VoiceOpenLinkFeature.refusedSchemes` are refused at once, without a card, and so is every
   store or install link (`itms…`, `BrowserLinkPolicy.isInstallLink`), which no path in the
   app opens (App Review 2.5.2 rejected 1.0 (718) for the scheme’s name in the binary).

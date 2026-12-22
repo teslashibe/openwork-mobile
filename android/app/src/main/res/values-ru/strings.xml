@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Создать пару с %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode проверит %1$s и переключится на первый ответивший адрес.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode создаст пару с %1$s и переключится на него.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork проверит %1$s и переключится на первый ответивший адрес.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork создаст пару с %1$s и переключится на него.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
     <string name="app_pairing_confirm_replaces">%1$s Сохранённые учётные данные для %2$s могут быть заменены.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Подключено к %1$s</string>
-    <string name="app_pairing_invalid_code">Это не код сопряжения OpenCode. Откройте Настройки › Сопряжение в OpenCode Desktop или выполните opencode pair --remote, затем отсканируйте QR-код или вставьте ссылку.</string>
+    <string name="app_pairing_invalid_code">Это не код сопряжения OpenCode. Откройте Настройки › Сопряжение в OpenWork / OpenCode Desktop или выполните opencode pair --remote, затем отсканируйте QR-код или вставьте ссылку.</string>
     <string name="app_pairing_unusable_address">Не удалось использовать «%1$s» из этого кода сопряжения: адрес %2$s.</string>
-    <string name="app_pairing_loopback">Сервер слушает только localhost, поэтому этот %1$s не может к нему подключиться. Откройте Настройки › Сопряжение в OpenCode Desktop или выполните opencode pair --remote, чтобы подключаться из любой сети.</string>
+    <string name="app_pairing_loopback">Сервер слушает только localhost, поэтому этот %1$s не может к нему подключиться. Откройте Настройки › Сопряжение в OpenWork / OpenCode Desktop или выполните opencode pair --remote, чтобы подключаться из любой сети.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Сервер, на который вы отправили данные, больше не сохранён на этом устройстве. Подключитесь к нему снова и повторите отправку.</string>

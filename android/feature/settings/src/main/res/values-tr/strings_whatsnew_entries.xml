@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Uygulama işlemleri ve kısayollar</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Asistan\'ın uygulama işlemleri, uygulama kısayolları veya Hızlı Ayarlar üzerinden arama ya da oturum başlatın veya mesaj gönderin.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Son oturumlarınızı görmek için uygulama simgesini basılı tutun.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenCode\'da sesli arama başlat” deyin</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenWork\'da sesli arama başlat” deyin</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Durum küresi</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Paylaşım panelinden gönderin</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenCode ile bir şey paylaşın, oturum seçip mesaj ekleyin ve uygulamayı açmadan gönderin.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenWork ile bir şey paylaşın, oturum seçip mesaj ekleyin ve uygulamayı açmadan gönderin.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Son oturumlarınız paylaşım panelinin en üst satırında görünür.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON dosyaları ve dışa aktarılanlar, adları korunarak dosya olarak eklenir.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">OpenCode\'da devam et, paylaştıklarınızı mesaj kutusuna yerleştirip oturumu açar.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">OpenWork\'da devam et, paylaştıklarınızı mesaj kutusuna yerleştirip oturumu açar.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Gönderilemezse Daha sonra gönder, uygulamayı bir sonraki açışınızda gönderir.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenCode\'a bir ekran görüntüsü paylaşın, bir soru yazın ve Gönder\'e dokunun</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenWork\'a bir ekran görüntüsü paylaşın, bir soru yazın ve Gönder\'e dokunun</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klavye yan panelle birlikte kayar</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Arama başlat, seçtiğiniz oturumda veya yeni bir oturumda arama başlatabiliyor. Değiştirmediğiniz sürece son görüntülediğiniz oturumu arıyor.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Sabitlenen ve son kullanılan oturumlarınızdan birini seçin. Kısayol, oturumun güncel başlığını gösteriyor.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Kısayollar yalnızca uygulamayı açıyor. Siz konuşana veya yazana kadar hiçbir şey gönderilmiyor.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Hızlı ayarlar\'ı açın, Düzenle\'ye dokunun ve OpenCode\'un Oturum aç kısayolunu yerine sürükleyin</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Hızlı ayarlar\'ı açın, Düzenle\'ye dokunun ve OpenWork\'un Oturum aç kısayolunu yerine sürükleyin</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Klavye artık ayarları kapatmıyor</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Açılış animasyonu</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Uygulama sıfırdan açılırken OpenCode simgesi nefes alır gibi küçülür, ardından genişleyerek oturumunuza geçer.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Uygulama sıfırdan açılırken OpenWork simgesi nefes alır gibi küçülür, ardından genişleyerek oturumunuza geçer.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Sabitlemek için oturumu sürükleyin</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Sade açılış</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode sade bir ekranla açılır ve oturumunuz hazır olur olmaz yükleme animasyonu göstermeden doğrudan oturuma geçer.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork sade bir ekranla açılır ve oturumunuz hazır olur olmaz yükleme animasyonu göstermeden doğrudan oturuma geçer.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Daha yumuşak arama sesleri</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Daha kararlı sunucu bağlantıları</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode, sunucunun tüm adreslerini aynı anda dener ve ilk yanıt vereni kullanır. Böylece evden çıktığınızda VPN\'i kapatıp açmanıza gerek kalmadan yeniden bağlanır.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork, sunucunun tüm adreslerini aynı anda dener ve ilk yanıt vereni kullanır. Böylece evden çıktığınızda VPN\'i kapatıp açmanıza gerek kalmadan yeniden bağlanır.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Ev ağınızda çalışan bir adres artık başka her yerde ilk sırada denenmez.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Kısa bir kesinti, %1$s kilidini açmak veya Hızlı Ayarlar\'ı aşağı çekmek artık anlık bir uyarı bandı göstermez. Birkaç saniye sonra Yeniden bağlanılıyor, yaklaşık 12 saniye sonra veya %1$s ağa bağlı değilken 4 saniye sonra Çevrimdışı görünür.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale ile eşleştirilmiş bir sunucuda oturum açıkken Wi-Fi\'yi kapatıp çalışmaya devam edin</string>

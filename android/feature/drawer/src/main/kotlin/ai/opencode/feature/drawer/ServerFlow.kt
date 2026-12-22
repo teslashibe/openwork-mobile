@@ -33,6 +33,7 @@ data class ServerSwitchNote(
     /** The name of the server it went back to. */
     val returnedTo: String,
     val reason: Reason,
+    val targetLabel: String? = null,
 ) {
     sealed interface Reason {
         /** It didn't answer within this many seconds. */
@@ -45,7 +46,7 @@ data class ServerSwitchNote(
 
     val detail: String
         get() {
-            val name = server.friendlyName
+            val name = targetLabel ?: server.friendlyName
             return when (reason) {
                 is Reason.TimedOut -> {
                     val seconds = reason.seconds

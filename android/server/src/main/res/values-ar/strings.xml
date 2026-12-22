@@ -92,7 +92,7 @@
     <string name="server_error_archiving_unsupported">لا يدعم هذا الخادم الأرشفة. حدّث OpenCode على الكمبيوتر.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">لا يُسمح لتطبيق OpenCode بالوصول إلى الأجهزة على شبكتك المحلية. فعّل «الأجهزة القريبة» لتطبيق OpenCode في الإعدادات، ثم حاول مرة أخرى.</string>
+    <string name="server_local_network_denied">لا يُسمح لتطبيق OpenWork بالوصول إلى الأجهزة على شبكتك المحلية. فعّل «الأجهزة القريبة» لتطبيق OpenWork في الإعدادات، ثم حاول مرة أخرى.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">جلسة بلا عنوان</string>
@@ -137,7 +137,7 @@
     <string name="server_error_load_server_details">تعذّر تحميل تفاصيل الخادم</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">انتهت صلاحية رمز الإقران هذا أو تم استخدامه بالفعل. تعمل روابط الإقران مرة واحدة وتنتهي صلاحيتها سريعًا، وقد تستهلكها معاينات الروابط في الرسائل أو Slack. احصل على رمز جديد من الإعدادات › الإقران في OpenCode Desktop أو شغّل `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">انتهت صلاحية رمز الإقران هذا أو تم استخدامه بالفعل. تعمل روابط الإقران مرة واحدة وتنتهي صلاحيتها سريعًا، وقد تستهلكها معاينات الروابط في الرسائل أو Slack. احصل على رمز جديد من الإعدادات › الإقران في OpenWork / OpenCode Desktop أو شغّل `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">تعذّر الإقران لأن هذا الخادم لا يدعم روابط الإقران. حدّث OpenCode Desktop أو CLI على جهاز الكمبيوتر، أو أدخل الخادم يدويًا.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

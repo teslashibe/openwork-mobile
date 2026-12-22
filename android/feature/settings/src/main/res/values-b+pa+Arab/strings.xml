@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">سبھ کجھ</string>
     <string name="settings_notifications_level_attention">صرف جدوں میری لوڑ ہووے</string>
     <string name="settings_notifications_off_footer">جدوں کوئی سیشن مک جاوے، سوال پچھے یا اجازت چاہیدی ہووے تاں نوٹیفکیشن حاصل کرو۔</string>
-    <string name="settings_notifications_blocked_footer">Android ترتیبات وچ OpenCode لئی نوٹیفکیشنز بند نیں۔</string>
+    <string name="settings_notifications_blocked_footer">Android ترتیبات وچ OpenWork لئی نوٹیفکیشنز بند نیں۔</string>
     <string name="settings_notifications_unsupported_footer">ایہ سرور نوٹیفکیشنز سپورٹ نئیں کردا۔ اپنے کمپیوٹر تے OpenCode اپ ڈیٹ کرو۔</string>
     <string name="settings_notifications_open_android_settings">Android ترتیبات کھولو</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">%1$s جوڑو</string>
     <string name="settings_connections_methods_description">چنو کہ %1$s نوں کویں جوڑنا اے۔</string>
     <string name="settings_connections_environment_only">%1$s نوں %2$s تے ماحول دے ویری ایبلز نال سیٹ اپ کیتا گیا اے۔ ایس %3$s توں جوڑن لئی کجھ نئیں۔</string>
-    <string name="settings_connections_key_description">OpenCode وچ %1$s ماڈل ورتن لئی اپنی %1$s API کلید درج کرو۔</string>
+    <string name="settings_connections_key_description">OpenWork وچ %1$s ماڈل ورتن لئی اپنی %1$s API کلید درج کرو۔</string>
     <string name="settings_connections_key_label">%1$s API کلید</string>
     <string name="settings_connections_continue">جاری رکھو</string>
     <string name="settings_connections_skip">چھڈو</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">تہاڈے کلپ بورڈ وچ کوئی پیئرنگ لنک نئیں اے۔ opencode pair جو لنک وکھاندا اے، اوہ کاپی کرو تے فیر کوشش کرو۔</string>
     <string name="settings_pairing_point_camera">اپنا کیمرہ QR کوڈ ول کرو</string>
     <string name="settings_pairing_paste_link">پیئرنگ لنک چپکاؤ</string>
-    <string name="settings_pairing_computer_hint">اپنے کمپیوٹر تے، OpenCode دیاں ترتیبات ← پیئرنگ کھولو، یا ٹرمینل وچ %1$s چلاؤ۔</string>
+    <string name="settings_pairing_computer_hint">اپنے کمپیوٹر تے، OpenWork / OpenCode دیاں ترتیبات ← پیئرنگ کھولو، یا ٹرمینل وچ %1$s چلاؤ۔</string>
 </resources>

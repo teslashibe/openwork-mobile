@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Susieti su %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode išbandys %1$s ir prisijungs prie pirmo atsakiusio adreso.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode susisies su %1$s ir prie jo prisijungs.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode išbandys %1$s ir %2$s ir prisijungs prie pirmo atsakiusio adreso.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode išbandys %1$s ir %2$s ir prisijungs prie pirmo atsakiusio adreso.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork išbandys %1$s ir prisijungs prie pirmo atsakiusio adreso.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork susisies su %1$s ir prie jo prisijungs.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork išbandys %1$s ir %2$s ir prisijungs prie pirmo atsakiusio adreso.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork išbandys %1$s ir %2$s ir prisijungs prie pirmo atsakiusio adreso.</string>
     <string name="app_pairing_confirm_replaces">%1$s Gali būti pakeisti išsaugoti %2$s prisijungimo duomenys.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Prisijungta prie %1$s</string>
-    <string name="app_pairing_invalid_code">Tai ne OpenCode susiejimo kodas. Atidarykite Nustatymai › Susiejimas programoje OpenCode Desktop arba paleiskite opencode pair --remote, tada nuskaitykite QR kodą arba įklijuokite nuorodą.</string>
+    <string name="app_pairing_invalid_code">Tai ne OpenCode susiejimo kodas. Atidarykite Nustatymai › Susiejimas programoje OpenWork / OpenCode Desktop arba paleiskite opencode pair --remote, tada nuskaitykite QR kodą arba įklijuokite nuorodą.</string>
     <string name="app_pairing_unusable_address">Nepavyko naudoti „%1$s“ iš šio susiejimo kodo: %2$s.</string>
-    <string name="app_pairing_loopback">Tas serveris priima ryšius tik iš localhost, todėl jūsų %1$s negali jo pasiekti. Atidarykite Nustatymai › Susiejimas programoje OpenCode Desktop arba paleiskite opencode pair --remote, kad galėtumėte prisijungti iš bet kurio tinklo.</string>
+    <string name="app_pairing_loopback">Tas serveris priima ryšius tik iš localhost, todėl jūsų %1$s negali jo pasiekti. Atidarykite Nustatymai › Susiejimas programoje OpenWork / OpenCode Desktop arba paleiskite opencode pair --remote, kad galėtumėte prisijungti iš bet kurio tinklo.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Serveris, į kurį bendrinote, nebėra išsaugotas šiame įrenginyje. Prisijunkite prie jo iš naujo ir bendrinkite dar kartą.</string>

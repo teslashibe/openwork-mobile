@@ -70,8 +70,8 @@ data class OpenCodeServer(
     /** Stable across whichever LAN/tailnet address won the latest connection. */
     val persistenceID: String get() = (listOf(username) + candidateURLs.sorted()).joinToString("|")
 
-    /** The same server under a changed address set or username still replaces its old entry. */
-    fun supersedes(saved: OpenCodeServer): Boolean = saved.persistenceID == persistenceID || saved.url == url
+    /** A LAN address can belong to different computers on different networks. */
+    fun supersedes(saved: OpenCodeServer): Boolean = saved.persistenceID == persistenceID
 
     /** Every address to try, primary first, deduplicated. */
     val candidateURLs: List<String> get() = (listOf(url) + alternateURLs).distinct()

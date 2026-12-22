@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">与 %1$s 配对？</string>
-    <string name="app_pairing_confirm_try_one">OpenCode 将尝试连接 %1$s，并切换到最先响应的地址。</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode 将与 %1$s 配对并切换到该服务器。</string>
-    <string name="app_pairing_confirm_try_two">OpenCode 将尝试连接 %1$s 和 %2$s，并切换到最先响应的地址。</string>
-    <string name="app_pairing_confirm_try_many">OpenCode 将尝试连接 %1$s，以及 %2$s，并切换到最先响应的地址。</string>
+    <string name="app_pairing_confirm_try_one">OpenWork 将尝试连接 %1$s，并切换到最先响应的地址。</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork 将与 %1$s 配对并切换到该服务器。</string>
+    <string name="app_pairing_confirm_try_two">OpenWork 将尝试连接 %1$s 和 %2$s，并切换到最先响应的地址。</string>
+    <string name="app_pairing_confirm_try_many">OpenWork 将尝试连接 %1$s，以及 %2$s，并切换到最先响应的地址。</string>
     <string name="app_pairing_confirm_replaces">%1$s 为 %2$s 保存的凭据可能会被替换。</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Vedhæftet billede %1$d af %2$d</string>
     <string name="composer_photo_viewer_image_format">Billede</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Mikrofonadgang er slået fra for OpenCode. Slå den til i indstillinger.</string>
+    <string name="composer_dictation_microphone_denied">Mikrofonadgang er slået fra for OpenWork. Slå den til i indstillinger.</string>
     <string name="composer_dictation_locale_unsupported">Diktering er endnu ikke tilgængelig på dit sprog.</string>
     <string name="composer_dictation_audio_unavailable">Diktering kunne ikke starte en lydsession.</string>
     <string name="composer_dictation_recognizer_failed">Kunne ikke transskribere dikteringen (fejl %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Begrundelse</string>
     <string name="composer_request_failed">Forespørgslen mislykkedes</string>
     <!-- Location -->
-    <string name="composer_location_denied">Adgang til beliggenhed er slået fra for OpenCode. Slå den til i indstillinger.</string>
+    <string name="composer_location_denied">Adgang til beliggenhed er slået fra for OpenWork. Slå den til i indstillinger.</string>
     <string name="composer_location_unavailable">Kunne ikke finde din beliggenhed.</string>
     <string name="composer_request_yes">Ja</string>
     <string name="composer_request_no">Nej</string>

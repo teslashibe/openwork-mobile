@@ -98,10 +98,15 @@ struct OpenCodeReadCacheTests {
     #expect(afterReconnectGen != afterForgetGen)
 
     // Server version change also bumps generation (isolating in-flight SharedReads keys).
-    await cache.storeServerVersion("1.0.0", for: serverID)
+    await cache.storeServerVersion("2.5.0", for: serverID)
+    await cache.storeServerVersion("2.6.6", for: "desktop")
+    await cache.storeModelCatalog(catalog, for: "desktop|/a", serverID: "desktop", generation: 0)
     await cache.storeModelCatalog(catalog, for: key, serverID: serverID, generation: afterReconnectGen)
-    await cache.storeServerVersion("1.0.1", for: serverID)
+    await cache.storeServerVersion("2.6.7", for: serverID)
+    await cache.storeModelCatalog(catalog, for: key, serverID: serverID, generation: afterReconnectGen)
     #expect(await cache.modelCatalog(for: key) == nil)
+    #expect(await cache.serverVersion("desktop") == "2.6.6")
+    #expect(await cache.modelCatalog(for: "desktop|/a") == catalog)
     let (_, afterVersionGen) = await cache.modelCatalogOrGeneration(for: key, serverID: serverID)
     #expect(afterVersionGen != afterReconnectGen)
   }

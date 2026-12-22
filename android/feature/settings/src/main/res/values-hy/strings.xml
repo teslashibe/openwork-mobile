@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Ամեն ինչ</string>
     <string name="settings_notifications_level_attention">Միայն երբ իմ կարիքն ունի</string>
     <string name="settings_notifications_off_footer">Ստացեք ծանուցում, երբ նիստն ավարտվում է, հարց է տալիս կամ թույլտվություն է պահանջում։</string>
-    <string name="settings_notifications_blocked_footer">Android-ի կարգավորումներում OpenCode-ի ծանուցումներն անջատված են։</string>
+    <string name="settings_notifications_blocked_footer">Android-ի կարգավորումներում OpenWork-ի ծանուցումներն անջատված են։</string>
     <string name="settings_notifications_unsupported_footer">Այս սերվերը չի աջակցում ծանուցումներին։ Թարմացրեք OpenCode-ը ձեր համակարգչում։</string>
     <string name="settings_notifications_open_android_settings">Բացել Android-ի կարգավորումները</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">Միացնել %1$s</string>
     <string name="settings_connections_methods_description">Ընտրեք, թե ինչպես միացնել %1$s-ը։</string>
     <string name="settings_connections_environment_only">%1$s-ը կարգավորված է միջավայրի փոփոխականներով %2$s-ում։ Այս %3$s-ից միացնելու ոչինչ չկա։</string>
-    <string name="settings_connections_key_description">Մուտքագրեք ձեր %1$s-ի API բանալին՝ OpenCode-ում %1$s-ի մոդելներն օգտագործելու համար։</string>
+    <string name="settings_connections_key_description">Մուտքագրեք ձեր %1$s-ի API բանալին՝ OpenWork-ում %1$s-ի մոդելներն օգտագործելու համար։</string>
     <string name="settings_connections_key_label">%1$s-ի API բանալի</string>
     <string name="settings_connections_continue">Շարունակել</string>
     <string name="settings_connections_skip">Բաց թողնել</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Սեղմատախտակում զուգակցման հղում չկա։ Պատճենեք opencode pair հրամանի ցուցադրած հղումը և կրկին փորձեք։</string>
     <string name="settings_pairing_point_camera">Տեսախցիկն ուղղեք դեպի QR կոդը</string>
     <string name="settings_pairing_paste_link">Տեղադրել զուգակցման հղումը</string>
-    <string name="settings_pairing_computer_hint">Համակարգչում բացեք OpenCode-ի Կարգավորումներ → Զուգակցում բաժինը կամ տերմինալում գործարկեք %1$s։</string>
+    <string name="settings_pairing_computer_hint">Համակարգչում բացեք OpenWork / OpenCode-ի Կարգավորումներ → Զուգակցում բաժինը կամ տերմինալում գործարկեք %1$s։</string>
 </resources>

@@ -57,7 +57,7 @@
     <string name="settings_notifications_level_all">Sve</string>
     <string name="settings_notifications_level_attention">Samo kad me treba</string>
     <string name="settings_notifications_off_footer">Primite obavijest kad sesija završi, postavi pitanje ili treba dozvolu.</string>
-    <string name="settings_notifications_blocked_footer">Obavijesti za OpenCode isključene su u postavkama Androida.</string>
+    <string name="settings_notifications_blocked_footer">Obavijesti za OpenWork isključene su u postavkama Androida.</string>
     <string name="settings_notifications_unsupported_footer">Ovaj poslužitelj ne podržava obavijesti. Ažurirajte OpenCode na svom računalu.</string>
     <string name="settings_notifications_open_android_settings">Otvori postavke Androida</string>
 
@@ -129,7 +129,7 @@
     <string name="settings_connections_connect_title">Poveži %1$s</string>
     <string name="settings_connections_methods_description">Odaberite kako povezati %1$s.</string>
     <string name="settings_connections_environment_only">%1$s je postavljen putem varijabli okruženja na %2$s. Za ovaj %3$s nije potrebno povezivanje.</string>
-    <string name="settings_connections_key_description">Unesite svoj ključ API za %1$s kako biste koristili %1$s modele u aplikaciji OpenCode.</string>
+    <string name="settings_connections_key_description">Unesite svoj ključ API za %1$s kako biste koristili %1$s modele u aplikaciji OpenWork.</string>
     <string name="settings_connections_key_label">Ključ API za %1$s</string>
     <string name="settings_connections_continue">Nastaviti</string>
     <string name="settings_connections_skip">Preskoči</string>
@@ -323,5 +323,5 @@
     <string name="settings_pairing_nothing_to_paste_message">U međuspremniku nema veze za uparivanje. Kopirajte vezu koju ispiše opencode pair pa pokušajte ponovno.</string>
     <string name="settings_pairing_point_camera">Usmjerite kameru prema QR kodu</string>
     <string name="settings_pairing_paste_link">Zalijepi vezu za uparivanje</string>
-    <string name="settings_pairing_computer_hint">Na računalu otvorite OpenCode → Postavke → Uparivanje ili pokrenite %1$s u terminalu.</string>
+    <string name="settings_pairing_computer_hint">Na računalu otvorite OpenWork / OpenCode → Postavke → Uparivanje ili pokrenite %1$s u terminalu.</string>
 </resources>

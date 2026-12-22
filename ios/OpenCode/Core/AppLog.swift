@@ -10,7 +10,7 @@ import OSLog
 /// that isn't being collected (debug and info, usually) never builds its
 /// string.
 nonisolated struct AppLog: Sendable {
-  static let subsystem = "ai.opencode.mobilecode"
+  static let subsystem = "com.makesmores.openwork.mobile"
 
   static let send = AppLog("send")
   static let network = AppLog("network")

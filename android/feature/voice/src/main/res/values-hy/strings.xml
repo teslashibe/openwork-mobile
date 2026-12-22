@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Զանգեր</string>
-    <string name="voice_notification_channel_description">OpenCode-ի ընթացիկ զանգերը</string>
+    <string name="voice_notification_channel_description">OpenWork-ի ընթացիկ զանգերը</string>
     <string name="voice_notification_connecting">Կապ է հաստատվում…</string>
     <string name="voice_notification_reconnecting">Կապը վերահաստատվում է…</string>
     <string name="voice_notification_call_ended">Զանգն ավարտվել է</string>

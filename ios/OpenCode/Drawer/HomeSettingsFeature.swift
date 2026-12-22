@@ -253,7 +253,7 @@ struct HomeSettingsFeature {
 
       case let .appearanceColorSchemeChanged(next):
         guard setShared(.appearanceColorScheme, to: next) else { return .none }
-        @Shared(.appTheme) var theme = .system
+        @Shared(.appTheme) var theme = .openwork
         ThemePalette.applyToWindows(theme: theme, colorScheme: next, animated: true)
         haptics.play(.selection)
         return .none

@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Acțiuni și scurtături ale aplicației</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Pornește un apel sau o sesiune ori trimite un mesaj din acțiunile aplicației din Asistentul Google, scurtăturile aplicației sau setările rapide.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Ține apăsată pictograma aplicației ca să vezi sesiunile recente.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Spune „Hey Google, pornește un apel vocal în OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Spune „Hey Google, pornește un apel vocal în OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Sferă de stare</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Trimite din panoul de distribuire</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Distribuie orice către OpenCode, alege o sesiune, adaugă un mesaj și trimite fără să deschizi aplicația.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Distribuie orice către OpenWork, alege o sesiune, adaugă un mesaj și trimite fără să deschizi aplicația.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Sesiunile recente apar pe primul rând al panoului de distribuire.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">Fișierele JSON și exporturile sunt atașate ca fișiere, păstrându-și numele.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continuă în OpenCode deschide sesiunea cu conținutul distribuit în caseta de mesaj.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continuă în OpenWork deschide sesiunea cu conținutul distribuit în caseta de mesaj.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Dacă trimiterea nu reușește, Trimite mai târziu trimite mesajul data viitoare când deschizi aplicația.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Distribuie o captură de ecran în OpenCode, scrie o întrebare și atinge Trimite</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Distribuie o captură de ecran în OpenWork, scrie o întrebare și atinge Trimite</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastatura glisează cu panoul lateral</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Pornește apelul poate începe un apel într-o sesiune aleasă sau într-una nouă. Implicit, folosește ultima sesiune vizualizată.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Alege dintre sesiunile fixate și recente; butonul afișează titlul actual al sesiunii.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Butoanele doar deschid aplicația: nu se trimite nimic până nu vorbești sau scrii.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Deschide Setări rapide, atinge Editează și trage butonul Deschide sesiunea din OpenCode în locul dorit</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Deschide Setări rapide, atinge Editează și trage butonul Deschide sesiunea din OpenWork în locul dorit</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Setări fără tastatură deasupra</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Animație la pornire</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">La pornirea de la zero, sigla OpenCode se contractă, apoi se extinde și dezvăluie sesiunea.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">La pornirea de la zero, sigla OpenWork se contractă, apoi se extinde și dezvăluie sesiunea.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Trage o sesiune pentru a o fixa</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Pornire simplă</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode pornește cu un ecran simplu și trece direct la sesiunea ta imediat ce e gata, fără animație de încărcare.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork pornește cu un ecran simplu și trece direct la sesiunea ta imediat ce e gata, fără animație de încărcare.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Sunete de apel mai blânde</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Conexiuni la server mai stabile</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode încearcă simultan toate adresele unui server și o folosește pe prima care răspunde, ca să se reconecteze când pleci de acasă fără să oprești și să repornești VPN-ul.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork încearcă simultan toate adresele unui server și o folosește pe prima care răspunde, ca să se reconecteze când pleci de acasă fără să oprești și să repornești VPN-ul.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">O adresă care a funcționat în rețeaua de acasă nu mai este încercată prima în toate celelalte rețele.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">O scurtă întrerupere, deblocarea ecranului de pe %1$s sau deschiderea Setărilor rapide nu mai afișează brusc un banner. „Se reconectează” apare după câteva secunde, iar „Offline” după aproximativ 12, sau după 4 când nu ai rețea pe %1$s.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Cu o sesiune deschisă pe un server asociat prin Tailscale, oprește Wi-Fi și continuă să lucrezi</string>

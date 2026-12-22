@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Да се спари со %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode ќе проба со %1$s и ќе се префрли на првата адреса што ќе одговори.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode ќе се спари со %1$s и ќе се префрли на него.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode ќе проба со %1$s и %2$s и ќе се префрли на првата адреса што ќе одговори.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode ќе проба со %1$s и %2$s и ќе се префрли на првата адреса што ќе одговори.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork ќе проба со %1$s и ќе се префрли на првата адреса што ќе одговори.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork ќе се спари со %1$s и ќе се префрли на него.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork ќе проба со %1$s и %2$s и ќе се префрли на првата адреса што ќе одговори.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork ќе проба со %1$s и %2$s и ќе се префрли на првата адреса што ќе одговори.</string>
     <string name="app_pairing_confirm_replaces">%1$s Зачуваните податоци за најава за %2$s може да се заменат.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">همه‌چیز</string>
     <string name="settings_notifications_level_attention">فقط وقتی به من نیاز دارد</string>
     <string name="settings_notifications_off_footer">وقتی جلسه‌ای تمام می‌شود، سؤالی می‌پرسد یا به مجوز نیاز دارد، اعلان دریافت کنید.</string>
-    <string name="settings_notifications_blocked_footer">اعلان‌های OpenCode در تنظیمات اندروید خاموش است.</string>
+    <string name="settings_notifications_blocked_footer">اعلان‌های OpenWork در تنظیمات اندروید خاموش است.</string>
     <string name="settings_notifications_unsupported_footer">این سرور از اعلان‌ها پشتیبانی نمی‌کند. OpenCode را در رایانه خود به‌روزرسانی کنید.</string>
     <string name="settings_notifications_open_android_settings">باز کردن تنظیمات اندروید</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">اتصال %1$s</string>
     <string name="settings_connections_methods_description">روش اتصال %1$s را انتخاب کنید.</string>
     <string name="settings_connections_environment_only">%1$s با متغیرهای محیطی روی %2$s تنظیم شده است. نیازی به اتصال از این %3$s نیست.</string>
-    <string name="settings_connections_key_description">کلید API خود برای %1$s را وارد کنید تا از مدل‌های %1$s در OpenCode استفاده کنید.</string>
+    <string name="settings_connections_key_description">کلید API خود برای %1$s را وارد کنید تا از مدل‌های %1$s در OpenWork استفاده کنید.</string>
     <string name="settings_connections_key_label">کلید API %1$s</string>
     <string name="settings_connections_continue">ادامه</string>
     <string name="settings_connections_skip">رد شدن</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">پیوند جفت‌سازی در کلیپ‌بورد شما نیست. پیوندی را که opencode pair نمایش می‌دهد کپی کنید و دوباره تلاش کنید.</string>
     <string name="settings_pairing_point_camera">دوربین را به سمت کد QR بگیرید</string>
     <string name="settings_pairing_paste_link">چسباندن پیوند جفت‌سازی</string>
-    <string name="settings_pairing_computer_hint">در رایانه خود، تنظیمات ← جفت‌سازی را در OpenCode باز کنید یا %1$s را در ترمینال اجرا کنید.</string>
+    <string name="settings_pairing_computer_hint">در رایانه خود، تنظیمات ← جفت‌سازی را در OpenWork / OpenCode باز کنید یا %1$s را در ترمینال اجرا کنید.</string>
 </resources>

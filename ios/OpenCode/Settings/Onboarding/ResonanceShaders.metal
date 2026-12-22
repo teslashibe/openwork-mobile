@@ -85,7 +85,7 @@ static float resonanceShell(constant ResonanceUniforms &u, float2 q) {
 }
 
 static float3 resonancePaper(constant ResonanceUniforms &u) {
-  return mix(float3(0.9647, 0.9647, 0.9569), float3(0.0), u.mark.w);
+  return mix(float3(251.0, 250.0, 246.0) / 255.0, float3(8.0 / 255.0), u.mark.w);
 }
 static float3 resonanceInk(constant ResonanceUniforms &u) {
   return mix(float3(0.067, 0.067, 0.075), float3(0.97, 0.97, 0.98), u.mark.w);
@@ -94,19 +94,17 @@ static float3 resonanceEmber(constant ResonanceUniforms &u) {
   return mix(float3(0.72, 0.24, 0.14), float3(0.87, 0.35, 0.23), u.mark.w);
 }
 
-// The OpenCode mark in units of mu, exactly as opencode-app-mark.svg draws it:
-// a 4x5 frame with a 2x3 opening and a 2x2 block seated in the bottom of the opening.
+// S’more flame in the original 4 × 5 field, with the same pairing and error feedback.
 static float3 resonanceMarkOver(constant ResonanceUniforms &u, float3 colIn, float2 p, float kk) {
   float3 col = colIn;
   float wp = resonanceSat(u.st.y), wc = resonanceSat(u.st.z), we = resonanceSat(u.st.w);
   float vis = u.sb.w;
   float uu = u.mark.z * (1.0 + 0.03 * wc * exp(-u.ev.y * 6.0) * sin(u.ev.y * 15.0));
   float2 q = p - u.mark.xy - float2(we * 3.0 * exp(-u.ev.z * 7.0) * sin(u.ev.z * 36.0), 0.0);
-  float od = resonanceSdBox(q, float2(2.0 * uu, 2.5 * uu));
-  float hd = resonanceSdBox(q, float2(uu, 1.5 * uu));
-  float fd = max(od, -hd);
-  float2 bq = q - float2(0.0, 0.5 * uu);
-  float bd = resonanceSdBox(bq, float2(uu));
+  // Tangent sides meet the round base at the same radius.
+  float od = q.y < 0.0373 * uu
+      ? 0.8703 * abs(q.x) - 0.49254 * (q.y + 2.5 * uu)
+      : length(q - float2(0.0, 0.85 * uu)) - 1.65 * uu;
   float away = max(od, 0.0);
 
   // Light the block throws once it is lit, and the low glow of a failure.
@@ -117,24 +115,11 @@ static float3 resonanceMarkOver(constant ResonanceUniforms &u, float3 colIn, flo
   // The frame is bright enough to lift the black right beside it.
   col += float3(0.05, 0.05, 0.056) * exp(-away / 7.0) * u.mark.w * vis;
 
-  float ty = resonanceSat(q.y / (5.0 * uu) + 0.5);
-  float3 frame = mix(mix(float3(0.118, 0.118, 0.129), float3(0.067, 0.067, 0.075), ty),
-                     mix(float3(0.972, 0.972, 0.98), float3(0.875, 0.875, 0.9), ty), u.mark.w);
-  float hair = resonanceSat(0.5 - (q.y + 2.5 * uu - 0.5) * kk);
-  frame = mix(frame, mix(float3(0.30, 0.30, 0.33), float3(1.0), u.mark.w), hair);
-  // Once the block is lit the frame steps back a little, so the block is the brightest thing on screen.
-  frame = mix(frame, mix(float3(0.26, 0.26, 0.28), float3(0.70, 0.70, 0.73), u.mark.w), wc * 0.6);
-
-  // The block: matte and barely breathing at rest, breathing uniformly in silver while pairing, lit once connected.
-  float3 rest = mix(float3(0.80, 0.80, 0.81), float3(0.30, 0.30, 0.315), u.mark.w) * (1.0 + 0.05 * sin(u.ph.z));
-  float3 silver = mix(float3(0.42, 0.42, 0.44), float3(0.72, 0.72, 0.75), u.mark.w);
-  float pbreath = 0.48 + 0.42 * (0.5 + 0.5 * sin(u.ph.x * 1.1));
-  float3 litC = mix(float3(0.067, 0.067, 0.075), float3(1.0), u.mark.w);
-  float3 block = mix(rest, silver, wp * pbreath);
-  block = mix(block, litC, wc);
-  block = mix(block, resonanceEmber(u) * (0.94 + 0.06 * sin(u.ph.z * 1.6)), we);
-  col = mix(col, block, resonanceSat(0.5 - bd * kk) * vis);
-  col = mix(col, frame, resonanceSat(0.5 - fd * kk) * vis);
+  float3 flame = float3(1.0, 106.0 / 255.0, 43.0 / 255.0);
+  float glow = wp * (0.10 + 0.09 * sin(u.ph.x * 1.1)) + 0.24 * wc;
+  flame = mix(flame, float3(1.0, 0.83, 0.47), glow);
+  flame = mix(flame, resonanceEmber(u) * (0.94 + 0.06 * sin(u.ph.z * 1.6)), we);
+  col = mix(col, flame, resonanceSat(0.5 - od * kk) * vis);
   return col;
 }
 

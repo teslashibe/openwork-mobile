@@ -192,7 +192,7 @@
     <string name="composer_photo_viewer_image_label">الصورة المرفقة %1$d من %2$d</string>
     <string name="composer_photo_viewer_image_format">صورة</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">الوصول إلى الميكروفون متوقف لـ OpenCode. فعّله في الإعدادات.</string>
+    <string name="composer_dictation_microphone_denied">الوصول إلى الميكروفون متوقف لـ OpenWork. فعّله في الإعدادات.</string>
     <string name="composer_dictation_locale_unsupported">الإملاء غير متاح للغتك بعد.</string>
     <string name="composer_dictation_audio_unavailable">تعذّر بدء جلسة صوتية للإملاء.</string>
     <string name="composer_dictation_recognizer_failed">تعذّر تحويل الإملاء إلى نص (خطأ %1$d)</string>
@@ -208,7 +208,7 @@
     <string name="composer_request_reason_description">السبب</string>
     <string name="composer_request_failed">فشل الطلب</string>
     <!-- Location -->
-    <string name="composer_location_denied">الوصول إلى الموقع متوقف لـ OpenCode. فعّله في الإعدادات.</string>
+    <string name="composer_location_denied">الوصول إلى الموقع متوقف لـ OpenWork. فعّله في الإعدادات.</string>
     <string name="composer_location_unavailable">تعذّر تحديد موقعك.</string>
     <string name="composer_request_yes">نعم</string>
     <string name="composer_request_no">لا</string>

@@ -55,7 +55,7 @@
     <string name="settings_notifications_level_all">ทุกอย่าง</string>
     <string name="settings_notifications_level_attention">เฉพาะเมื่อรอคุณดำเนินการ</string>
     <string name="settings_notifications_off_footer">รับการแจ้งเตือนเมื่อเซสชันทำงานเสร็จ มีคำถาม หรือต้องการการอนุญาต</string>
-    <string name="settings_notifications_blocked_footer">การแจ้งเตือนของ OpenCode ปิดอยู่ในการตั้งค่า Android</string>
+    <string name="settings_notifications_blocked_footer">การแจ้งเตือนของ OpenWork ปิดอยู่ในการตั้งค่า Android</string>
     <string name="settings_notifications_unsupported_footer">เซิร์ฟเวอร์นี้ไม่รองรับการแจ้งเตือน อัปเดต OpenCode บนคอมพิวเตอร์ของคุณ</string>
     <string name="settings_notifications_open_android_settings">เปิดการตั้งค่า Android</string>
 
@@ -123,7 +123,7 @@
     <string name="settings_connections_connect_title">เชื่อมต่อ %1$s</string>
     <string name="settings_connections_methods_description">เลือกวิธีเชื่อมต่อ %1$s</string>
     <string name="settings_connections_environment_only">%1$s ตั้งค่าไว้ด้วยตัวแปรสภาพแวดล้อมบน %2$s แล้ว ไม่ต้องเชื่อมต่อจาก %3$s นี้</string>
-    <string name="settings_connections_key_description">ป้อนคีย์ API %1$s ของคุณเพื่อใช้โมเดล %1$s ใน OpenCode</string>
+    <string name="settings_connections_key_description">ป้อนคีย์ API %1$s ของคุณเพื่อใช้โมเดล %1$s ใน OpenWork</string>
     <string name="settings_connections_key_label">คีย์ API %1$s</string>
     <string name="settings_connections_continue">ดำเนินการต่อ</string>
     <string name="settings_connections_skip">ข้าม</string>
@@ -313,5 +313,5 @@
     <string name="settings_pairing_nothing_to_paste_message">ไม่มีลิงก์จับคู่ในคลิปบอร์ด คัดลอกลิงก์ที่ opencode pair แสดง แล้วลองอีกครั้ง</string>
     <string name="settings_pairing_point_camera">หันกล้องไปที่รหัส QR</string>
     <string name="settings_pairing_paste_link">วางลิงก์จับคู่</string>
-    <string name="settings_pairing_computer_hint">บนคอมพิวเตอร์ เปิดการตั้งค่า → การจับคู่ใน OpenCode หรือเรียกใช้ %1$s ในเทอร์มินัล</string>
+    <string name="settings_pairing_computer_hint">บนคอมพิวเตอร์ เปิดการตั้งค่า → การจับคู่ใน OpenWork / OpenCode หรือเรียกใช้ %1$s ในเทอร์มินัล</string>
 </resources>

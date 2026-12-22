@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Párosítja ezzel: %1$s?</string>
-    <string name="app_pairing_confirm_try_one">Az OpenCode kipróbálja ezt: %1$s, és az első válaszoló címre vált.</string>
-    <string name="app_pairing_confirm_pair_one">Az OpenCode párosít ezzel: %1$s, majd átvált rá.</string>
-    <string name="app_pairing_confirm_try_two">Az OpenCode kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
-    <string name="app_pairing_confirm_try_many">Az OpenCode kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
+    <string name="app_pairing_confirm_try_one">Az OpenWork kipróbálja ezt: %1$s, és az első válaszoló címre vált.</string>
+    <string name="app_pairing_confirm_pair_one">Az OpenWork párosít ezzel: %1$s, majd átvált rá.</string>
+    <string name="app_pairing_confirm_try_two">Az OpenWork kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
+    <string name="app_pairing_confirm_try_many">Az OpenWork kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
     <string name="app_pairing_confirm_replaces">%1$s A(z) %2$s mentett hitelesítési adatai felülíródhatnak.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Csatlakoztatva: %1$s</string>
-    <string name="app_pairing_invalid_code">Ez nem OpenCode párosítási kód. Nyissa meg a Beállítások › Párosítás menüpontot az OpenCode Desktopban, vagy futtassa az opencode pair --remote parancsot, majd olvassa be a QR-kódot, vagy illessze be a linket.</string>
+    <string name="app_pairing_invalid_code">Ez nem OpenCode párosítási kód. Nyissa meg a Beállítások › Párosítás menüpontot az OpenWork / OpenCode Desktopban, vagy futtassa az opencode pair --remote parancsot, majd olvassa be a QR-kódot, vagy illessze be a linket.</string>
     <string name="app_pairing_unusable_address">A párosítási kódban lévő „%1$s” nem használható: %2$s.</string>
-    <string name="app_pairing_loopback">Az a kiszolgáló csak a localhost címen figyel, így ez a %1$s nem éri el. Nyissa meg a Beállítások › Párosítás menüpontot az OpenCode Desktopban, vagy futtassa az opencode pair --remote parancsot, hogy bármelyik hálózatról csatlakozhasson.</string>
+    <string name="app_pairing_loopback">Az a kiszolgáló csak a localhost címen figyel, így ez a %1$s nem éri el. Nyissa meg a Beállítások › Párosítás menüpontot az OpenWork / OpenCode Desktopban, vagy futtassa az opencode pair --remote parancsot, hogy bármelyik hálózatról csatlakozhasson.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">A megosztáshoz használt kiszolgáló már nincs mentve ezen az eszközön. Csatlakozzon hozzá újra, majd ismételje meg a megosztást.</string>

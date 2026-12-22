@@ -177,7 +177,7 @@
     <string name="composer_photo_viewer_image_label">图片附件，第 %1$d 张，共 %2$d 张</string>
     <string name="composer_photo_viewer_image_format">图片</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode 的麦克风权限已关闭，请在设置中开启。</string>
+    <string name="composer_dictation_microphone_denied">OpenWork 的麦克风权限已关闭，请在设置中开启。</string>
     <string name="composer_dictation_locale_unsupported">听写暂不支持你的语言。</string>
     <string name="composer_dictation_audio_unavailable">听写无法启动音频会话。</string>
     <string name="composer_dictation_recognizer_failed">无法将听写转换为文字（错误 %1$d）</string>
@@ -194,7 +194,7 @@
     <string name="composer_request_reason_description">原因</string>
     <string name="composer_request_failed">请求失败</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode 的位置权限已关闭，请在设置中开启。</string>
+    <string name="composer_location_denied">OpenWork 的位置权限已关闭，请在设置中开启。</string>
     <string name="composer_location_unavailable">无法获取你的位置。</string>
     <string name="composer_request_yes">是</string>
     <string name="composer_request_no">否</string>

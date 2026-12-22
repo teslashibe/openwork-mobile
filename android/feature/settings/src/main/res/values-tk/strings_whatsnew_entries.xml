@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Programma amallary we salgylanmalar</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant programma amallaryndan, programma salgylanmalaryndan ýa-da çalt sazlamalardan jaň ýa-da sessiýa başladyň, ýa-da habar iberiň.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Soňky sessiýalaryňyzy görmek üçin programmanyň nyşanyny basyp saklaň.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenCode-da sesli jaň başlat” diýiň</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenWork-da sesli jaň başlat” diýiň</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Ýagdaý şary</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Paýlaşma panelinden iberiň</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Islendik zady OpenCode bilen paýlaşyň, sessiýa saýlaň, habar goşuň we programmany açman iberiň.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Islendik zady OpenWork bilen paýlaşyň, sessiýa saýlaň, habar goşuň we programmany açman iberiň.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Soňky sessiýalaryňyz paýlaşma paneliniň ýokarky hatarynda görünýär.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON faýllary we eksport edilen maglumatlar atlary üýtgedilmän faýl hökmünde goşulýar.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«OpenCode-da dowam et» paýlaşan zadyňyzy habar meýdançasyna ýerleşdirip, sessiýany açýar.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«OpenWork-da dowam et» paýlaşan zadyňyzy habar meýdançasyna ýerleşdirip, sessiýany açýar.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Iberip bolmasa, «Soň iber» ony programmany indiki gezek açanyňyzda iberýär.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran suratyny OpenCode bilen paýlaşyň, sorag ýazyň we «Iber» düwmesine basyň</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran suratyny OpenWork bilen paýlaşyň, sorag ýazyň we «Iber» düwmesine basyň</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klawiatura gapdal panel bilen süýşýär</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Jaň başla arkaly saýlan ýa-da täze sessiýaňyzda jaň edip bilersiňiz. Üýtgetmeseňiz, iň soňky gören sessiýaňyzda jaň başlanýar.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Berkidilen we soňky sessiýalaryňyzdan saýlaň; düwmede sessiýanyň häzirki ady görkezilýär.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Düwmeler diňe programmany açýar: siz gepleýänçäňiz ýa-da ýazýançaňyz hiç zat iberilmeýär.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Çalt sazlamalary açyň, Redaktirläň düwmesine basyň we OpenCode programmasynyň Sessiýany aç düwmesini ýerine süýşüriň</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Çalt sazlamalary açyň, Redaktirläň düwmesine basyň we OpenWork programmasynyň Sessiýany aç düwmesini ýerine süýşüriň</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Klawiatura sazlamalary ýapmaýar</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Açylyşda ýaýylma</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Programma täzeden açylanda OpenCode nyşany kiçelip, soň ýaýylyp sessiýaňyzy açýar.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Programma täzeden açylanda OpenWork nyşany kiçelip, soň ýaýylyp sessiýaňyzy açýar.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Sessiýany süýräp berkidiň</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Ýönekeý açylyş</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode ýönekeý ekran bilen açylýar we sessiýa taýýar bolansoň, ýükleme animasiýasyz göni oňa geçýär.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork ýönekeý ekran bilen açylýar we sessiýa taýýar bolansoň, ýükleme animasiýasyz göni oňa geçýär.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Has ýumşak jaň sesleri</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Has durnukly serwer baglanyşyklary</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode serweriň ähli salgylaryny birden barlap, ilkinji jogap berenini ulanýar. Şonuň üçin öýden çykanyňyzda VPN-i öçürip-ýakmazdan täzeden birigýär.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork serweriň ähli salgylaryny birden barlap, ilkinji jogap berenini ulanýar. Şonuň üçin öýden çykanyňyzda VPN-i öçürip-ýakmazdan täzeden birigýär.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Öý toruňyzda işlän salgy indi başga ýerlerde hemişe ilkinji synanyşylýan salgy däl.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Gysga wagtlaýyn kesilmede, %1$s gulpuny açanyňyzda ýa-da Çalt sazlamalary aşak çekeniňizde indi banner çykmaýar. «Täzeden birikdirilýär» birnäçe sekuntdan soň, «Oflaýn» bolsa takmynan 12 sekuntdan soň — %1$s tora birikmedik wagty 4 sekuntdan soň görünýär.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale arkaly jübütleşdirilen serwerde sessiýa açykka Wi-Fi-y öçüriň we işlemegi dowam ediň</string>

@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Зургийн хавсралт %1$d / %2$d</string>
     <string name="composer_photo_viewer_image_format">Зураг</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode-ийн микрофонд хандах эрх хаалттай байна. Тохиргооноос идэвхжүүлнэ үү.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork-ийн микрофонд хандах эрх хаалттай байна. Тохиргооноос идэвхжүүлнэ үү.</string>
     <string name="composer_dictation_locale_unsupported">Таны хэлээр дуугаар бичих боломж хараахан алга.</string>
     <string name="composer_dictation_audio_unavailable">Дуугаар бичих аудио сессийг эхлүүлж чадсангүй.</string>
     <string name="composer_dictation_recognizer_failed">Яриаг бичвэр болгож чадсангүй (алдаа %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Шалтгаан</string>
     <string name="composer_request_failed">Хүсэлт амжилтгүй боллоо</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode-ийн байршилд хандах эрх хаалттай байна. Тохиргооноос идэвхжүүлнэ үү.</string>
+    <string name="composer_location_denied">OpenWork-ийн байршилд хандах эрх хаалттай байна. Тохиргооноос идэвхжүүлнэ үү.</string>
     <string name="composer_location_unavailable">Таны байршлыг тогтоож чадсангүй.</string>
     <string name="composer_request_yes">Тийм</string>
     <string name="composer_request_no">Үгүй</string>

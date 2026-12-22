@@ -210,7 +210,7 @@ object TestIsolationGuard {
         sharedProbe("Shared.mutedSessionKeys", SharedKeys.mutedSessionKeys, "[]"),
         sharedProbe("Shared.hiddenSessionKeys", SharedKeys.hiddenSessionKeys, "[]"),
         sharedProbe("Shared.favoriteModelIDs", SharedKeys.favoriteModelIDs, "[]"),
-        sharedProbe("Shared.appTheme", ThemeSharedKeys.appTheme, "System"),
+        sharedProbe("Shared.appTheme", ThemeSharedKeys.appTheme, "OpenWork"),
         sharedProbe("Shared.appearanceColorScheme", ThemeSharedKeys.appearanceColorScheme, "System"),
         sharedProbe("Shared.returnKeySends", SharedKeys.returnKeySends, "false"),
         sharedProbe("Shared.showThinking", SharedKeys.showThinking, "false"),

@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Görsel eki %1$d / %2$d</string>
     <string name="composer_photo_viewer_image_format">Görsel</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode için mikrofon erişimi kapalı. Ayarlardan etkinleştirin.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork için mikrofon erişimi kapalı. Ayarlardan etkinleştirin.</string>
     <string name="composer_dictation_locale_unsupported">Dikte henüz dilinizde kullanılamıyor.</string>
     <string name="composer_dictation_audio_unavailable">Dikte için ses oturumu başlatılamadı.</string>
     <string name="composer_dictation_recognizer_failed">Dikte metne dönüştürülemedi (hata %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Neden</string>
     <string name="composer_request_failed">İstek başarısız</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode için konum erişimi kapalı. Ayarlardan açın.</string>
+    <string name="composer_location_denied">OpenWork için konum erişimi kapalı. Ayarlardan açın.</string>
     <string name="composer_location_unavailable">Konumunuz bulunamadı.</string>
     <string name="composer_request_yes">Evet</string>
     <string name="composer_request_no">Hayır</string>

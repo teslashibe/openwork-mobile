@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Trucades</string>
-    <string name="voice_notification_channel_description">Trucades d\'OpenCode en curs</string>
+    <string name="voice_notification_channel_description">Trucades d\'OpenWork en curs</string>
     <string name="voice_notification_connecting">S\'està connectant…</string>
     <string name="voice_notification_reconnecting">S\'està reconnectant…</string>
     <string name="voice_notification_call_ended">Trucada finalitzada</string>

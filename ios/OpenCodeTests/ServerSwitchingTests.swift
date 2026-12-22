@@ -11,6 +11,16 @@ struct ServerSwitchingTests {
   // MARK: Names
 
   @Test
+  func matchingComputerNamesStayDistinctWhenRecencyChanges() {
+    let a = OpenCodeServer(url: "https://a.opentunnel.xyz", username: "opencode", password: "a", name: "Studio")
+    let b = OpenCodeServer(url: "https://b.opentunnel.xyz", username: "opencode", password: "b", name: "Studio")
+    #expect(a.drawerName(among: [a]) == "Studio")
+    #expect(a.drawerName(among: [b, a]) == "Studio · 1")
+    #expect(b.drawerName(among: [a, b]) == "Studio · 2")
+    #expect(ServerSwapTarget(current: a, switchingTo: b, servers: [b, a]).name == "Studio · 2")
+  }
+
+  @Test
   func friendlyNamesNeverShowAnAddress() {
     let server = { (url: String, others: [String]) in
       OpenCodeServer(url: url, username: "opencode", password: "", alternateURLs: others).friendlyName
@@ -171,8 +181,8 @@ struct ServerSwitchingTests {
   @Test
   func theDrawerTitleDimsOnlyOnAConfirmedOutageAndItsMenuOffersTryAgain() {
     let one = DrawerTitle.Presentation(serverCount: 1, status: .connected)
-    #expect(!one.isDimmed && !one.hasMenu && one.accessibilityValue.isEmpty && one.accessibilityHint == nil,
-            "One server, all well: just the name")
+    #expect(!one.isDimmed && one.hasMenu && !one.listsServers && one.accessibilityHint == "Shows your servers",
+            "Manage Servers is available from the first computer")
     let several = DrawerTitle.Presentation(serverCount: 3, status: .connected)
     #expect(!several.isDimmed && several.hasMenu && several.listsServers && !several.offersTryAgain)
     #expect(several.accessibilityHint == "Shows your servers")
@@ -180,7 +190,7 @@ struct ServerSwitchingTests {
     for count in [1, 3] {
       let reconnecting = DrawerTitle.Presentation(serverCount: count, status: .reconnecting)
       #expect(!reconnecting.isDimmed && !reconnecting.offersTryAgain, "A reconnect earns nothing")
-      #expect(reconnecting.hasMenu == (count > 1) && reconnecting.accessibilityValue == "Reconnecting")
+      #expect(reconnecting.hasMenu && reconnecting.accessibilityValue == "Reconnecting")
 
       let offline = DrawerTitle.Presentation(serverCount: count, status: .disconnected)
       #expect(offline.isDimmed && offline.hasMenu && offline.offersTryAgain, "An outage dims it; Try Again is in its menu")
@@ -224,7 +234,7 @@ struct ServerSwitchingTests {
 
     await store.send(.connectionLost)
     #expect(store.state.connectionStatus == .reconnecting)
-    #expect(!title().isDimmed && !title().hasMenu && title().issue == nil, "A blip shows nothing")
+    #expect(!title().isDimmed && title().hasMenu && title().issue == nil, "A blip leaves the menu unchanged")
     await store.send(.connectionLost)
     #expect(store.state.connectionStatus == .reconnecting, "A second failure inside the grace isn't an outage yet")
     await clock.advance(by: .seconds(ServerFlowTunables.grace.value))

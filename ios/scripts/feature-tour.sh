@@ -126,7 +126,7 @@ with open(target, "wb") as f:
     plistlib.dump(plan, f)
 PY
 
-xcrun simctl uninstall "$udid" ai.opencode.mobilecode >/dev/null 2>&1 || true
+xcrun simctl uninstall "$udid" com.makesmores.openwork.mobile >/dev/null 2>&1 || true
 raw="$ROOT/.lab-output/feature-tour-$stamp-raw.mp4"
 record_log="$ROOT/.lab-output/feature-tour-$stamp-recording.log"
 rm -f "$raw"

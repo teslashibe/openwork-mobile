@@ -247,10 +247,13 @@ class VoiceOpenLinkTests {
         // Android adds its own ways into other apps' private surfaces: intent:, content:, android-app:.
         val refused = listOf(
             "javascript", "file", "data", "tel", "sms", "facetime", "mailto", "http", "shortcuts", "opencode", "itms-services",
-            "intent", "content", "android-app",
+            "intent", "content", "android-app", "opencode-ios",
         )
         for (scheme in refused) {
             assertEquals(scheme, Link.Invalid(Failure(Refusal.scheme(scheme))), check("$scheme://x/y"))
+        }
+        for (url in listOf("openwork://pair?code=example", "OPENWORK://session/example")) {
+            assertEquals(Link.Invalid(Failure(Refusal.scheme("openwork"))), check(url))
         }
         assertEquals(Link.Invalid(Failure(Refusal.scheme("tel"))), check("TEL:+15551234567"))
         assertEquals(Link.Invalid(Failure(Refusal.missing)), check(null))

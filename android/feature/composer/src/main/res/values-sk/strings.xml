@@ -186,7 +186,7 @@
     <string name="composer_photo_viewer_image_label">Obrázková príloha %1$d z %2$d</string>
     <string name="composer_photo_viewer_image_format">Obrázok</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Prístup k mikrofónu je pre OpenCode vypnutý. Povoľte ho v nastaveniach.</string>
+    <string name="composer_dictation_microphone_denied">Prístup k mikrofónu je pre OpenWork vypnutý. Povoľte ho v nastaveniach.</string>
     <string name="composer_dictation_locale_unsupported">Diktovanie zatiaľ nie je dostupné vo vašom jazyku.</string>
     <string name="composer_dictation_audio_unavailable">Nepodarilo sa spustiť zvukovú reláciu pre diktovanie.</string>
     <string name="composer_dictation_recognizer_failed">Nepodarilo sa prepísať diktovanie (chyba %1$d)</string>
@@ -203,7 +203,7 @@
     <string name="composer_request_reason_description">Dôvod</string>
     <string name="composer_request_failed">Požiadavka zlyhala</string>
     <!-- Location -->
-    <string name="composer_location_denied">Prístup k polohe je pre OpenCode vypnutý. Zapnite ho v nastaveniach.</string>
+    <string name="composer_location_denied">Prístup k polohe je pre OpenWork vypnutý. Zapnite ho v nastaveniach.</string>
     <string name="composer_location_unavailable">Nepodarilo sa zistiť vašu polohu.</string>
     <string name="composer_request_yes">Áno</string>
     <string name="composer_request_no">Nie</string>

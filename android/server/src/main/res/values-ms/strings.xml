@@ -62,7 +62,7 @@
     <string name="server_error_archiving_unsupported">Pelayan ini tidak menyokong pengarkiban. Kemas kini OpenCode pada komputer anda.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode tidak dibenarkan mengakses peranti pada rangkaian setempat anda. Hidupkan Peranti berdekatan untuk OpenCode dalam Tetapan, kemudian cuba lagi.</string>
+    <string name="server_local_network_denied">OpenWork tidak dibenarkan mengakses peranti pada rangkaian setempat anda. Hidupkan Peranti berdekatan untuk OpenWork dalam Tetapan, kemudian cuba lagi.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesi tanpa tajuk</string>
@@ -107,7 +107,7 @@
     <string name="server_error_load_server_details">Tidak dapat memuatkan butiran pelayan</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Kod pemasangan ini telah tamat tempoh atau sudah digunakan. Pautan pasangan hanya sah sekali dan cepat tamat tempoh—pratonton pautan dalam Messages atau Slack boleh menggunakannya terlebih dahulu. Dapatkan kod baharu dari Tetapan › Memasangkan dalam OpenCode Desktop atau jalankan `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Kod pemasangan ini telah tamat tempoh atau sudah digunakan. Pautan pasangan hanya sah sekali dan cepat tamat tempoh—pratonton pautan dalam Messages atau Slack boleh menggunakannya terlebih dahulu. Dapatkan kod baharu dari Tetapan › Memasangkan dalam OpenWork / OpenCode Desktop atau jalankan `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Tidak dapat berpasangan kerana pelayan ini tidak menyokong pautan pasangan. Kemas kini OpenCode Desktop atau CLI pada komputer anda, atau masukkan pelayan secara manual.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

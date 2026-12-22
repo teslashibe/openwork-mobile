@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s དང་ཆ་སྒྲིག་འབད་ནི་ཨིན་ན?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode གིས་ %1$s ཚོད་ལྟ་འབད་དེ་ ལན་ཧེ་མ་འབྱོར་མི་ཁ་བྱང་ལུ་སོར་འོང་།</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode གིས་ %1$s དང་ཆ་སྒྲིག་འབད་དེ་དེ་ལུ་སོར་འོང་།</string>
-    <string name="app_pairing_confirm_try_two">OpenCode གིས་ %1$s དང་ %2$s ཚོད་ལྟ་འབད་དེ་ ལན་ཧེ་མ་འབྱོར་མི་ལུ་སོར་འོང་།</string>
-    <string name="app_pairing_confirm_try_many">OpenCode གིས་ %1$s དང་ %2$s ཚོད་ལྟ་འབད་དེ་ ལན་ཧེ་མ་འབྱོར་མི་ལུ་སོར་འོང་།</string>
+    <string name="app_pairing_confirm_try_one">OpenWork གིས་ %1$s ཚོད་ལྟ་འབད་དེ་ ལན་ཧེ་མ་འབྱོར་མི་ཁ་བྱང་ལུ་སོར་འོང་།</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork གིས་ %1$s དང་ཆ་སྒྲིག་འབད་དེ་དེ་ལུ་སོར་འོང་།</string>
+    <string name="app_pairing_confirm_try_two">OpenWork གིས་ %1$s དང་ %2$s ཚོད་ལྟ་འབད་དེ་ ལན་ཧེ་མ་འབྱོར་མི་ལུ་སོར་འོང་།</string>
+    <string name="app_pairing_confirm_try_many">OpenWork གིས་ %1$s དང་ %2$s ཚོད་ལྟ་འབད་དེ་ ལན་ཧེ་མ་འབྱོར་མི་ལུ་སོར་འོང་།</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s གི་སྲུང་བཞག་ཡོད་པའི་ནང་འཛུལ་ཁ་གསལ་ཚུ་ཚབ་བཙུགས་འོང་།</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

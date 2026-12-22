@@ -40,5 +40,5 @@ data class SessionActivityAttributes(
      * (`SystemAction.from(url)`).
      */
     val url: String?
-        get() = runCatching { URI("opencode", "session", "/$sessionID", "server=$serverKey", null).toASCIIString() }.getOrNull()
+        get() = runCatching { URI("openwork", "session", "/$sessionID", "server=$serverKey", null).toASCIIString() }.getOrNull()
 }

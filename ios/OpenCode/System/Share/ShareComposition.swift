@@ -222,7 +222,7 @@ nonisolated enum ShareComposition {
     case .rejected(401): Problem(message: "Couldn’t sign in to \(serverName)", canRetry: false)
     case .rejected: Problem(message: "Couldn’t send to \(serverName)", canRetry: true)
     // No credentials yet: the app shares them the next time it's opened.
-    case nil: Problem(message: "Open OpenCode once to send from here", canRetry: false)
+    case nil: Problem(message: "Open OpenWork once to send from here", canRetry: false)
     }
   }
 

@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">ایپ ایکشنز اور شارٹ کٹس</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant کے ایپ ایکشنز، ایپ شارٹ کٹس، یا فوری ترتیبات سے کال یا سیشن شروع کریں، یا پیغام بھیجیں۔</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">اپنے حالیہ سیشنز کے لیے ایپ آئیکن کو دبا کر رکھیں۔</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">کہیں “Hey Google، OpenCode میں وائس کال شروع کریں”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">کہیں “Hey Google، OpenWork میں وائس کال شروع کریں”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">حالت کا دائرہ</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">شیئر شیٹ سے بھیجیں</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenCode پر کچھ بھی شیئر کریں، سیشن منتخب کریں، پیغام شامل کریں، اور ایپ کھولے بغیر بھیج دیں۔</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenWork پر کچھ بھی شیئر کریں، سیشن منتخب کریں، پیغام شامل کریں، اور ایپ کھولے بغیر بھیج دیں۔</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">آپ کے حالیہ سیشنز شیئر شیٹ کی اوپری قطار میں نظر آتے ہیں۔</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON فائلیں اور برآمدات اپنے اصل ناموں کے ساتھ بطور فائلیں منسلک ہوتی ہیں۔</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">OpenCode میں جاری رکھیں وہ سیشن کھولتا ہے جس کے پیغام کے خانے میں آپ کی شیئر کردہ چیز موجود ہوتی ہے۔</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">OpenWork میں جاری رکھیں وہ سیشن کھولتا ہے جس کے پیغام کے خانے میں آپ کی شیئر کردہ چیز موجود ہوتی ہے۔</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">اگر یہ نہ جا سکے، تو بعد میں بھیجیں اسے اگلی بار ایپ کھولنے پر بھیج دیتا ہے۔</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenCode پر اسکرین شاٹ شیئر کریں، سوال ٹائپ کریں، اور بھیجیں پر ٹیپ کریں</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenWork پر اسکرین شاٹ شیئر کریں، سوال ٹائپ کریں، اور بھیجیں پر ٹیپ کریں</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">کی بورڈ ڈراور کے ساتھ سرکتا ہے</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">“کال شروع کریں” آپ کے منتخب کردہ یا کسی نئے سیشن میں کال کر سکتا ہے۔ جب تک آپ اسے تبدیل نہ کریں، یہ آخری بار دیکھے گئے سیشن میں کال کرتا ہے۔</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">اپنے پن شدہ اور حالیہ سیشنز میں سے انتخاب کریں؛ ٹائل پر سیشن کا موجودہ عنوان نظر آتا ہے۔</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">ٹائلز صرف ایپ کھولتی ہیں: جب تک آپ بولیں یا ٹائپ نہ کریں، کچھ نہیں بھیجا جاتا۔</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">فوری ترتیبات کھولیں، ترمیم کریں پر ٹیپ کریں، اور OpenCode کی سیشن کھولیں ٹائل کو اپنی جگہ پر کھینچ کر رکھیں</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">فوری ترتیبات کھولیں، ترمیم کریں پر ٹیپ کریں، اور OpenWork کی سیشن کھولیں ٹائل کو اپنی جگہ پر کھینچ کر رکھیں</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">ترتیبات کے اوپر کی بورڈ نہیں</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">لانچ بلوم</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">ایپ کو نئے سرے سے کھولنے پر OpenCode کا نشان اندر سمٹ کر آپ کے سیشن میں کھِل اٹھتا ہے۔</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">ایپ کو نئے سرے سے کھولنے پر OpenWork کا نشان اندر سمٹ کر آپ کے سیشن میں کھِل اٹھتا ہے۔</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">پن کرنے کے لیے سیشن کھینچیں</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">سادہ آغاز</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode ایک سادہ اسکرین پر کھلتا ہے اور بغیر کسی لوڈنگ اینیمیشن کے تیار ہوتے ہی سیدھا آپ کے سیشن پر چلا جاتا ہے۔</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork ایک سادہ اسکرین پر کھلتا ہے اور بغیر کسی لوڈنگ اینیمیشن کے تیار ہوتے ہی سیدھا آپ کے سیشن پر چلا جاتا ہے۔</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">کال کی نرم آوازیں</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">زیادہ مستحکم سرور کنکشنز</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode سرور کے تمام پتوں پر ایک ساتھ کوشش کرتا ہے اور جو پہلے جواب دے اسے استعمال کرتا ہے، اس لیے گھر سے نکلتے وقت VPN بند اور آن کیے بغیر دوبارہ منسلک ہو جاتا ہے۔</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork سرور کے تمام پتوں پر ایک ساتھ کوشش کرتا ہے اور جو پہلے جواب دے اسے استعمال کرتا ہے، اس لیے گھر سے نکلتے وقت VPN بند اور آن کیے بغیر دوبارہ منسلک ہو جاتا ہے۔</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">جو پتہ آپ کے گھر کے نیٹ ورک پر کام کرتا تھا، اب ہر دوسری جگہ سب سے پہلے اسی پر کوشش نہیں کی جاتی۔</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">مختصر انقطاع، آپ کے %1$s کو ان لاک کرنے یا فوری ترتیبات نیچے کھینچنے پر اب بینر نہیں جھلکتا۔ “دوبارہ منسلک ہو رہا ہے” چند سیکنڈ بعد دکھائی دیتا ہے، اور “آف لائن” تقریباً 12 سیکنڈ بعد، یا جب آپ کے %1$s میں نیٹ ورک نہ ہو تو 4 سیکنڈ بعد۔</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale سے جڑے سرور پر سیشن کھلا رکھ کر Wi-Fi بند کریں اور کام جاری رکھیں</string>

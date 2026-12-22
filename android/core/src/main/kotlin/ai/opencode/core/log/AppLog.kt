@@ -43,7 +43,7 @@ class AppLog private constructor(val category: String, subsystem: String = SUBSY
     }
 
     companion object {
-        const val SUBSYSTEM = "ai.opencode.mobilecode"
+        const val SUBSYSTEM = "com.makesmores.openwork.mobile"
 
         /** Lowest priority collected; debug builds set [Log.DEBUG] at startup. */
         @Volatile

@@ -177,7 +177,7 @@
     <string name="composer_photo_viewer_image_label">པར་མཉམ་སྦྲགས་ %2$d ལས་ %1$d</string>
     <string name="composer_photo_viewer_image_format">པར</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode ལུ་སྐད་བཟུང་ལག་ལེན་གྱི་གནང་བ་བཀག་ཡོད། སྒྲིག་སྟངས་ནང་ལྕོགས་ཅན་བཟོ།</string>
+    <string name="composer_dictation_microphone_denied">OpenWork ལུ་སྐད་བཟུང་ལག་ལེན་གྱི་གནང་བ་བཀག་ཡོད། སྒྲིག་སྟངས་ནང་ལྕོགས་ཅན་བཟོ།</string>
     <string name="composer_dictation_locale_unsupported">ཁྱོད་ཀྱི་སྐད་ཡིག་ནང་སྐད་ལས་ཡིག་འབེབས་ད་ལྟོ་འབད་མི་ཚུགས།</string>
     <string name="composer_dictation_audio_unavailable">སྐད་ལས་ཡིག་འབེབས་ཀྱིས་སྒྲའི་ལཱ་ཡུན་འགོ་བཙུགས་མ་ཚུགས།</string>
     <string name="composer_dictation_recognizer_failed">སྐད་ལས་ཡིག་འབེབས་འབད་མ་ཚུགས་ (འཛོལ་བ་ %1$d)</string>
@@ -194,7 +194,7 @@
     <string name="composer_request_reason_description">རྒྱུ་མཚན།</string>
     <string name="composer_request_failed">ཞུ་བ་འཐུས་ཤོར་འབྱུང་ཡོདཔ།</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode ལུ་ས་གནས་ལག་ལེན་གྱི་གནང་བ་བཀག་ཡོད། སྒྲིག་སྟངས་ནང་ལྕོགས་ཅན་བཟོ།</string>
+    <string name="composer_location_denied">OpenWork ལུ་ས་གནས་ལག་ལེན་གྱི་གནང་བ་བཀག་ཡོད། སྒྲིག་སྟངས་ནང་ལྕོགས་ཅན་བཟོ།</string>
     <string name="composer_location_unavailable">ཁྱོད་ཀྱི་ས་གནས་འཚོལ་མ་ཐོབ།</string>
     <string name="composer_request_yes">ཨིན།</string>
     <string name="composer_request_no">མེན།</string>

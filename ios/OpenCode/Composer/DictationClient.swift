@@ -172,7 +172,7 @@ nonisolated enum DictationLatency {
   }
 
   private static let press = Mutex<Press?>(nil)
-  private static let signposter = OSSignposter(subsystem: "ai.opencode.mobilecode", category: "Dictation")
+  private static let signposter = OSSignposter(subsystem: "com.makesmores.openwork.mobile", category: "Dictation")
   /// The steps also written to `AppLog`: the session up, and the mic live.
   private static let logged: Set<String> = ["session_active", "mic_live"]
 
@@ -232,7 +232,7 @@ nonisolated enum DictationError: Error, LocalizedError, Equatable {
 
   var errorDescription: String? {
     switch self {
-    case .microphoneDenied: "Microphone access is off for OpenCode. Enable it in Settings."
+    case .microphoneDenied: "Microphone access is off for OpenWork. Enable it in Settings."
     case .localeUnsupported: "Dictation isn’t available for your language yet."
     case .audioFormatUnavailable: "Couldn’t start dictation right now"
     }

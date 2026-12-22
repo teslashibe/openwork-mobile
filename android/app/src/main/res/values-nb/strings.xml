@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Koble sammen med %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode prøver %1$s og bytter til den første adressen som svarer.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode kobler sammen med %1$s og bytter til den.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode prøver %1$s og %2$s og bytter til den første som svarer.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode prøver %1$s og %2$s og bytter til den første som svarer.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork prøver %1$s og bytter til den første adressen som svarer.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork kobler sammen med %1$s og bytter til den.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork prøver %1$s og %2$s og bytter til den første som svarer.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork prøver %1$s og %2$s og bytter til den første som svarer.</string>
     <string name="app_pairing_confirm_replaces">%1$s Lagrede påloggingsopplysninger for %2$s kan bli erstattet.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">ამ სერვერს არქივში გადატანის მხარდაჭერა არ აქვს. განაახლეთ OpenCode თქვენს კომპიუტერზე.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode-ს ადგილობრივი ქსელის მოწყობილობებთან წვდომის ნებართვა არ აქვს. პარამეტრებში OpenCode-სთვის ჩართეთ „ახლომდებარე მოწყობილობები“ და ხელახლა სცადეთ.</string>
+    <string name="server_local_network_denied">OpenWork-ს ადგილობრივი ქსელის მოწყობილობებთან წვდომის ნებართვა არ აქვს. პარამეტრებში OpenWork-სთვის ჩართეთ „ახლომდებარე მოწყობილობები“ და ხელახლა სცადეთ.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">უსათაურო სესია</string>

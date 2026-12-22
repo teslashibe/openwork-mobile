@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Para við %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode fer at royna %1$s og skifta til fyrstu adressuna, sum svarar.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode fer at para við %1$s og skifta til hana.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork fer at royna %1$s og skifta til fyrstu adressuna, sum svarar.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork fer at para við %1$s og skifta til hana.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
     <string name="app_pairing_confirm_replaces">%1$s Goymdar innritingarupplýsingar fyri %2$s kunnu verða skiftar út.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Samband við %1$s</string>
-    <string name="app_pairing_invalid_code">Hetta er ikki ein OpenCode-paringarkota. Opna Innstillingar › Paring í OpenCode Desktop ella koyr opencode pair --remote, og skanna síðani QR-kotuna ella set leinkjuna inn.</string>
+    <string name="app_pairing_invalid_code">Hetta er ikki ein OpenCode-paringarkota. Opna Innstillingar › Paring í OpenWork / OpenCode Desktop ella koyr opencode pair --remote, og skanna síðani QR-kotuna ella set leinkjuna inn.</string>
     <string name="app_pairing_unusable_address">Kundi ikki brúka „%1$s“ úr hesi paringarkotuni: hon %2$s.</string>
-    <string name="app_pairing_loopback">Tann ambætarin lurtar bara á localhost, so tín %1$s fær ikki samband við hann. Opna Innstillingar › Paring í OpenCode Desktop ella koyr opencode pair --remote fyri at fáa samband frá øllum netum.</string>
+    <string name="app_pairing_loopback">Tann ambætarin lurtar bara á localhost, so tín %1$s fær ikki samband við hann. Opna Innstillingar › Paring í OpenWork / OpenCode Desktop ella koyr opencode pair --remote fyri at fáa samband frá øllum netum.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Ambætarin, tú deildi til, er ikki longur goymdur á hesum tólinum. Fá samband við hann aftur, og deil so av nýggjum.</string>

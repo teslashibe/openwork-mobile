@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s bilan juftlansinmi?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s manzilini sinab ko\'radi va birinchi javob bergan manzilga o\'tadi.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s bilan juftlanadi va unga o\'tadi.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s manzilini sinab ko\'radi va birinchi javob bergan manzilga o\'tadi.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s bilan juftlanadi va unga o\'tadi.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s uchun saqlangan kirish ma\'lumotlari almashtirilishi mumkin.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">%1$sga ulandi</string>
-    <string name="app_pairing_invalid_code">Bu OpenCode juftlash kodi emas. OpenCode Desktop’da Sozlamalar › Juftlash bo‘limini oching yoki opencode pair --remote buyrug‘ini ishga tushiring, so‘ng QR kodni skanerlang yoki havolani joylashtiring.</string>
+    <string name="app_pairing_invalid_code">Bu OpenCode juftlash kodi emas. OpenWork / OpenCode Desktop’da Sozlamalar › Juftlash bo‘limini oching yoki opencode pair --remote buyrug‘ini ishga tushiring, so‘ng QR kodni skanerlang yoki havolani joylashtiring.</string>
     <string name="app_pairing_unusable_address">Bu juftlash kodidagi “%1$s” manzilidan foydalanib bo‘lmadi: u %2$s.</string>
-    <string name="app_pairing_loopback">Bu server faqat localhost’da ishlaydi, shuning uchun bu %1$s unga ulana olmaydi. Istalgan tarmoqdan ulanish uchun OpenCode Desktop’da Sozlamalar › Juftlash bo‘limini oching yoki opencode pair --remote buyrug‘ini ishga tushiring.</string>
+    <string name="app_pairing_loopback">Bu server faqat localhost’da ishlaydi, shuning uchun bu %1$s unga ulana olmaydi. Istalgan tarmoqdan ulanish uchun OpenWork / OpenCode Desktop’da Sozlamalar › Juftlash bo‘limini oching yoki opencode pair --remote buyrug‘ini ishga tushiring.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Siz ulashgan server endi bu qurilmada saqlanmagan. Unga qayta ulaning, so‘ng yana ulashing.</string>

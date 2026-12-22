@@ -3,29 +3,22 @@ import Keel
 // MARK: - Environment & Shared Conventions
 
 let hotReload = Env.flag("HOT_RELOAD")
-/// `APP_STORE=1` builds the App Store variant (docs/releasing.md#app-store-build): the
-/// `APP_STORE` compilation condition on the app, its extensions and unit tests (every
-/// configuration, so Debug runs and tests see the same app), and no ScrawlKit. Unset on
-/// `main` and in the TestFlight workflow, where nothing changes.
-let appStore = Env.flag("APP_STORE")
+/// OpenWork excludes the upstream team's feedback and diagnostic upload clients in every build.
+let appStore = true
 let appStoreConditions: Settings = appStore ? .compilationConditions(["APP_STORE"]) : Settings([])
 
 let platform = Platform.iOS("26.0")
-let signing = Settings.signing(team: "5NZ4Q7NXJ4")
-/// TestFlight builds stay on 9.0.0, far above any App Store version: Apple closes a version
-/// to new uploads once the App Store approves it, and TestFlight has to keep uploading.
-/// `appStoreVersion` is the App Store version in review or next to submit; raise it for
-/// each App Store release (docs/releasing.md#versions).
-let appStoreVersion = "1.0"
-let versioning = Settings.version(marketing: appStore ? appStoreVersion : "9.0.0", build: 37)
+let signing = Settings.signing(team: "4DA2SHVCTJ")
+let appStoreVersion = "0.1.0"
+let versioning = Settings.version(marketing: appStoreVersion, build: 1)
 let swift6Main = Settings.swift(.v6, defaultIsolation: .mainActor, approachableConcurrency: true)
 let nonTestableDebug = Settings.set("ENABLE_TESTABILITY", false, in: .debug)
 
 // Shared capability identifiers verified across the app and its extensions at `keel check` time.
-let appGroup = AppGroup("group.ai.opencode.mobilecode")
-let appKeychain = KeychainGroup("ai.opencode.mobilecode")
-let controlsKeychain = KeychainGroup("ai.opencode.mobilecode.controls")
-let notifyKeychain = KeychainGroup("ai.opencode.mobilecode.notification-keys")
+let appGroup = AppGroup("group.com.makesmores.openwork.mobile")
+let appKeychain = KeychainGroup("com.makesmores.openwork.mobile")
+let controlsKeychain = KeychainGroup("com.makesmores.openwork.mobile.controls")
+let notifyKeychain = KeychainGroup("com.makesmores.openwork.mobile.notification-keys")
 
 // MARK: - Swift Packages
 
@@ -50,7 +43,7 @@ let openCodeShare = ExtensionTarget(
     "OpenCodeShare",
     kind: .share,
     platform: platform,
-    bundleID: "ai.opencode.mobilecode.share",
+    bundleID: "com.makesmores.openwork.mobile.share",
     sharedSources: [
         "OpenCode/Core/AppGroup.swift",
         "OpenCode/Core/KeychainStorage.swift",
@@ -93,7 +86,7 @@ let openCodeNotifications = ExtensionTarget(
     "OpenCodeNotifications",
     kind: .notificationService,
     platform: platform,
-    bundleID: "ai.opencode.mobilecode.notifications",
+    bundleID: "com.makesmores.openwork.mobile.notifications",
     sharedSources: [
         "OpenCode/Core/AppGroup.swift",
         "OpenCode/System/Notifications/AppBadgeLedger.swift",
@@ -116,7 +109,7 @@ let openCodeWidgets = ExtensionTarget(
     "OpenCodeWidgets",
     kind: .widgetKit,
     platform: platform,
-    bundleID: "ai.opencode.mobilecode.widgets",
+    bundleID: "com.makesmores.openwork.mobile.widgets",
     sharedSources: [
         "OpenCode/Core/KeychainStorage.swift",
         "OpenCode/System/LiveActivity/VoiceCallActivity.swift",
@@ -144,7 +137,7 @@ let openCodeWidgets = ExtensionTarget(
 var openCode = AppTarget(
     "OpenCode",
     platform: platform,
-    bundleID: "ai.opencode.mobilecode",
+    bundleID: "com.makesmores.openwork.mobile",
     sources: [
         .folder(
             "OpenCode",
@@ -152,6 +145,7 @@ var openCode = AppTarget(
         ),
         .generated("OpenCode/Settings/WhatsNew/WhatsNewList.generated.swift"),
         .resources("AppIcon.icon"),
+        .resources("OpenCode-Mobile-LICENSE.txt"),
         .resources("Vendor/Mermaid"),
     ],
     packages: [
@@ -169,7 +163,6 @@ var openCode = AppTarget(
             appKeychain.capability,
             controlsKeychain.capability,
             notifyKeychain.capability,
-            .associatedDomains(["applinks:opencode.ai"]),
             .pushNotifications,
             .communicationNotifications,
         ]
@@ -182,10 +175,8 @@ var openCode = AppTarget(
         <> appStoreConditions
         <> .set("ENABLE_DEBUG_DYLIB", false)
         <> .set("ENABLE_USER_SCRIPT_SANDBOXING", false)
-        <> .set("NOTIFY_RELAY_URL", "https://opencode-notify-relay.anomalyco.workers.dev")
-        // Send Feedback's publishable report key (docs/drawer-and-settings.md#send-feedback): it
-        // can only send feedback to this app. Rotate it here; without it the app offers no form.
-        <> .set("BELLHOP_REPORT_KEY", "bh_pub_3f743ccc1a4dbf282314bf82ef0f3a96e72eb76d032f27e59916d1b4e69a8030")
+        <> .set("NOTIFY_RELAY_URL", "")
+        <> .set("BELLHOP_REPORT_KEY", "")
         <> .set("INFOPLIST_FILE", "$(DERIVED_FILE_DIR)/Staged-Info.plist", in: .debug)
         <> .swiftFlags([
             "-Xfrontend", "-warn-long-function-bodies=500",
@@ -355,7 +346,7 @@ let openCodeTests = UnitTestTarget(
 let openCodeUITests = UITestTarget(
     "OpenCodeUITests",
     testing: openCode,
-    bundleID: "ai.opencode.mobilecode.uitests",
+    bundleID: "com.makesmores.openwork.mobile.uitests",
     sources: [
         .folder("OpenCodeUITests"),
         .generated("OpenCode/Settings/WhatsNew/WhatsNewList.generated.swift"),
@@ -398,7 +389,7 @@ let openCodeApprovalsScheme = Scheme(
 keelExport(
     Project(
         "OpenCode",
-        bundleIDPrefix: "ai.opencode",
+        bundleIDPrefix: "com.makesmores.openwork",
         defaultPlatform: platform,
         fileGroups: ["TestPlans"],
         projectSettings: Settings.set("ENABLE_DEBUG_DYLIB", false, in: .debug)

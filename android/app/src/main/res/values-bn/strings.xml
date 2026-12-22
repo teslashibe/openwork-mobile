@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s-এর সাথে পেয়ার করবেন?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s-এ সংযোগের চেষ্টা করবে এবং প্রথম সাড়া দেওয়া ঠিকানায় স্যুইচ করবে।</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s-এর সাথে পেয়ার করে সেটিতে স্যুইচ করবে।</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s ও %2$s-এ সংযোগের চেষ্টা করবে এবং যেটি আগে সাড়া দেবে সেটিতে স্যুইচ করবে।</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s ও %2$s-এ সংযোগের চেষ্টা করবে এবং যেটি আগে সাড়া দেবে সেটিতে স্যুইচ করবে।</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s-এ সংযোগের চেষ্টা করবে এবং প্রথম সাড়া দেওয়া ঠিকানায় স্যুইচ করবে।</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s-এর সাথে পেয়ার করে সেটিতে স্যুইচ করবে।</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s ও %2$s-এ সংযোগের চেষ্টা করবে এবং যেটি আগে সাড়া দেবে সেটিতে স্যুইচ করবে।</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s ও %2$s-এ সংযোগের চেষ্টা করবে এবং যেটি আগে সাড়া দেবে সেটিতে স্যুইচ করবে।</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s-এর সংরক্ষিত লগইন তথ্য বদলে যেতে পারে।</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Hesin ambætarin stuðlar ikki arkivering. Dagfør OpenCode á telduni.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode hevur ikki loyvi at fáa samband við eindir á tínum lokalneti. Slá Eindir í nánd til fyri OpenCode í Innstillingum og royn aftur.</string>
+    <string name="server_local_network_denied">OpenWork hevur ikki loyvi at fáa samband við eindir á tínum lokalneti. Slá Eindir í nánd til fyri OpenWork í Innstillingum og royn aftur.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Seta uttan heiti</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">Kundi ikki lesa ambætaraupplýsingar inn</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Henda paringarkotan er gingin út ella er longu brúkt. Paringarleinkjur virka einaferð og ganga skjótt út – leinkjuforskoðanir í Messages ella Slack kunnu brúka tær upp. Fá eina nýggja kotu undir Innstillingar › Paring í OpenCode Desktop ella koyr `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Henda paringarkotan er gingin út ella er longu brúkt. Paringarleinkjur virka einaferð og ganga skjótt út – leinkjuforskoðanir í Messages ella Slack kunnu brúka tær upp. Fá eina nýggja kotu undir Innstillingar › Paring í OpenWork / OpenCode Desktop ella koyr `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Kundi ikki para, tí hesin ambætarin stuðlar ikki paringarleinkjum. Dagfør OpenCode Desktop ella CLI á telduni hjá tær, ella skriva ambætaran inn við hond.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

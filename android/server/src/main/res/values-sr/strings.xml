@@ -74,7 +74,7 @@
     <string name="server_error_archiving_unsupported">Овај сервер не подржава архивирање. Ажурирајте OpenCode на свом рачунару.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode нема дозволу за приступ уређајима на локалној мрежи. У подешавањима укључите дозволу „Уређаји у близини“ за OpenCode, па покушајте поново.</string>
+    <string name="server_local_network_denied">OpenWork нема дозволу за приступ уређајима на локалној мрежи. У подешавањима укључите дозволу „Уређаји у близини“ за OpenWork, па покушајте поново.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Сесија без наслова</string>

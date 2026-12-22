@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">לבצע צימוד עם %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode ינסה את %1$s ויעבור לכתובת הראשונה שתגיב.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode יבצע צימוד עם %1$s ויעבור אליו.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode ינסה את %1$s ואת %2$s ויעבור לכתובת הראשונה שתגיב.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode ינסה את %1$s ואת %2$s ויעבור לכתובת הראשונה שתגיב.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork ינסה את %1$s ויעבור לכתובת הראשונה שתגיב.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork יבצע צימוד עם %1$s ויעבור אליו.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork ינסה את %1$s ואת %2$s ויעבור לכתובת הראשונה שתגיב.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork ינסה את %1$s ואת %2$s ויעבור לכתובת הראשונה שתגיב.</string>
     <string name="app_pairing_confirm_replaces">%1$s ייתכן שפרטי ההתחברות השמורים עבור %2$s יוחלפו.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">מחובר אל %1$s</string>
-    <string name="app_pairing_invalid_code">זה לא קוד צימוד של OpenCode. פתח את הגדרות ‹ צימוד ב-OpenCode Desktop או הרץ opencode pair --remote, ואז סרוק את קוד ה-QR או הדבק את הקישור.</string>
+    <string name="app_pairing_invalid_code">זה לא קוד צימוד של OpenCode. פתח את הגדרות ‹ צימוד ב-OpenWork / OpenCode Desktop או הרץ opencode pair --remote, ואז סרוק את קוד ה-QR או הדבק את הקישור.</string>
     <string name="app_pairing_unusable_address">לא ניתן להשתמש בכתובת \"%1$s\" מקוד הצימוד הזה: היא %2$s.</string>
-    <string name="app_pairing_loopback">השרת הזה מאזין רק ב-localhost, ולכן %1$s זה לא יכול לגשת אליו. פתח את הגדרות ‹ צימוד ב-OpenCode Desktop או הרץ opencode pair --remote כדי להתחבר מכל רשת.</string>
+    <string name="app_pairing_loopback">השרת הזה מאזין רק ב-localhost, ולכן %1$s זה לא יכול לגשת אליו. פתח את הגדרות ‹ צימוד ב-OpenWork / OpenCode Desktop או הרץ opencode pair --remote כדי להתחבר מכל רשת.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">השרת ששיתפת אליו כבר לא שמור במכשיר הזה. התחבר אליו שוב, ואז שתף שוב.</string>

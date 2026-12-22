@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">یہ سرور آرکائیو کرنے کو سپورٹ نہیں کرتا۔ اپنے کمپیوٹر پر OpenCode کو اپ ڈیٹ کریں۔</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode کو آپ کے لوکل نیٹ ورک پر موجود آلات تک رسائی کی اجازت نہیں ہے۔ ترتیبات میں OpenCode کے لیے قریبی آلات آن کریں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="server_local_network_denied">OpenWork کو آپ کے لوکل نیٹ ورک پر موجود آلات تک رسائی کی اجازت نہیں ہے۔ ترتیبات میں OpenWork کے لیے قریبی آلات آن کریں، پھر دوبارہ کوشش کریں۔</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">بلا عنوان سیشن</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">سرور کی تفصیلات لوڈ نہیں ہو سکیں</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">جوڑنے کے اس کوڈ کی میعاد ختم ہو چکی ہے یا یہ پہلے ہی استعمال ہو چکا ہے۔ جوڑنے کے لنکس صرف ایک بار کام کرتے ہیں اور جلد ختم ہو جاتے ہیں—Messages یا Slack میں لنک کا پیش منظر انہیں استعمال کر سکتا ہے۔ OpenCode Desktop میں ترتیبات › پیئرنگ سے نیا کوڈ حاصل کریں یا `opencode pair --remote` چلائیں۔</string>
+    <string name="server_error_pairing_expired">جوڑنے کے اس کوڈ کی میعاد ختم ہو چکی ہے یا یہ پہلے ہی استعمال ہو چکا ہے۔ جوڑنے کے لنکس صرف ایک بار کام کرتے ہیں اور جلد ختم ہو جاتے ہیں—Messages یا Slack میں لنک کا پیش منظر انہیں استعمال کر سکتا ہے۔ OpenWork / OpenCode Desktop میں ترتیبات › پیئرنگ سے نیا کوڈ حاصل کریں یا `opencode pair --remote` چلائیں۔</string>
     <string name="server_error_pairing_unsupported">پیئر نہیں ہو سکا کیونکہ یہ سرور جوڑنے کے لنکس کو سپورٹ نہیں کرتا۔ اپنے کمپیوٹر پر OpenCode Desktop یا CLI کو اپ ڈیٹ کریں، یا سرور دستی طور پر درج کریں۔</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

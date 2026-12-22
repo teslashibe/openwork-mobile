@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Дуудлага</string>
-    <string name="voice_notification_channel_description">Үргэлжилж буй OpenCode дуудлагууд</string>
+    <string name="voice_notification_channel_description">Үргэлжилж буй OpenWork дуудлагууд</string>
     <string name="voice_notification_connecting">Холбож байна…</string>
     <string name="voice_notification_reconnecting">Дахин холбож байна…</string>
     <string name="voice_notification_call_ended">Дуудлага дууслаа</string>

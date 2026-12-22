@@ -6944,7 +6944,7 @@ def main():
             state = json.load(response)
     if args.command == "open":
         base = f"http://127.0.0.1:{args.port}"
-        subprocess.run(["xcrun", "simctl", "launch", args.device, "ai.opencode.mobilecode"], check=True)
+        subprocess.run(["xcrun", "simctl", "launch", args.device, "com.makesmores.openwork.mobile"], check=True)
         print(f"App launched. Enter {base} manually with an empty password, then select ‘Session rendering lab’.")
         return
     if args.command == "capture":

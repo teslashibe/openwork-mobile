@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">ހުރިހާ އެއްޗެއް</string>
     <string name="settings_notifications_level_attention">ހަމައެކަނި ސަމާލުކަން ބޭނުންވާއިރު</string>
     <string name="settings_notifications_off_footer">ސެޝަނެއް ނިމުމުން، ސުވާލެއް ކުރުމުން ނުވަތަ ހުއްދައެއް ބޭނުންވުމުން ނޮޓިފިކޭޝަނެއް ލިބޭނެ.</string>
-    <string name="settings_notifications_blocked_footer">Android ސެޓިންގްސްގައި OpenCode ގެ ނޮޓިފިކޭޝަންތައް ވަނީ އޮފްކޮށްފައި.</string>
+    <string name="settings_notifications_blocked_footer">Android ސެޓިންގްސްގައި OpenWork ގެ ނޮޓިފިކޭޝަންތައް ވަނީ އޮފްކޮށްފައި.</string>
     <string name="settings_notifications_unsupported_footer">މި ސަރވަރގައި ނޮޓިފިކޭޝަން ސަޕޯޓެއް ނުކުރޭ. ކޮމްޕިއުޓަރުގައި OpenCode އަޕްޑޭޓް ކުރާ.</string>
     <string name="settings_notifications_open_android_settings">Android ސެޓިންގްސް ހުޅުވާ</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">%1$s ގުޅުވާ</string>
     <string name="settings_connections_methods_description">%1$s ގުޅުވާނެ ގޮތެއް ހޮވާށެވެ.</string>
     <string name="settings_connections_environment_only">%2$s ގައި %1$s ސެޓަޕްކޮށްފައިވަނީ އެންވަޔަރަންމަންޓް ވޭރިއަބަލްތަކުންނެވެ. މި %3$s އިން ގުޅުވަން ޖެހޭ އެއްޗެއް ނެތެވެ.</string>
-    <string name="settings_connections_key_description">OpenCode ގައި %1$s ގެ މޮޑެލްތައް ބޭނުންކުރުމަށް ތިބާގެ %1$s API ކީ ޖަހާށެވެ.</string>
+    <string name="settings_connections_key_description">OpenWork ގައި %1$s ގެ މޮޑެލްތައް ބޭނުންކުރުމަށް ތިބާގެ %1$s API ކީ ޖަހާށެވެ.</string>
     <string name="settings_connections_key_label">%1$s API ކީ</string>
     <string name="settings_connections_continue">ކުރިއަށްގެންދިޔުން</string>
     <string name="settings_connections_skip">ދޫކޮށްލާ</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">ކްލިޕްބޯޑުގައި ޕެއަރިންގ ލިންކެއް ނެތް. opencode pair އިން ދައްކާ ލިންކް ކޮޕީކޮށްފައި އަލުން ޖައްސަވާ.</string>
     <string name="settings_pairing_point_camera">QR ކޯޑަށް ކެމެރާ އަމާޒުކުރާ</string>
     <string name="settings_pairing_paste_link">ޕެއަރިންގ ލިންކް ޕޭސްޓް ކުރާ</string>
-    <string name="settings_pairing_computer_hint">ކޮމްޕިއުޓަރުގައި OpenCode ގެ ސެޓިންގްސް ← ޕެއަރިންގ ހުޅުވާ، ނުވަތަ ޓާމިނަލްގައި %1$s ހިންގާ.</string>
+    <string name="settings_pairing_computer_hint">ކޮމްޕިއުޓަރުގައި OpenWork / OpenCode ގެ ސެޓިންގްސް ← ޕެއަރިންގ ހުޅުވާ، ނުވަތަ ޓާމިނަލްގައި %1$s ހިންގާ.</string>
 </resources>

@@ -35,7 +35,7 @@ nonisolated struct ShareCredentialStore: Sendable {
 
   /// The App Group ID doubles as a keychain access group on iOS, so the app
   /// and the share extension both reach this one item and nothing else does.
-  static let live = Self.keychain(service: "ai.opencode.mobilecode.share", accessGroup: AppGroup.identifier)
+  static let live = Self.keychain(service: "com.makesmores.openwork.mobile.share", accessGroup: AppGroup.identifier)
 
   static func keychain(service: String, accessGroup: String?) -> Self {
     backed(by: .deviceOnly(service: service, accessGroup: accessGroup))

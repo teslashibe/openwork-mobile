@@ -10,7 +10,7 @@ import UIKit
 ///
 /// Pull it from a phone with
 /// `xcrun devicectl device copy from --device <udid> --domain-type appDataContainer
-///  --domain-identifier ai.opencode.mobilecode --source Documents/motion-probe.jsonl --destination <dir>`.
+///  --domain-identifier com.makesmores.openwork.mobile --source Documents/motion-probe.jsonl --destination <dir>`.
 ///
 /// Lines: `{"type":"burst",…}` when a source reports a change, then
 /// `{"type":"frame","burst":N,"t":…,"src":…,"layers":[{"n","k","f":[x,y,w,h],"o","a"}]}`.

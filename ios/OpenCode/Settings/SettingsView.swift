@@ -28,7 +28,7 @@ struct SessionSettingsView: View {
   let navigator: SettingsNavigator
   /// Back at the root closes Settings.
   let onClose: () -> Void
-  @Shared(.appTheme) private var appTheme = .system
+  @Shared(.appTheme) private var appTheme = .openwork
   @Shared(.voiceModeEnabled) private var voiceModeEnabled = false
 #if !APP_STORE
   @Shared(.developerMode) private var developerMode = false

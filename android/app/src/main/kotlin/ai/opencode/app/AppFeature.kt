@@ -278,8 +278,8 @@ class AppFeature : Reducer<AppFeature.State, AppFeature.Action> {
         fun errorReport(appVersion: String, build: String, generatedAt: java.time.Instant): String? {
             val message = errorMessage ?: return null
             val lines = mutableListOf(
-                "OpenCode connection error",
-                "App: OpenCode $appVersion ($build)",
+                "OpenWork connection error",
+                "App: OpenWork $appVersion ($build)",
                 "Report generated at: ${java.time.format.DateTimeFormatter.ISO_INSTANT.format(generatedAt.truncatedTo(java.time.temporal.ChronoUnit.SECONDS))}",
             )
             errorContext?.let { context ->
@@ -1037,46 +1037,31 @@ class AppFeature : Reducer<AppFeature.State, AppFeature.Action> {
         // Adopt the complete winning target, not a URL combined with form auth, in the address
         // order it was entered or paired with.
         val saved = server.keepingAddressOrder(attempt.server)
-        var next = state.copy(connection = State.Connection.LoadingHome(server)).load(saved)
+        val next = state.copy(connection = State.Connection.LoadingHome(server)).load(saved)
         // An edited entry is replaced only after its sessions load.
-        val forgotten = ArrayList<Effect<Action>>()
-        if (next.editingSavedServer == null) {
-            // Re-pairing can give a saved server a new identity; forget the old one's now, since
-            // remembering this one drops it whatever the sessions' read does.
-            val superseded = next.knownServers
-                .filter { server.supersedes(it) && it.persistenceID != server.persistenceID }
-                .map { it.persistenceID }.toSet().sorted()
-            superseded.forEach { id ->
-                val reduced = forgetIdentity(id, next)
-                next = reduced.state
-                forgotten += reduced.effect
-            }
-            saved.remember()
-        }
+        if (next.editingSavedServer == null) saved.remember()
         val client = dependency(OpenCodeClient)
         val readsArchived = attempt.switchesBack
         return Reduced(
             next,
-            Effect.merge(
-                forgotten + Effect.run<Action> { send ->
-                    coroutineScope {
-                        val archived = async {
-                            if (!readsArchived) return@async emptyList()
-                            try {
-                                client.archivedSessions(server, "", InboxSidebarFeature.ARCHIVED_LIMIT)
-                            } catch (error: OpenCodeClientError) {
-                                emptyList()
-                            }
-                        }
-                        val result = try {
-                            Result.success(client.homeSnapshot(server))
+            Effect.run<Action> { send ->
+                coroutineScope {
+                    val archived = async {
+                        if (!readsArchived) return@async emptyList()
+                        try {
+                            client.archivedSessions(server, "", InboxSidebarFeature.ARCHIVED_LIMIT)
                         } catch (error: OpenCodeClientError) {
-                            Result.failure(error)
+                            emptyList()
                         }
-                        send(Action.HomeResponse(action.attemptID, result, archived.await()))
                     }
-                }.cancellable(CancelID.Home, cancelInFlight = true),
-            ),
+                    val result = try {
+                        Result.success(client.homeSnapshot(server))
+                    } catch (error: OpenCodeClientError) {
+                        Result.failure(error)
+                    }
+                    send(Action.HomeResponse(action.attemptID, result, archived.await()))
+                }
+            }.cancellable(CancelID.Home, cancelInFlight = true),
         )
     }
 

@@ -178,7 +178,7 @@ class VoiceOpenLinkFeature : Reducer<VoiceOpenLinkFeature.State, VoiceOpenLinkFe
             "http", "javascript", "vbscript", "file", "data", "blob", "about",
             "tel", "telprompt", "sms", "mms", "imessage", "facetime", "facetime-audio", "facetime-group",
             "mailto", "message", "shortcuts", "workflow", "itms-services",
-            "opencode", "opencode-ios",
+            "openwork", "opencode", "opencode-ios",
             "intent", "content", "android-app",
         )
 

@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$sとペアリングしますか？</string>
-    <string name="app_pairing_confirm_try_one">OpenCodeは%1$sへの接続を試し、最初に応答したアドレスに切り替えます。</string>
-    <string name="app_pairing_confirm_pair_one">OpenCodeは%1$sとペアリングし、接続先を切り替えます。</string>
-    <string name="app_pairing_confirm_try_two">OpenCodeは%1$sと%2$sへの接続を試し、最初に応答したアドレスに切り替えます。</string>
-    <string name="app_pairing_confirm_try_many">OpenCodeは%1$s、%2$sへの接続を試し、最初に応答したアドレスに切り替えます。</string>
+    <string name="app_pairing_confirm_try_one">OpenWorkは%1$sへの接続を試し、最初に応答したアドレスに切り替えます。</string>
+    <string name="app_pairing_confirm_pair_one">OpenWorkは%1$sとペアリングし、接続先を切り替えます。</string>
+    <string name="app_pairing_confirm_try_two">OpenWorkは%1$sと%2$sへの接続を試し、最初に応答したアドレスに切り替えます。</string>
+    <string name="app_pairing_confirm_try_many">OpenWorkは%1$s、%2$sへの接続を試し、最初に応答したアドレスに切り替えます。</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$sの保存済み認証情報が置き換わる場合があります。</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

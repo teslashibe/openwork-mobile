@@ -11,9 +11,14 @@ struct BrowserLinkPolicyTests {
 
   @Test func publicWebLinksOpenInTheBrowserOnlyWhileItsOn() {
     let page = url("https://developer.apple.com/documentation/webkit/webpage")
-    #expect(BrowserLinkPolicy.route(page, inAppBrowser: true) == .inAppBrowser(page))
     #expect(BrowserLinkPolicy.route(page, inAppBrowser: false) == .system)
+#if APP_STORE
+    #expect(BrowserLinkPolicy.route(page, inAppBrowser: true) == .system)
+    #expect(BrowserLinkPolicy.route(url("http://example.com/a?b=c"), inAppBrowser: true) == .system)
+#else
+    #expect(BrowserLinkPolicy.route(page, inAppBrowser: true) == .inAppBrowser(page))
     #expect(BrowserLinkPolicy.route(url("http://example.com/a?b=c"), inAppBrowser: true) == .inAppBrowser(url("http://example.com/a?b=c")))
+#endif
   }
 
   @Test func filesStillOpenInTheViewer() {

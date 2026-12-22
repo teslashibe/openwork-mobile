@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Surat goşundysy: %1$d / %2$d</string>
     <string name="composer_photo_viewer_image_format">Surat</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode üçin mikrofona giriş ýapyk. Sazlamalarda açyň.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork üçin mikrofona giriş ýapyk. Sazlamalarda açyň.</string>
     <string name="composer_dictation_locale_unsupported">Diliňiz üçin ses bilen ýazmak entek elýeterli däl.</string>
     <string name="composer_dictation_audio_unavailable">Ses bilen ýazmak üçin ses sessiýasyny başladyp bolmady.</string>
     <string name="composer_dictation_recognizer_failed">Sesi tekste öwrüp bolmady (ýalňyşlyk %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Sebäp</string>
     <string name="composer_request_failed">Talap başa barmady</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode üçin ýerleşişe giriş ýapyk. Sazlamalarda açyň.</string>
+    <string name="composer_location_denied">OpenWork üçin ýerleşişe giriş ýapyk. Sazlamalarda açyň.</string>
     <string name="composer_location_unavailable">Ýerleşýän ýeriňizi tapyp bolmady.</string>
     <string name="composer_request_yes">Hawa</string>
     <string name="composer_request_no">Ýok</string>

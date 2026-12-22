@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Allt</string>
     <string name="settings_notifications_level_attention">Endast när jag behövs</string>
     <string name="settings_notifications_off_footer">Få en avisering när en session blir klar, ställer en fråga eller behöver behörighet.</string>
-    <string name="settings_notifications_blocked_footer">Aviseringar är avstängda för OpenCode i Androids inställningar.</string>
+    <string name="settings_notifications_blocked_footer">Aviseringar är avstängda för OpenWork i Androids inställningar.</string>
     <string name="settings_notifications_unsupported_footer">Den här servern stöder inte aviseringar. Uppdatera OpenCode på din dator.</string>
     <string name="settings_notifications_open_android_settings">Öppna Android-inställningar</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">Anslut %1$s</string>
     <string name="settings_connections_methods_description">Välj hur du vill ansluta %1$s.</string>
     <string name="settings_connections_environment_only">%1$s har konfigurerats med miljövariabler på %2$s. Det finns inget att ansluta från denna %3$s.</string>
-    <string name="settings_connections_key_description">Ange din API-nyckel för %1$s om du vill använda modeller från %1$s i OpenCode.</string>
+    <string name="settings_connections_key_description">Ange din API-nyckel för %1$s om du vill använda modeller från %1$s i OpenWork.</string>
     <string name="settings_connections_key_label">API-nyckel för %1$s</string>
     <string name="settings_connections_continue">Fortsätt</string>
     <string name="settings_connections_skip">Hoppa över</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Urklipp innehåller ingen parkopplingslänk. Kopiera länken som opencode pair skriver ut och försök igen.</string>
     <string name="settings_pairing_point_camera">Rikta kameran mot QR-koden</string>
     <string name="settings_pairing_paste_link">Klistra in parkopplingslänk</string>
-    <string name="settings_pairing_computer_hint">Öppna Inställningar → Parkoppling i OpenCode på datorn, eller kör %1$s i en terminal.</string>
+    <string name="settings_pairing_computer_hint">Öppna Inställningar → Parkoppling i OpenWork / OpenCode på datorn, eller kör %1$s i en terminal.</string>
 </resources>

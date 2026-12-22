@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s хослуулах уу?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode нь %1$s хаягийг шалгаад эхэлж хариу өгсөн хаяг руу шилжинэ.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode нь %1$s хослуулаад түүн рүү шилжинэ.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode нь %1$s болон %2$s хаягийг шалгаад эхэлж хариу өгсөн хаяг руу шилжинэ.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode нь %1$s, мөн %2$s хаягийг шалгаад эхэлж хариу өгсөн хаяг руу шилжинэ.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork нь %1$s хаягийг шалгаад эхэлж хариу өгсөн хаяг руу шилжинэ.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork нь %1$s хослуулаад түүн рүү шилжинэ.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork нь %1$s болон %2$s хаягийг шалгаад эхэлж хариу өгсөн хаяг руу шилжинэ.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork нь %1$s, мөн %2$s хаягийг шалгаад эхэлж хариу өгсөн хаяг руу шилжинэ.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s серверт хадгалсан нэвтрэх мэдээлэл солигдож болзошгүй.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

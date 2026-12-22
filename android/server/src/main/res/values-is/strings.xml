@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Þessi netþjónn styður ekki vistun í skjalasafn. Uppfærðu OpenCode á tölvunni þinni.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode hefur ekki leyfi til að tengjast tækjum á staðarnetinu þínu. Kveiktu á „Nálæg tæki“ fyrir OpenCode í stillingum og reyndu svo aftur.</string>
+    <string name="server_local_network_denied">OpenWork hefur ekki leyfi til að tengjast tækjum á staðarnetinu þínu. Kveiktu á „Nálæg tæki“ fyrir OpenWork í stillingum og reyndu svo aftur.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Ónefnd seta</string>

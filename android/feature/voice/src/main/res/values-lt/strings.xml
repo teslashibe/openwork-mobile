@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Skambučiai</string>
-    <string name="voice_notification_channel_description">Vykstantys OpenCode skambučiai</string>
+    <string name="voice_notification_channel_description">Vykstantys OpenWork skambučiai</string>
     <string name="voice_notification_connecting">Jungiamasi…</string>
     <string name="voice_notification_reconnecting">Jungiamasi iš naujo…</string>
     <string name="voice_notification_call_ended">Skambutis baigtas</string>

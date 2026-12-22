@@ -58,7 +58,10 @@ extension AppFeature {
     }
     state.home?.switchingTo = nil
     if let reason {
-      let note = ServerSwitchNote(server: target, returnedTo: home.server.friendlyName, reason: reason)
+      let servers = state.savedServers
+      let label = target.drawerName(among: servers)
+      let note = ServerSwitchNote(server: target, returnedTo: home.server.drawerName(among: servers), reason: reason,
+                                  targetLabel: label == target.friendlyName ? nil : label)
       state.home?.serverSwitchNote = note
       state.home?.serverReachability[target.persistenceID] = note.reachability
     }

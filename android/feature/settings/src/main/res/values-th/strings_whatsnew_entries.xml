@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">การทำงานของแอปและทางลัด</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">เริ่มการโทรหรือเซสชัน หรือส่งข้อความผ่าน App Actions ของ Google Assistant ทางลัดแอป หรือการตั้งค่าด่วน</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">กดไอคอนแอปค้างเพื่อดูเซสชันล่าสุด</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">พูดว่า “Hey Google เริ่มโทรด้วยเสียงใน OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">พูดว่า “Hey Google เริ่มโทรด้วยเสียงใน OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">ลูกแก้วสถานะ</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">ส่งจากแผงแชร์</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">แชร์สิ่งต่างๆ ไปยัง OpenCode เลือกเซสชัน เพิ่มข้อความ แล้วส่งได้โดยไม่ต้องเปิดแอป</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">แชร์สิ่งต่างๆ ไปยัง OpenWork เลือกเซสชัน เพิ่มข้อความ แล้วส่งได้โดยไม่ต้องเปิดแอป</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">เซสชันล่าสุดจะแสดงในแถวบนสุดของแผงแชร์</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">ไฟล์ JSON และไฟล์ส่งออกจะแนบเป็นไฟล์โดยคงชื่อเดิมไว้</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">ดำเนินการต่อใน OpenCode จะเปิดเซสชันพร้อมสิ่งที่คุณแชร์ในช่องข้อความ</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">ดำเนินการต่อใน OpenWork จะเปิดเซสชันพร้อมสิ่งที่คุณแชร์ในช่องข้อความ</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">หากส่งไม่ได้ ส่งภายหลังจะส่งให้เมื่อคุณเปิดแอปครั้งถัดไป</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">แชร์ภาพหน้าจอไปยัง OpenCode พิมพ์คำถาม แล้วแตะส่ง</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">แชร์ภาพหน้าจอไปยัง OpenWork พิมพ์คำถาม แล้วแตะส่ง</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">คีย์บอร์ดเลื่อนตามแถบด้านข้าง</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">เริ่มโทรใช้โทรในเซสชันที่เลือกหรือเซสชันใหม่ได้ หากไม่ได้เปลี่ยน จะโทรในเซสชันที่คุณดูล่าสุด</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">เลือกจากเซสชันที่ปักหมุดและเซสชันล่าสุด โดยไทล์จะแสดงชื่อปัจจุบันของเซสชัน</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">ไทล์แค่เปิดแอป จะไม่มีการส่งอะไรจนกว่าคุณจะพูดหรือพิมพ์</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">เปิดการตั้งค่าด่วน แตะแก้ไข แล้วลากไทล์เปิดเซสชันของ OpenCode ไปวาง</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">เปิดการตั้งค่าด่วน แตะแก้ไข แล้วลากไทล์เปิดเซสชันของ OpenWork ไปวาง</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">แป้นพิมพ์ไม่บังการตั้งค่า</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">แอนิเมชันบานเมื่อเปิดแอป</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">เมื่อเริ่มเปิดแอปใหม่ โลโก้ OpenCode จะหดเข้าแล้วบานออกเข้าสู่เซสชันของคุณ</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">เมื่อเริ่มเปิดแอปใหม่ โลโก้ OpenWork จะหดเข้าแล้วบานออกเข้าสู่เซสชันของคุณ</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">ลากเซสชันเพื่อปักหมุด</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">เปิดแอปแบบเรียบง่าย</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode เปิดด้วยหน้าจอเรียบๆ แล้วไปยังเซสชันทันทีที่พร้อม โดยไม่มีภาพเคลื่อนไหวขณะโหลด</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork เปิดด้วยหน้าจอเรียบๆ แล้วไปยังเซสชันทันทีที่พร้อม โดยไม่มีภาพเคลื่อนไหวขณะโหลด</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">เสียงการโทรที่นุ่มนวลขึ้น</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">เชื่อมต่อเซิร์ฟเวอร์ได้เสถียรขึ้น</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode จะลองทุกที่อยู่ของเซิร์ฟเวอร์พร้อมกัน แล้วใช้ที่อยู่ที่ตอบก่อน จึงเชื่อมต่อใหม่ได้เมื่อคุณออกจากบ้าน โดยไม่ต้องปิดแล้วเปิด VPN</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork จะลองทุกที่อยู่ของเซิร์ฟเวอร์พร้อมกัน แล้วใช้ที่อยู่ที่ตอบก่อน จึงเชื่อมต่อใหม่ได้เมื่อคุณออกจากบ้าน โดยไม่ต้องปิดแล้วเปิด VPN</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">ที่อยู่ที่เคยใช้ได้บนเครือข่ายที่บ้านจะไม่ถูกลองก่อนเสมอเมื่ออยู่ที่อื่นอีกแล้ว</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">การเชื่อมต่อหลุดชั่วครู่ การปลดล็อก%1$sของคุณ หรือการดึงการตั้งค่าด่วนลงมา จะไม่แสดงแบนเนอร์กะพริบขึ้นมาอีก สถานะ “กำลังเชื่อมต่อใหม่” จะแสดงหลังผ่านไปไม่กี่วินาที และ “ออฟไลน์” หลังประมาณ 12 วินาที หรือ 4 วินาทีเมื่อ%1$sของคุณไม่มีเครือข่าย</string>
     <string name="settings_whatsnew_entry_server_addresses_example">เปิดเซสชันบนเซิร์ฟเวอร์ที่จับคู่ผ่าน Tailscale แล้วปิด Wi-Fi และทำงานต่อได้เลย</string>

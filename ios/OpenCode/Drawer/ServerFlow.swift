@@ -53,11 +53,12 @@ nonisolated struct ServerSwitchNote: Equatable, Sendable {
   /// The name of the server it went back to.
   var returnedTo: String
   var reason: Reason
+  var targetLabel: String? = nil
 
   var title: String { "Switched back to \(returnedTo)" }
 
   var detail: String {
-    let name = server.friendlyName
+    let name = targetLabel ?? server.friendlyName
     switch reason {
     case let .timedOut(seconds):
       let shown = seconds.rounded() == seconds ? String(Int(seconds)) : String(format: "%.1f", seconds)

@@ -21,10 +21,10 @@
     <string name="settings_resonance_clipboard_empty">الحافظة فارغة</string>
     <string name="settings_resonance_link_problem">أدخل رابط إقران كاملًا من الإعدادات ← الإقران أو عبر opencode pair --remote.</string>
     <string name="settings_resonance_title">الإقران مع الكمبيوتر</string>
-    <string name="settings_resonance_mode_label">مكان تشغيل OpenCode</string>
+    <string name="settings_resonance_mode_label">مكان تشغيل OpenWork</string>
     <string name="settings_resonance_mode_desktop">سطح المكتب</string>
     <string name="settings_resonance_mode_cli">CLI</string>
-    <string name="settings_resonance_desktop_step_open">افتح **OpenCode** على الكمبيوتر</string>
+    <string name="settings_resonance_desktop_step_open">افتح **OpenWork / OpenCode** على الكمبيوتر</string>
     <string name="settings_resonance_desktop_step_settings">انتقل إلى **الإعدادات ← الإقران**</string>
     <string name="settings_resonance_desktop_step_pair">انقر على **إقران جهاز**</string>
     <string name="settings_resonance_cli_step_run">شغّل في المحطة الطرفية</string>

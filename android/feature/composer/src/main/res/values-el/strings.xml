@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Συνημμένη εικόνα %1$d από %2$d</string>
     <string name="composer_photo_viewer_image_format">Εικόνα</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Η πρόσβαση στο μικρόφωνο είναι ανενεργή για το OpenCode. Ενεργοποιήστε την στις Ρυθμίσεις.</string>
+    <string name="composer_dictation_microphone_denied">Η πρόσβαση στο μικρόφωνο είναι ανενεργή για το OpenWork. Ενεργοποιήστε την στις Ρυθμίσεις.</string>
     <string name="composer_dictation_locale_unsupported">Η υπαγόρευση δεν είναι ακόμη διαθέσιμη στη γλώσσα σας.</string>
     <string name="composer_dictation_audio_unavailable">Η υπαγόρευση δεν μπόρεσε να ξεκινήσει συνεδρία ήχου.</string>
     <string name="composer_dictation_recognizer_failed">Αδυναμία μεταγραφής υπαγόρευσης (σφάλμα %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Αιτία</string>
     <string name="composer_request_failed">Το αίτημα απέτυχε</string>
     <!-- Location -->
-    <string name="composer_location_denied">Η πρόσβαση στην τοποθεσία είναι ανενεργή για το OpenCode. Ενεργοποιήστε την στις Ρυθμίσεις.</string>
+    <string name="composer_location_denied">Η πρόσβαση στην τοποθεσία είναι ανενεργή για το OpenWork. Ενεργοποιήστε την στις Ρυθμίσεις.</string>
     <string name="composer_location_unavailable">Αδυναμία εύρεσης της τοποθεσίας σας.</string>
     <string name="composer_request_yes">Ναι</string>
     <string name="composer_request_no">Όχι</string>

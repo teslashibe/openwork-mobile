@@ -162,7 +162,7 @@ class AppFeatureTests {
         assertEquals(OpenCodePairingLink(origin = "https://mini-trial.taila8e7c7.ts.net:4196", code = "Ab3_x-9Q"), pathForm)
 
         val roundTrip = multiple!!.deepLinkURL
-        assertEquals("opencode-ios", URI(roundTrip).scheme)
+        assertEquals("openwork", URI(roundTrip).scheme)
         assertEquals(multiple, OpenCodePairingLink.decode(roundTrip))
         assertTrue(OpenCodePairingLink.shouldHandleOpenURL(roundTrip))
     }
@@ -237,7 +237,7 @@ class AppFeatureTests {
             // A second attempt (e.g. after a browser preview consumed the code) fails once with 401 and no retry.
             val error = expectClientError { OpenCodeClient.liveValue.redeemPairing(link) }
             assertEquals(401, error.statusCode)
-            assertEquals("This pairing code expired or was already used. Pairing links work once and expire quickly—link previews in Messages or Slack can use them up. Get a new code from Settings › Pairing in OpenCode Desktop or run `opencode pair --remote`.", error.message)
+            assertEquals("This pairing code expired or was already used. Pairing links work once and expire quickly—link previews in Messages or Slack can use them up. Get a new code from Settings › Pairing in OpenWork / OpenCode Desktop or run `opencode pair --remote`.", error.message)
             assertEquals(2, fixture.requests.count { it.path == "/auth/connect/synth_code_1" })
         } finally {
             fixture.close()

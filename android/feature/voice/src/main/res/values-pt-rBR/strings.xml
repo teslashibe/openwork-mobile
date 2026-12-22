@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Chamadas</string>
-    <string name="voice_notification_channel_description">Chamadas do OpenCode em andamento</string>
+    <string name="voice_notification_channel_description">Chamadas do OpenWork em andamento</string>
     <string name="voice_notification_connecting">Conectando…</string>
     <string name="voice_notification_reconnecting">Reconectando…</string>
     <string name="voice_notification_call_ended">Chamada encerrada</string>

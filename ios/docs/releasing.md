@@ -1,6 +1,10 @@
 # Versioning, TestFlight, and beta feedback
 
-The short rules are in AGENTS.md. This is the detail.
+## S’more OpenWork
+
+The first iOS source preview is 0.1.0, build 1. `Project.swift` sets the same version for all targets and includes `APP_STORE` in every configuration to exclude developer uploads. The app needs a native build, simulator and device checks, provisioning for the app and extensions, and a S’more App Store Connect record before distribution.
+
+The remaining notes describe upstream OpenCode. Its Apple accounts, version numbers and release automation belong to Anomaly. Never use them to publish OpenWork.
 
 ## Versions
 

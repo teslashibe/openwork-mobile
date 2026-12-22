@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Veprime dhe shkurtore</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Nis një thirrje a sesion ose dërgo një mesazh nga veprimet e aplikacionit në Google Assistant, shkurtoret e aplikacionit ose cilësimet e shpejta.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Mbaje shtypur ikonën e aplikacionit për të parë sesionet e fundit.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Thuaj “Hey Google, nis një thirrje zanore në OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Thuaj “Hey Google, nis një thirrje zanore në OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Sfera e statusit</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Dërgo nga paneli i ndarjes</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Ndaj çfarëdo në OpenCode, zgjidh një sesion, shto një mesazh dhe dërgoje pa hapur aplikacionin.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Ndaj çfarëdo në OpenWork, zgjidh një sesion, shto një mesazh dhe dërgoje pa hapur aplikacionin.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Sesionet e tua të fundit shfaqen në rreshtin e sipërm të panelit të ndarjes.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">Skedarët JSON dhe eksportet bashkëngjiten si skedarë me emrat e tyre të pandryshuar.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Vazhdo në OpenCode hap sesionin me përmbajtjen që ndave në kutinë e mesazhit.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Vazhdo në OpenWork hap sesionin me përmbajtjen që ndave në kutinë e mesazhit.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Nëse dërgimi dështon, Dërgo më vonë e dërgon herën tjetër që hap aplikacionin.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ndaj një pamje ekrani me OpenCode, shkruaj një pyetje dhe prek Dërgo</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ndaj një pamje ekrani me OpenWork, shkruaj një pyetje dhe prek Dërgo</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastiera rrëshqet me panelin anësor</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Nis thirrjen mund të nisë një thirrje në një sesion që zgjedh ose në një sesion të ri. Nëse nuk e ndryshon, përdor sesionin që pe së fundi.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Zgjidh nga sesionet e fiksuara dhe të fundit; butoni tregon titullin aktual të sesionit.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Butonat vetëm hapin aplikacionin: asgjë nuk dërgohet derisa të flasësh ose të shkruash.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Hap Cilësimet e shpejta, prek Redakto dhe tërhiq në vend butonin Hap sesionin të OpenCode</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Hap Cilësimet e shpejta, prek Redakto dhe tërhiq në vend butonin Hap sesionin të OpenWork</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Tastiera nuk mbulon cilësimet</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Animacion hapjeje</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Kur aplikacioni hapet nga e para, logoja e OpenCode tkurret e më pas zgjerohet për të shfaqur sesionin tënd.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Kur aplikacioni hapet nga e para, logoja e OpenWork tkurret e më pas zgjerohet për të shfaqur sesionin tënd.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Tërhiq një sesion për ta fiksuar</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Nisje e thjeshtë</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode hapet me një ekran të thjeshtë dhe kalon drejt te sesioni yt sapo të jetë gati, pa animacion ngarkimi.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork hapet me një ekran të thjeshtë dhe kalon drejt te sesioni yt sapo të jetë gati, pa animacion ngarkimi.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Tinguj më të butë thirrjeje</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Lidhje më të qëndrueshme me serverin</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode provon njëkohësisht të gjitha adresat e serverit dhe përdor të parën që përgjigjet, që të rilidhet kur del nga shtëpia pa pasur nevojë të fikësh e të ndezësh VPN-në.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork provon njëkohësisht të gjitha adresat e serverit dhe përdor të parën që përgjigjet, që të rilidhet kur del nga shtëpia pa pasur nevojë të fikësh e të ndezësh VPN-në.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Një adresë që funksionoi në rrjetin e shtëpisë nuk provohet më e para kudo tjetër.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Kur ka një ndërprerje të shkurtër, kur zhbllokon këtë %1$s ose kur tërheq poshtë Cilësimet e shpejta, nuk shfaqet më një baner. \"Po rilidhet\" shfaqet pas disa sekondash, ndërsa \"Jashtë linje\" pas rreth 12 sekondash, ose 4 kur ky %1$s nuk ka rrjet.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Me një sesion të hapur në një server të çiftuar me Tailscale, fik Wi-Fi dhe vazhdo punën</string>

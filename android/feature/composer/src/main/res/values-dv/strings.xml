@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">%2$d ގެ ތެރެއިން %1$d ވަނަ ފޮޓޯ އެޓޭޗްމަންޓް</string>
     <string name="composer_photo_viewer_image_format">ފޮޓޯ</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode އަށް މައިކްރޮފޯން ބޭނުންކުރުން ވަނީ އޮފްކޮށްފައި. ސެޓިންގްސްއިން ހުއްދަ ދޭ.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork އަށް މައިކްރޮފޯން ބޭނުންކުރުން ވަނީ އޮފްކޮށްފައި. ސެޓިންގްސްއިން ހުއްދަ ދޭ.</string>
     <string name="composer_dictation_locale_unsupported">ތިބާގެ ބަހަށް އަޑުން ލިޔުން އަދި ލިބެން ނެތް.</string>
     <string name="composer_dictation_audio_unavailable">އަޑުން ލިޔުމަށް އޯޑިއޯ ސެޝަނެއް ނުފެށުނު.</string>
     <string name="composer_dictation_recognizer_failed">އަޑު ލިޔުމަށް ބަދަލު ނުކުރެވުނު (އެރަރ %1$d)</string>
@@ -196,7 +196,7 @@
     <string name="composer_request_reason_description">ސަބަބު</string>
     <string name="composer_request_failed">ރިކުއެސްޓް ނާކާމިޔާބުވެއްޖެ</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode އަށް ސަރަހައްދު ބޭނުންކުރުން ވަނީ އޮފްކޮށްފައި. ސެޓިންގްސްއިން އޮންކުރާ.</string>
+    <string name="composer_location_denied">OpenWork އަށް ސަރަހައްދު ބޭނުންކުރުން ވަނީ އޮފްކޮށްފައި. ސެޓިންގްސްއިން އޮންކުރާ.</string>
     <string name="composer_location_unavailable">ތިބާގެ ސަރަހައްދު ނުހޯދުނު.</string>
     <string name="composer_request_yes">އާނ</string>
     <string name="composer_request_no">ނޫން</string>

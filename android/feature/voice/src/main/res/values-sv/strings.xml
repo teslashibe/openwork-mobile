@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Samtal</string>
-    <string name="voice_notification_channel_description">Pågående OpenCode-samtal</string>
+    <string name="voice_notification_channel_description">Pågående OpenWork-samtal</string>
     <string name="voice_notification_connecting">Ansluter…</string>
     <string name="voice_notification_reconnecting">Återansluter…</string>
     <string name="voice_notification_call_ended">Samtalet avslutades</string>

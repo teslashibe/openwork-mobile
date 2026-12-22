@@ -30,12 +30,12 @@ data class OpenCodePairingLink(
 
     /**
      * A custom-scheme deep link that opens the app without a web preview fetching (and
-     * spending) the code: `opencode-ios://pair?code=…&url=…`.
+     * spending) the code: `openwork://pair?code=…&url=…`.
      */
     val deepLinkURL: String
         get() {
             val items = listOf("code" to code) + candidateOrigins.map { "url" to it } + listOfNotNull(name?.let { "name" to it })
-            return "opencode-ios://pair?" + items.joinToString("&") {
+            return "openwork://pair?" + items.joinToString("&") {
                 percentEncodeQueryComponent(it.first) + "=" + percentEncodeQueryComponent(it.second)
             }
         }
@@ -182,7 +182,7 @@ data class OpenCodePairingLink(
         fun isPairingScheme(text: String): Boolean {
             val parts = UrlParts.parse(text.trimmedWhitespace()) ?: return false
             val scheme = parts.scheme?.lowercase() ?: return false
-            if (scheme != "opencode" && scheme != "opencode-ios") return false
+            if (scheme != "openwork" && scheme != "opencode" && scheme != "opencode-ios") return false
             val host = parts.host?.lowercase() ?: return false
             return host == "pair" || host == "connect"
         }

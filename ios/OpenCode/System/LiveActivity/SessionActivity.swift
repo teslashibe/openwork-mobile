@@ -34,7 +34,7 @@ nonisolated struct SessionActivityAttributes: ActivityAttributes, Hashable {
   /// tapped notification (`SystemAction(url:)`).
   var url: URL? {
     var components = URLComponents()
-    components.scheme = "opencode"
+    components.scheme = "openwork"
     components.host = "session"
     components.path = "/" + sessionID
     components.queryItems = [URLQueryItem(name: "server", value: serverKey)]

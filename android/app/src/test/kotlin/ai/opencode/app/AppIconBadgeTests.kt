@@ -57,7 +57,7 @@ class AppIconBadgeTests {
     }
 
     @Test
-    fun rePairingForgetsTheOldIdentityEvenWhenItsSessionsFailToLoad() = runTest {
+    fun anotherUsernameKeepsTheOriginalIdentityWhenItsSessionsFailToLoad() = runTest {
         val old = OpenCodeServer(url = "http://192.168.1.20:4096", username = "opencode", password = "old")
         val repaired = OpenCodeServer(url = old.url, username = "kit", password = "new")
         val forgotten = Forgotten()
@@ -75,9 +75,9 @@ class AppIconBadgeTests {
         store.receiveCase<AppFeature.Action.HealthResponse>()
         store.receiveCase<AppFeature.Action.HomeResponse>()
         store.finish()
-        assertEquals(listOf(repaired), savedServers)
-        assertEquals(listOf(old.persistenceID), forgotten.notifications.value)
-        assertEquals(listOf(ShareConversation.serverKey(old.persistenceID)), forgotten.system.value)
+        assertEquals(listOf(repaired, old), savedServers)
+        assertTrue(forgotten.notifications.value.isEmpty())
+        assertTrue(forgotten.system.value.isEmpty())
     }
 
     private fun kotlinx.coroutines.test.TestScope.makeEditedServerStore(

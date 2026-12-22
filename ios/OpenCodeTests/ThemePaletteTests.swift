@@ -1,6 +1,7 @@
 import ComposableArchitecture
 import Foundation
 import Sharing
+import SwiftUI
 import Testing
 import UIKit
 @testable import OpenCode
@@ -9,7 +10,7 @@ import UIKit
 struct ThemePaletteTests {
   @Test func allCuratedThemesResolveLightAndDarkPalettes() {
     #expect(AppTheme.allCases.map(\.rawValue) == [
-      "system", "oc-2", "tokyonight", "catppuccin", "dracula", "rosepine", "github",
+      "openwork", "system", "oc-2", "tokyonight", "catppuccin", "dracula", "rosepine", "github",
     ])
 
     for theme in AppTheme.allCases {
@@ -69,13 +70,31 @@ struct ThemePaletteTests {
     }
   }
 
+  @Test func openworkSettingsCardsFollowTheLightAndDarkPalette() {
+    let light = SettingsThemeSurface(theme: .openwork, isDark: false)
+    let dark = SettingsThemeSurface(theme: .openwork, isDark: true)
+    #expect(light.groupedCard == .white)
+    #expect(light.accent == ThemePalette.openwork.light.link.color)
+    #expect(light.groupedCanvas == ThemePalette.openwork.light.canvasWeak.color)
+    #expect(dark.groupedCard == ThemePalette.openwork.dark.userBubble.color)
+    #expect(dark.groupedCanvas == ThemePalette.openwork.dark.canvas.color)
+  }
+
   @Test func oklchDerivedSwatchesAndDiffsHaveConsistentPerceptualLightnessAndHue() {
     for theme in AppTheme.allCases where theme != .system {
       let def = ThemePalette.definition(for: theme)
 
-      // Dark swatch accent dot sits at L ~= 0.78; light swatch accent dot sits at L ~= 0.52.
-      #expect(abs(def.dark.swatchAccent.oklch.L - 0.78) < 0.015, "\(theme.title) dark swatchAccent L=\(def.dark.swatchAccent.oklch.L)")
-      #expect(abs(def.light.swatchAccent.oklch.L - 0.52) < 0.015, "\(theme.title) light swatchAccent L=\(def.light.swatchAccent.oklch.L)")
+      if theme == .openwork {
+        #expect(def.light.canvas == ThemeRGBA(r: 251 / 255, g: 250 / 255, b: 246 / 255))
+        #expect(def.dark.canvas == ThemeRGBA(r: 8 / 255, g: 8 / 255, b: 8 / 255))
+        for variant in [def.light, def.dark] {
+          #expect(variant.swatchAccent == ThemeRGBA(r: 1, g: 106 / 255, b: 43 / 255))
+          #expect(variant.accent.highContrastForeground.contrastRatio(against: variant.accent) >= 4.5)
+        }
+      } else {
+        #expect(abs(def.dark.swatchAccent.oklch.L - 0.78) < 0.015, "\(theme.title) dark swatchAccent L=\(def.dark.swatchAccent.oklch.L)")
+        #expect(abs(def.light.swatchAccent.oklch.L - 0.52) < 0.015, "\(theme.title) light swatchAccent L=\(def.light.swatchAccent.oklch.L)")
+      }
 
       // Swatch ring maintains a crisp perceptual lightness step from swatchCanvas, and the
       // three ThemeSwatchTile palette dots (swatchCanvas, swatchAccent, syntaxKeyword) are distinct.
@@ -139,11 +158,11 @@ struct ThemePaletteTests {
     #expect(ThemePalette.uiText.resolvedColor(with: tokyoDarkHighContrast) == variant.textStrong.uiColor)
 
     let window = UIWindow()
-    #expect(window.traitCollection.appTheme == .system)
+    #expect(window.traitCollection.appTheme == .openwork)
     window.traitOverrides.appTheme = .tokyonight
     #expect(window.traitCollection.appTheme == .tokyonight)
     ThemePalette.applyToWindows(theme: .catppuccin, colorScheme: .dark)
-    ThemePalette.applyToWindows(theme: .system, colorScheme: .system)
+    ThemePalette.applyToWindows(theme: .openwork, colorScheme: .system)
   }
 
   @Test func appearanceSettingsActionsPersistViaSharedAndPlaySelectionHaptic() async {
@@ -160,7 +179,7 @@ struct ThemePaletteTests {
       $0.haptics = .recording(recordedHaptics)
     }
 
-    @Shared(.appTheme) var appTheme = .system
+    @Shared(.appTheme) var appTheme = .openwork
     @Shared(.appearanceColorScheme) var colorScheme = .system
     @Shared(.returnKeySends) var returnKeySends = false
     $appTheme.withLock { $0 = .system }
@@ -199,9 +218,9 @@ struct ThemePaletteTests {
     #expect(snapshot.bubbleCornerRadius == 18)
     #expect(MarkdownStyle(store: tuningStore).paragraphGap == 16)
 
-    $appTheme.withLock { $0 = .system }
+    $appTheme.withLock { $0 = .openwork }
     $colorScheme.withLock { $0 = .system }
-    ThemePalette.applyToWindows(theme: .system, colorScheme: .system)
+    ThemePalette.applyToWindows(theme: .openwork, colorScheme: .system)
   }
 
   @Test func legacyTranscriptRhythmStorageIsCleanedUp() {

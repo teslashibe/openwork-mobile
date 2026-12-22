@@ -1,12 +1,12 @@
 {
   "fill" : {
-    "solid" : "display-p3:0.075,0.063,0.063,1.000"
+    "solid" : "srgb:0.086,0.086,0.086,1.000"
   },
   "groups" : [
     {
       "layers" : [
         {
-          "glass" : true,
+          "glass" : false,
           "image-name" : "logo.svg",
           "name" : "logo"
         }

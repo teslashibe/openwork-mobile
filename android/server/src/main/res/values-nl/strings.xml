@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Deze server ondersteunt archiveren niet. Werk OpenCode bij op je computer.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode mag geen verbinding maken met apparaten op je lokale netwerk. Schakel Apparaten in de buurt in voor OpenCode in Instellingen en probeer het opnieuw.</string>
+    <string name="server_local_network_denied">OpenWork mag geen verbinding maken met apparaten op je lokale netwerk. Schakel Apparaten in de buurt in voor OpenWork in Instellingen en probeer het opnieuw.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Naamloze sessie</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">Servergegevens laden mislukt</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Deze koppelcode is verlopen of al gebruikt. Koppelingslinks werken één keer en verlopen snel – linkvoorbeelden in Berichten of Slack kunnen ze al verbruiken. Haal een nieuwe code op via Instellingen › Koppelen in OpenCode Desktop of voer `opencode pair --remote` uit.</string>
+    <string name="server_error_pairing_expired">Deze koppelcode is verlopen of al gebruikt. Koppelingslinks werken één keer en verlopen snel – linkvoorbeelden in Berichten of Slack kunnen ze al verbruiken. Haal een nieuwe code op via Instellingen › Koppelen in OpenWork / OpenCode Desktop of voer `opencode pair --remote` uit.</string>
     <string name="server_error_pairing_unsupported">Kon niet koppelen omdat deze server geen koppelingslinks ondersteunt. Werk OpenCode Desktop of de CLI op je computer bij, of voer de server handmatig in.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">ခေါ်ဆိုမှုများ</string>
-    <string name="voice_notification_channel_description">လက်ရှိ OpenCode ခေါ်ဆိုမှုများ</string>
+    <string name="voice_notification_channel_description">လက်ရှိ OpenWork ခေါ်ဆိုမှုများ</string>
     <string name="voice_notification_connecting">ချိတ်ဆက်နေသည်…</string>
     <string name="voice_notification_reconnecting">ပြန်ချိတ်ဆက်နေသည်…</string>
     <string name="voice_notification_call_ended">ခေါ်ဆိုမှု ပြီးဆုံးပါပြီ</string>

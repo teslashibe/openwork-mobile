@@ -206,7 +206,7 @@ class LinkMenuTests {
 
         // Pairing URLs never offer Safari or the in-app browser, and copy/share the custom-scheme deep link.
         val pairingURL = "https://mini-trial.taila8e7c7.ts.net:4196/auth/connect/Ab3_x-9Q"
-        val expectedShareURL = "opencode-ios://pair?code=Ab3_x-9Q&url=https://mini-trial.taila8e7c7.ts.net:4196"
+        val expectedShareURL = "openwork://pair?code=Ab3_x-9Q&url=https://mini-trial.taila8e7c7.ts.net:4196"
         val browserOn = ExperimentalFeatures.enabling(setOf(ExperimentalFeature.inAppBrowser))
         assertTrue(LinkMenuAction.offers(pairingURL))
         assertTrue(LinkMenuAction.offers(expectedShareURL))
@@ -224,7 +224,7 @@ class LinkMenuTests {
         store.finish()
         assertEquals("Open in Safari must not open a single-use pairing URL", listOf(url), opened.value)
         assertEquals(
-            "Copy Link in transcript or in-app browser copies the non-fetching opencode-ios://pair link",
+            "Copy Link in transcript or in-app browser copies the non-fetching openwork://pair link",
             listOf(url, expectedShareURL, expectedShareURL),
             copied.value,
         )

@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Viðhengd mynd %1$d af %2$d</string>
     <string name="composer_photo_viewer_image_format">Mynd</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Slökkt er á aðgangi OpenCode að hljóðnema. Virkjaðu hann í stillingum.</string>
+    <string name="composer_dictation_microphone_denied">Slökkt er á aðgangi OpenWork að hljóðnema. Virkjaðu hann í stillingum.</string>
     <string name="composer_dictation_locale_unsupported">Talinnsláttur er ekki enn í boði á þínu tungumáli.</string>
     <string name="composer_dictation_audio_unavailable">Ekki tókst að hefja hljóðupptöku fyrir talinnslátt.</string>
     <string name="composer_dictation_recognizer_failed">Ekki tókst að breyta tali í texta (villa %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Ástæða</string>
     <string name="composer_request_failed">Beiðnin mistókst</string>
     <!-- Location -->
-    <string name="composer_location_denied">Slökkt er á aðgangi OpenCode að staðsetningu. Virkjaðu hann í stillingum.</string>
+    <string name="composer_location_denied">Slökkt er á aðgangi OpenWork að staðsetningu. Virkjaðu hann í stillingum.</string>
     <string name="composer_location_unavailable">Ekki tókst að finna staðsetningu þína.</string>
     <string name="composer_request_yes">Já</string>
     <string name="composer_request_no">Nei</string>

@@ -62,7 +62,7 @@
     <string name="server_error_archiving_unsupported">སར་བར་འདི་གིས་གཏན་མཛོད་ནང་བཞག་ནི་ལུ་རྒྱབ་སྐྱོར་མི་འབད། ཁྱོད་ཀྱི་གློག་རིག་གུ་ OpenCode དུས་མཐུན་བཟོ།</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode ལུ་ཁྱོད་ཀྱི་ས་གནས་ཡོངས་འབྲེལ་ནང་གི་ཐབས་འཕྲུལ་ཚུ་ལུ་མཐུད་ནིའི་གནང་བ་མིན་འདུག། སྒྲིག་སྟངས་ཚུ་ནང་ OpenCode གི་དོན་ལུ་ཉེ་འདབས་ཀྱི་ཐབས་འཕྲུལ་ཚུ་ཨོན་འབད་ཞིནམ་ལས་ བསྐྱར་དུ་ཚོད་ལྟ།</string>
+    <string name="server_local_network_denied">OpenWork ལུ་ཁྱོད་ཀྱི་ས་གནས་ཡོངས་འབྲེལ་ནང་གི་ཐབས་འཕྲུལ་ཚུ་ལུ་མཐུད་ནིའི་གནང་བ་མིན་འདུག། སྒྲིག་སྟངས་ཚུ་ནང་ OpenWork གི་དོན་ལུ་ཉེ་འདབས་ཀྱི་ཐབས་འཕྲུལ་ཚུ་ཨོན་འབད་ཞིནམ་ལས་ བསྐྱར་དུ་ཚོད་ལྟ།</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">མགོ་མིང་མེད་པའི་ལཱ་ཡུན།</string>

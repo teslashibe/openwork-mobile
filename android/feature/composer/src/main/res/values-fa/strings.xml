@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">تصویر پیوست %1$d از %2$d</string>
     <string name="composer_photo_viewer_image_format">تصویر</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">دسترسی به میکروفون برای OpenCode خاموش است. آن را در تنظیمات فعال کنید.</string>
+    <string name="composer_dictation_microphone_denied">دسترسی به میکروفون برای OpenWork خاموش است. آن را در تنظیمات فعال کنید.</string>
     <string name="composer_dictation_locale_unsupported">تایپ صوتی هنوز برای زبان شما در دسترس نیست.</string>
     <string name="composer_dictation_audio_unavailable">تایپ صوتی نتوانست جلسه صوتی را شروع کند.</string>
     <string name="composer_dictation_recognizer_failed">تبدیل تایپ صوتی به متن ممکن نشد (خطای %1$d)</string>
@@ -196,7 +196,7 @@
     <string name="composer_request_reason_description">دلیل</string>
     <string name="composer_request_failed">درخواست ناموفق بود</string>
     <!-- Location -->
-    <string name="composer_location_denied">دسترسی به مکان برای OpenCode خاموش است. آن را در تنظیمات روشن کنید.</string>
+    <string name="composer_location_denied">دسترسی به مکان برای OpenWork خاموش است. آن را در تنظیمات روشن کنید.</string>
     <string name="composer_location_unavailable">یافتن مکان شما ممکن نشد.</string>
     <string name="composer_request_yes">بله</string>
     <string name="composer_request_no">خیر</string>

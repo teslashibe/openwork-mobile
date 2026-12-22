@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Lietotnes darbības un saīsnes</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Sāc zvanu vai sesiju vai nosūti ziņu, izmantojot Google Assistant App Actions, lietotnes saīsnes vai ātros iestatījumus.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Turi nospiestu lietotnes ikonu, lai redzētu nesenās sesijas.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Saki: “Hey Google, sāc balss zvanu lietotnē OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Saki: “Hey Google, sāc balss zvanu lietotnē OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Statusa lodīte</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Sūti no kopīgošanas paneļa</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Kopīgo jebko uz OpenCode, izvēlies sesiju, pievieno ziņu un nosūti to, neatverot lietotni.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Kopīgo jebko uz OpenWork, izvēlies sesiju, pievieno ziņu un nosūti to, neatverot lietotni.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Nesen lietotās sesijas parādās kopīgošanas paneļa augšējā rindā.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON faili un eksporti tiek pievienoti kā faili, saglabājot to nosaukumus.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“Turpināt OpenCode” atver sesiju ar kopīgoto saturu ziņas laukā.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“Turpināt OpenWork” atver sesiju ar kopīgoto saturu ziņas laukā.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ja neizdodas nosūtīt, “Sūtīt vēlāk” nosūtīs nākamreiz, kad atvērsi lietotni.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Kopīgo ekrānuzņēmumu ar OpenCode, ieraksti jautājumu un pieskaries “Sūtīt”</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Kopīgo ekrānuzņēmumu ar OpenWork, ieraksti jautājumu un pieskaries “Sūtīt”</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastatūra slīd līdzi sānu panelim</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">“Sākt zvanu” ļauj zvanīt izvēlētā vai jaunā sesijā. Ja nemaini izvēli, zvans sākas pēdējā skatītajā sesijā.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Izvēlies kādu no piespraustajām vai nesen lietotajām sesijām; elements rāda sesijas pašreizējo nosaukumu.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Elementi tikai atver lietotni: nekas netiek nosūtīts, līdz sāc runāt vai rakstīt.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Atver ātros iestatījumus, pieskaries “Rediģēt” un ievelc OpenCode elementu “Atvērt sesiju” vajadzīgajā vietā</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Atver ātros iestatījumus, pieskaries “Rediģēt” un ievelc OpenWork elementu “Atvērt sesiju” vajadzīgajā vietā</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Tastatūra neaizsedz iestatījumus</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Atvēršanās animācija</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Palaižot lietotni no jauna, OpenCode zīme savelkas un tad izplešas, atklājot tavu sesiju.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Palaižot lietotni no jauna, OpenWork zīme savelkas un tad izplešas, atklājot tavu sesiju.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Velc sesiju, lai piespraustu</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Vienkārša palaišana</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode atveras ar vienkāršu ekrānu un uzreiz pārslēdzas uz tavu sesiju, tiklīdz tā ir gatava, bez ielādes animācijas.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork atveras ar vienkāršu ekrānu un uzreiz pārslēdzas uz tavu sesiju, tiklīdz tā ir gatava, bez ielādes animācijas.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Maigākas zvanu skaņas</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilāki servera savienojumi</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode izmēģina visas servera adreses reizē un izmanto pirmo, kas atbild, tāpēc, izejot no mājām, savienojums atjaunojas bez VPN izslēgšanas un ieslēgšanas.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork izmēģina visas servera adreses reizē un izmanto pirmo, kas atbild, tāpēc, izejot no mājām, savienojums atjaunojas bez VPN izslēgšanas un ieslēgšanas.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Adrese, kas darbojās mājas tīklā, vairs netiek izmēģināta pirmā visos citos tīklos.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Ja savienojums īslaicīgi pazūd, tiek atbloķēts tavs %1$s vai pavilkti lejup Ātrie iestatījumi, paziņojumu josla vairs neuzplaiksnī. „Atjauno savienojumu” parādās pēc dažām sekundēm, bet „Bezsaistē” — pēc apmēram 12 sekundēm vai pēc 4, kad tavs %1$s ir bez tīkla.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Kad atvērta sesija serverī, kas savienots pārī ar Tailscale, izslēdz Wi-Fi un turpini darbu</string>

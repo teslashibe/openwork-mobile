@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">ایہہ سرور آرکائیو کرن نوں سپورٹ نئیں کردا۔ اپنے کمپیوٹر تے OpenCode اپ ڈیٹ کرو۔</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode نوں تہاڈے لوکل نیٹ ورک تے ڈیوائساں تک پہنچ دی اجازت نئیں۔ ترتیبات وچ OpenCode لئی قریبی ڈیوائساں چالو کرو، تے فیر کوشش کرو۔</string>
+    <string name="server_local_network_denied">OpenWork نوں تہاڈے لوکل نیٹ ورک تے ڈیوائساں تک پہنچ دی اجازت نئیں۔ ترتیبات وچ OpenWork لئی قریبی ڈیوائساں چالو کرو، تے فیر کوشش کرو۔</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">بغیر ناں دا سیشن</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">سرور دیاں تفصیلاں لوڈ نئیں ہو سکیاں</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">ایس پیئرنگ کوڈ دی مدت ختم ہو گئی اے یا ایہہ پہلاں ای ورتیا جا چکیا اے۔ پیئرنگ لنک صرف اک واری کم کردے نیں تے جلدی ختم ہو جاندے نیں—Messages یا Slack وچ لنک دے پیش نظارے ایہناں نوں ورت لیندے نیں۔ OpenCode Desktop وچ ترتیبات › پیئرنگ توں نواں کوڈ لوو یا `opencode pair --remote` چلاؤ۔</string>
+    <string name="server_error_pairing_expired">ایس پیئرنگ کوڈ دی مدت ختم ہو گئی اے یا ایہہ پہلاں ای ورتیا جا چکیا اے۔ پیئرنگ لنک صرف اک واری کم کردے نیں تے جلدی ختم ہو جاندے نیں—Messages یا Slack وچ لنک دے پیش نظارے ایہناں نوں ورت لیندے نیں۔ OpenWork / OpenCode Desktop وچ ترتیبات › پیئرنگ توں نواں کوڈ لوو یا `opencode pair --remote` چلاؤ۔</string>
     <string name="server_error_pairing_unsupported">پیئر نئیں ہو سکیا کیونکہ ایہہ سرور پیئرنگ لنکس نوں سپورٹ نئیں کردا۔ اپنے کمپیوٹر تے OpenCode Desktop یا CLI اپ ڈیٹ کرو، یا سرور دستی درج کرو۔</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

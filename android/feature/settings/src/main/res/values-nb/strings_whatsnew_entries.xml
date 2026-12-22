@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Apphandlinger og snarveier</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Start en samtale eller sesjon, eller send en melding, via Google-assistentens apphandlinger, appsnarveier eller hurtiginnstillinger.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Hold inne appikonet for å se de siste sesjonene dine.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Si «Hey Google, start en talesamtale i OpenCode»</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Si «Hey Google, start en talesamtale i OpenWork»</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Statuskule</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Send fra delingsmenyen</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Del hva som helst til OpenCode, velg en sesjon, legg til en melding og send uten å åpne appen.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Del hva som helst til OpenWork, velg en sesjon, legg til en melding og send uten å åpne appen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">De nylige sesjonene dine vises i øverste rad i delingsmenyen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON-filer og eksporter legges ved som filer og beholder navnene sine.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsett i OpenCode åpner sesjonen med det du delte, i meldingsfeltet.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsett i OpenWork åpner sesjonen med det du delte, i meldingsfeltet.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Hvis det ikke kan sendes, sender Send senere det neste gang du åpner appen.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skjermbilde til OpenCode, skriv et spørsmål og trykk Send</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skjermbilde til OpenWork, skriv et spørsmål og trykk Send</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastaturet glir med sidepanelet</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Start samtale kan starte en samtale i en valgt eller ny sesjon. Som standard brukes sesjonen du så på sist.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Velg blant festede og nylige sesjoner. Knappen viser sesjonens gjeldende tittel.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Knappene åpner bare appen: Ingenting sendes før du snakker eller skriver.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Åpne hurtiginnstillingene, trykk på Rediger, og dra OpenCode-knappen Åpne sesjon på plass</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Åpne hurtiginnstillingene, trykk på Rediger, og dra OpenWork-knappen Åpne sesjon på plass</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Innstillinger uten tastatur</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Ny oppstartsanimasjon</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Når appen starter fra bunnen av, trekkes OpenCode-logoen sammen før den folder seg ut til sesjonen din.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Når appen starter fra bunnen av, trekkes OpenWork-logoen sammen før den folder seg ut til sesjonen din.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Dra en sesjon for å feste den</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Enkel oppstart</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode åpnes med en enkel skjerm og går rett til sesjonen så snart den er klar, uten lasteanimasjon.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork åpnes med en enkel skjerm og går rett til sesjonen så snart den er klar, uten lasteanimasjon.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Mykere samtalelyder</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Mer stabile servertilkoblinger</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode prøver alle serveradressene samtidig og bruker den som svarer først. Dermed kobles appen til igjen når du drar hjemmefra, uten at du må slå VPN av og på.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork prøver alle serveradressene samtidig og bruker den som svarer først. Dermed kobles appen til igjen når du drar hjemmefra, uten at du må slå VPN av og på.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">En adresse som fungerte på hjemmenettverket, prøves ikke lenger først alle andre steder.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Et kort brudd, opplåsing av %1$s eller å dra ned hurtiginnstillinger viser ikke lenger et banner et øyeblikk. «Kobler til på nytt» vises etter noen sekunder, og «Frakoblet» etter rundt 12, eller 4 når du ikke har nettverk på %1$s.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Ha en sesjon åpen på en server koblet sammen via Tailscale, slå av Wi-Fi og fortsett å jobbe</string>

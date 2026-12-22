@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Bu sunucu arşivlemeyi desteklemiyor. Bilgisayarınızdaki OpenCode\'u güncelleyin.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode\'un yerel ağınızdaki cihazlara erişim izni yok. Ayarlar\'da OpenCode için Yakındaki cihazlar iznini açıp tekrar deneyin.</string>
+    <string name="server_local_network_denied">OpenWork\'un yerel ağınızdaki cihazlara erişim izni yok. Ayarlar\'da OpenWork için Yakındaki cihazlar iznini açıp tekrar deneyin.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Adsız oturum</string>

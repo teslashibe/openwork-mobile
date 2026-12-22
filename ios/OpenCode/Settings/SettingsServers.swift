@@ -24,7 +24,7 @@ struct SettingsServersSection: View {
   private var servers: [OpenCodeServer] {
     // A steady order, so rows never move as servers are used.
     switchableServers(current: current, saved: savedServers)
-      .sorted { $0.friendlyName.localizedStandardCompare($1.friendlyName) == .orderedAscending }
+      .sorted { $0.precedesInMenu($1) }
   }
 
   var body: some View {
@@ -36,7 +36,7 @@ struct SettingsServersSection: View {
         Button {
           send(.editServerRequested(current))
         } label: {
-          Label("Edit \(current.friendlyName)…", systemImage: "exclamationmark.triangle")
+          Label("Edit \(current.drawerName(among: servers))…", systemImage: "exclamationmark.triangle")
         }
         .accessibilityIdentifier("settings-edit-current-server")
       }
@@ -51,7 +51,7 @@ struct SettingsServersSection: View {
     }
     .renameServerAlert($renaming) { send(.serverRenamed($0, $1)) }
     .confirmationDialog(
-      "Remove \(removing?.friendlyName ?? "Server")?",
+      "Remove \(removing?.drawerName(among: servers) ?? "Server")?",
       isPresented: Binding(get: { removing != nil }, set: { if !$0 { removing = nil } }),
       titleVisibility: .visible,
       presenting: removing
@@ -63,15 +63,17 @@ struct SettingsServersSection: View {
   }
 
   private func row(_ server: OpenCodeServer, isCurrent: Bool) -> some View {
-    HStack(spacing: 8) {
+    let name = server.drawerName(among: servers)
+    return HStack(spacing: 8) {
       Button {
         if !isCurrent { onSwitch(server) }
       } label: {
         HStack(spacing: 12) {
           VStack(alignment: .leading, spacing: 2) {
-            Text(server.friendlyName)
+            Text(name)
               .foregroundStyle(.primary)
               .lineLimit(1)
+              .truncationMode(.middle)
             Text(server.host)
               .font(.footnote)
               .foregroundStyle(.secondary)
@@ -89,10 +91,10 @@ struct SettingsServersSection: View {
         .contentShape(.rect)
       }
       .buttonStyle(.plain)
-      .accessibilityLabel(server.friendlyName)
+      .accessibilityLabel(name)
       .accessibilityValue(isCurrent ? "Current server, \(server.host)" : server.host)
       .accessibilityHint(isCurrent ? "" : "Switches to this server")
-      .accessibilityIdentifier("settings-server-\(server.friendlyName)")
+      .accessibilityIdentifier("settings-server-\(name)")
       Menu {
         actions(server, isCurrent: isCurrent)
       } label: {
@@ -101,7 +103,7 @@ struct SettingsServersSection: View {
           .frame(width: 44, height: 44)
           .contentShape(.rect)
       }
-      .accessibilityLabel("\(server.friendlyName) options")
+      .accessibilityLabel("\(name) options")
       .padding(.trailing, -8)
     }
     .contextMenu { actions(server, isCurrent: isCurrent) }

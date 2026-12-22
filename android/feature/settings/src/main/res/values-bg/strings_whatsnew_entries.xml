@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Действия и преки пътища</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Започнете обаждане или сесия, или изпратете съобщение чрез App Actions на Google Assistant, преките пътища на приложението или бързите настройки.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Задръжте иконата на приложението, за да видите последните си сесии.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Кажете „Hey Google, start a voice call in OpenCode“</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Кажете „Hey Google, start a voice call in OpenWork“</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Индикатор за състоянието</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Изпращане от менюто за споделяне</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Споделете съдържание към OpenCode, изберете сесия, добавете съобщение и го изпратете, без да отваряте приложението.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Споделете съдържание към OpenWork, изберете сесия, добавете съобщение и го изпратете, без да отваряте приложението.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Последните ви сесии се показват на най-горния ред в менюто за споделяне.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON файловете и експортираните данни се прикачват като файлове със запазени имена.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„Продължи в OpenCode“ отваря сесията със споделеното в полето за съобщение.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„Продължи в OpenWork“ отваря сесията със споделеното в полето за съобщение.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ако изпращането не успее, „Изпрати по-късно“ го изпраща при следващото отваряне на приложението.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Споделете екранна снимка с OpenCode, напишете въпрос и докоснете „Изпрати“</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Споделете екранна снимка с OpenWork, напишете въпрос и докоснете „Изпрати“</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Клавиатурата се плъзга с менюто</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">„Започване на обаждане“ може да започне обаждане в избрана или нова сесия. По подразбиране използва последно разглежданата сесия.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Изберете от закачените и последните си сесии. Плочката показва текущото заглавие на сесията.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Плочките само отварят приложението: нищо не се изпраща, докато не заговорите или не въведете текст.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Отворете бързите настройки, докоснете „Редактиране“ и плъзнете плочката „Отваряне на сесия“ на OpenCode на желаното място</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Отворете бързите настройки, докоснете „Редактиране“ и плъзнете плочката „Отваряне на сесия“ на OpenWork на желаното място</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Клавиатурата не закрива настройките</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Разгръщане при стартиране</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">При първоначално стартиране логото на OpenCode се свива, после се разгръща и разкрива сесията ви.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">При първоначално стартиране логото на OpenWork се свива, после се разгръща и разкрива сесията ви.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Плъзнете сесия, за да я закачите</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Изчистено стартиране</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode се отваря с изчистен екран и преминава направо към сесията ви, щом е готова, без анимация за зареждане.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork се отваря с изчистен екран и преминава направо към сесията ви, щом е готова, без анимация за зареждане.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">По-меки звуци при обаждане</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">По-стабилни връзки със сървъри</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode пробва всички адреси на сървъра едновременно и използва първия, който отговори. Така връзката се възстановява, когато излезете от дома, без да изключвате и включвате VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork пробва всички адреси на сървъра едновременно и използва първия, който отговори. Така връзката се възстановява, когато излезете от дома, без да изключвате и включвате VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Адрес, който е работил в домашната ви мрежа, вече не се пробва първи навсякъде другаде.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Кратко прекъсване, отключване на вашия %1$s или издърпване на Бързи настройки вече не показва за кратко банер. „Повторно свързване“ се появява след няколко секунди, а „Офлайн“ – след около 12, или след 4, когато вашият %1$s няма мрежа.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">При отворена сесия на сървър, сдвоен чрез Tailscale, изключете Wi-Fi и продължете да работите</string>

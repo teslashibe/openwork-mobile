@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Hovory</string>
-    <string name="voice_notification_channel_description">Prebiehajúce hovory OpenCode</string>
+    <string name="voice_notification_channel_description">Prebiehajúce hovory OpenWork</string>
     <string name="voice_notification_connecting">Pripájanie…</string>
     <string name="voice_notification_reconnecting">Opätovné pripájanie…</string>
     <string name="voice_notification_call_ended">Hovor sa skončil</string>

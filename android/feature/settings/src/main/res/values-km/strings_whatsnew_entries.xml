@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">សកម្មភាពកម្មវិធី និងផ្លូវកាត់</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">ចាប់ផ្តើមការហៅ ឬសម័យ ឬផ្ញើសារ តាម App Actions របស់ Google Assistant ផ្លូវកាត់កម្មវិធី ឬការកំណត់រហ័ស។</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">ចុចរូបតំណាងកម្មវិធីឱ្យជាប់ ដើម្បីមើលសម័យថ្មីៗ។</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">និយាយថា «Hey Google ចាប់ផ្តើមការហៅជាសំឡេងក្នុង OpenCode»</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">និយាយថា «Hey Google ចាប់ផ្តើមការហៅជាសំឡេងក្នុង OpenWork»</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">រង្វង់ស្ថានភាព</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">ផ្ញើពីផ្ទាំងចែករំលែក</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">ចែករំលែកអ្វីក៏បានទៅ OpenCode ជ្រើសរើសសម័យ បន្ថែមសារ រួចផ្ញើដោយមិនចាំបាច់បើកកម្មវិធី។</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">ចែករំលែកអ្វីក៏បានទៅ OpenWork ជ្រើសរើសសម័យ បន្ថែមសារ រួចផ្ញើដោយមិនចាំបាច់បើកកម្មវិធី។</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">សម័យថ្មីៗរបស់អ្នកបង្ហាញនៅជួរខាងលើនៃផ្ទាំងចែករំលែក។</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">ឯកសារ JSON និងទិន្នន័យនាំចេញត្រូវបានភ្ជាប់ជាឯកសារ ដោយរក្សាឈ្មោះដើមដដែល។</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«បន្តក្នុង OpenCode» បើកសម័យ ដោយដាក់អ្វីដែលអ្នកបានចែករំលែកក្នុងប្រអប់សារ។</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«បន្តក្នុង OpenWork» បើកសម័យ ដោយដាក់អ្វីដែលអ្នកបានចែករំលែកក្នុងប្រអប់សារ។</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">បើផ្ញើមិនបាន «ផ្ញើពេលក្រោយ» នឹងផ្ញើវាពេលអ្នកបើកកម្មវិធីលើកក្រោយ។</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">ចែករំលែករូបថតអេក្រង់ទៅ OpenCode វាយសំណួរ រួចប៉ះ «ផ្ញើ»</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">ចែករំលែករូបថតអេក្រង់ទៅ OpenWork វាយសំណួរ រួចប៉ះ «ផ្ញើ»</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ក្ដារចុចរុញតាមផ្ទាំងចំហៀង</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">«ចាប់ផ្ដើមការហៅ» អាចហៅក្នុងសម័យដែលអ្នកជ្រើសរើស ឬសម័យថ្មី។ បើអ្នកមិនប្ដូរទេ វានឹងហៅក្នុងសម័យដែលអ្នកបានមើលចុងក្រោយ។</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">ជ្រើសពីសម័យដែលបានខ្ទាស់ និងសម័យថ្មីៗរបស់អ្នក។ ប៊ូតុងផ្លូវកាត់បង្ហាញចំណងជើងបច្ចុប្បន្នរបស់សម័យ។</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">ប៊ូតុងផ្លូវកាត់គ្រាន់តែបើកកម្មវិធីប៉ុណ្ណោះ៖ គ្មានអ្វីត្រូវបានផ្ញើទេ រហូតដល់អ្នកនិយាយ ឬវាយអក្សរ។</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">បើកការកំណត់រហ័ស ចុច «កែសម្រួល» ហើយអូសប៊ូតុង «បើកសម័យ» របស់ OpenCode ទៅកន្លែងដែលចង់បាន</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">បើកការកំណត់រហ័ស ចុច «កែសម្រួល» ហើយអូសប៊ូតុង «បើកសម័យ» របស់ OpenWork ទៅកន្លែងដែលចង់បាន</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">ក្ដារចុចលែងបាំងការកំណត់</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">ចលនារីកពេលបើក</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">ពេលបើកកម្មវិធីពីស្ថានភាពបិទទាំងស្រុង និមិត្តសញ្ញា OpenCode រួមតូច រួចរីកចេញទៅជាសម័យរបស់អ្នក។</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">ពេលបើកកម្មវិធីពីស្ថានភាពបិទទាំងស្រុង និមិត្តសញ្ញា OpenWork រួមតូច រួចរីកចេញទៅជាសម័យរបស់អ្នក។</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">អូសសម័យដើម្បីខ្ទាស់</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">បើកកម្មវិធីបែបសាមញ្ញ</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode បើកជាមួយអេក្រង់សាមញ្ញ ហើយចូលទៅសម័យរបស់អ្នកភ្លាមពេលរួចរាល់ ដោយគ្មានចលនាពេលផ្ទុក។</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork បើកជាមួយអេក្រង់សាមញ្ញ ហើយចូលទៅសម័យរបស់អ្នកភ្លាមពេលរួចរាល់ ដោយគ្មានចលនាពេលផ្ទុក។</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">សំឡេងការហៅស្រាលជាងមុន</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">ការតភ្ជាប់ម៉ាស៊ីនមេកាន់តែមានស្ថិរភាព</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode សាកល្បងអាសយដ្ឋានទាំងអស់របស់ម៉ាស៊ីនមេក្នុងពេលតែមួយ ហើយប្រើអាសយដ្ឋានដែលឆ្លើយតបមុនគេ។ ដូច្នេះវាភ្ជាប់ឡើងវិញពេលអ្នកចេញពីផ្ទះ ដោយមិនចាំបាច់បិទបើក VPN ទេ។</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork សាកល្បងអាសយដ្ឋានទាំងអស់របស់ម៉ាស៊ីនមេក្នុងពេលតែមួយ ហើយប្រើអាសយដ្ឋានដែលឆ្លើយតបមុនគេ។ ដូច្នេះវាភ្ជាប់ឡើងវិញពេលអ្នកចេញពីផ្ទះ ដោយមិនចាំបាច់បិទបើក VPN ទេ។</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">អាសយដ្ឋានដែលធ្លាប់ដំណើរការលើបណ្ដាញនៅផ្ទះ លែងត្រូវបានសាកល្បងមុនគេនៅគ្រប់ទីកន្លែងផ្សេងទៀតហើយ។</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">ការដាច់ការតភ្ជាប់មួយភ្លែត ការដោះសោ%1$sរបស់អ្នក ឬការអូសការកំណត់រហ័សចុះ នឹងលែងលោតផ្ទាំងជូនដំណឹងភ្លាមៗទៀតហើយ។ «កំពុងភ្ជាប់ឡើងវិញ» នឹងបង្ហាញបន្ទាប់ពីប៉ុន្មានវិនាទី ហើយ «គ្មានអ៊ីនធឺណិត» បន្ទាប់ពីប្រហែល 12 វិនាទី ឬ 4 វិនាទី ពេល%1$sរបស់អ្នកគ្មានបណ្តាញ។</string>
     <string name="settings_whatsnew_entry_server_addresses_example">ពេលបើកសម័យលើម៉ាស៊ីនមេដែលផ្គូផ្គងតាម Tailscale សូមបិទ Wi-Fi ហើយបន្តធ្វើការ</string>

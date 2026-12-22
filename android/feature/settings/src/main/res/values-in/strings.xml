@@ -55,7 +55,7 @@
     <string name="settings_notifications_level_all">Semuanya</string>
     <string name="settings_notifications_level_attention">Hanya saat memerlukan saya</string>
     <string name="settings_notifications_off_footer">Dapatkan notifikasi saat sesi selesai, mengajukan pertanyaan, atau memerlukan izin.</string>
-    <string name="settings_notifications_blocked_footer">Notifikasi untuk OpenCode dinonaktifkan di pengaturan Android.</string>
+    <string name="settings_notifications_blocked_footer">Notifikasi untuk OpenWork dinonaktifkan di pengaturan Android.</string>
     <string name="settings_notifications_unsupported_footer">Server ini tidak mendukung notifikasi. Perbarui OpenCode di komputer Anda.</string>
     <string name="settings_notifications_open_android_settings">Buka pengaturan Android</string>
 
@@ -123,7 +123,7 @@
     <string name="settings_connections_connect_title">Hubungkan %1$s</string>
     <string name="settings_connections_methods_description">Pilih cara menghubungkan %1$s.</string>
     <string name="settings_connections_environment_only">%1$s disiapkan dengan variabel lingkungan di %2$s. Tidak ada yang perlu dihubungkan dari %3$s ini.</string>
-    <string name="settings_connections_key_description">Masukkan kunci API %1$s Anda untuk menggunakan model %1$s di OpenCode.</string>
+    <string name="settings_connections_key_description">Masukkan kunci API %1$s Anda untuk menggunakan model %1$s di OpenWork.</string>
     <string name="settings_connections_key_label">Kunci API %1$s</string>
     <string name="settings_connections_continue">Lanjutkan</string>
     <string name="settings_connections_skip">Lewati</string>
@@ -313,5 +313,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Papan klip Anda tidak berisi tautan pemasangan. Salin tautan yang ditampilkan opencode pair, lalu coba lagi.</string>
     <string name="settings_pairing_point_camera">Arahkan kamera ke kode QR</string>
     <string name="settings_pairing_paste_link">Tempel tautan pemasangan</string>
-    <string name="settings_pairing_computer_hint">Di komputer Anda, buka Pengaturan → Pemasangan di OpenCode, atau jalankan %1$s di terminal.</string>
+    <string name="settings_pairing_computer_hint">Di komputer Anda, buka Pengaturan → Pemasangan di OpenWork / OpenCode, atau jalankan %1$s di terminal.</string>
 </resources>

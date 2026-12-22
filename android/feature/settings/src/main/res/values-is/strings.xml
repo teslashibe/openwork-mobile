@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Allt</string>
     <string name="settings_notifications_level_attention">Aðeins þegar mín er þörf</string>
     <string name="settings_notifications_off_footer">Fáðu tilkynningu þegar setu lýkur, hún spyr spurningar eða þarf heimild.</string>
-    <string name="settings_notifications_blocked_footer">Slökkt er á tilkynningum fyrir OpenCode í stillingum Android.</string>
+    <string name="settings_notifications_blocked_footer">Slökkt er á tilkynningum fyrir OpenWork í stillingum Android.</string>
     <string name="settings_notifications_unsupported_footer">Þessi netþjónn styður ekki tilkynningar. Uppfærðu OpenCode á tölvunni þinni.</string>
     <string name="settings_notifications_open_android_settings">Opna Android-stillingar</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">Tengja %1$s</string>
     <string name="settings_connections_methods_description">Veldu hvernig á að tengja %1$s.</string>
     <string name="settings_connections_environment_only">%1$s er sett upp með umhverfisbreytum á %2$s. Þessi %3$s þarf enga tengingu.</string>
-    <string name="settings_connections_key_description">Sláðu inn %1$s API lykilinn þinn til að nota %1$s líkön í OpenCode.</string>
+    <string name="settings_connections_key_description">Sláðu inn %1$s API lykilinn þinn til að nota %1$s líkön í OpenWork.</string>
     <string name="settings_connections_key_label">%1$s API lykill</string>
     <string name="settings_connections_continue">Halda áfram</string>
     <string name="settings_connections_skip">Sleppa</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Enginn pörunartengill er á klemmuspjaldinu. Afritaðu tengilinn sem opencode pair birtir og reyndu aftur.</string>
     <string name="settings_pairing_point_camera">Beindu myndavélinni að QR kóðanum</string>
     <string name="settings_pairing_paste_link">Líma pörunartengil</string>
-    <string name="settings_pairing_computer_hint">Opnaðu Stillingar → Pörun í OpenCode á tölvunni þinni eða keyrðu %1$s í skel.</string>
+    <string name="settings_pairing_computer_hint">Opnaðu Stillingar → Pörun í OpenWork / OpenCode á tölvunni þinni eða keyrðu %1$s í skel.</string>
 </resources>

@@ -332,7 +332,7 @@ private fun ConnectionView(store: StoreOf<AppFeature.State, AppFeature.Action>) 
                         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                             Image(
                                 painter = painterResource(R.drawable.opencode_wordmark),
-                                contentDescription = "OpenCode",
+                                contentDescription = stringResource(R.string.app_name),
                                 modifier = Modifier.size(width = 200.dp, height = 36.dp),
                                 alignment = Alignment.CenterStart,
                             )
@@ -586,7 +586,7 @@ private fun ConnectionErrorCard(store: StoreOf<AppFeature.State, AppFeature.Acti
                             Text(stringResource(R.string.app_error_server, it.serverLabel), style = OpenCodeTextStyles.footnote, color = secondary)
                             Text(stringResource(R.string.app_error_attempt, it.attempt), style = OpenCodeTextStyles.footnote, color = secondary)
                         }
-                        Text("OpenCode ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})", style = OpenCodeTextStyles.footnote, color = secondary)
+                        Text("OpenWork ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})", style = OpenCodeTextStyles.footnote, color = secondary)
                     }
                 }
             }

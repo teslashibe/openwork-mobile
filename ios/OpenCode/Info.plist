@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>OpenCode</string>
+	<string>S’more OpenWork</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -106,9 +106,9 @@
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Share where you are with a session when you choose Location from the + menu.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Dictate messages on device, and talk with OpenCode in voice calls. Call audio goes to the voice provider your calls use, such as OpenAI or Google.</string>
+	<string>Dictate messages on device, and talk with OpenWork in voice calls. Call audio goes to the voice provider your calls use, such as OpenAI or Google.</string>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Connect to the OpenCode server running on a computer on your network.</string>
+	<string>Connect to the OpenWork or OpenCode server running on a computer on your network.</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>NSSpeechRecognitionUsageDescription</key>
@@ -141,18 +141,15 @@
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<true/>
 	</dict>
-	<!-- opencode://session/<id>, opencode://new-session: open only, never start a call (SystemAction).
-	opencode://pair?code=<code>&url=<origin>: same-phone pairing without preview prefetch (OpenCodePairingLink).
-	opencode-ios://scrawl?…: ScrawlKit's setup links (.scrawl() in OpenCodeApp). -->
+	<!-- Stock OpenCode codes are scanned or pasted. Only register our own URL scheme. -->
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>
 			<key>CFBundleURLName</key>
-			<string>ai.opencode.mobilecode</string>
+			<string>com.makesmores.openwork.mobile</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>opencode</string>
-				<string>opencode-ios</string>
+				<string>openwork</string>
 			</array>
 		</dict>
 	</array>
@@ -161,7 +158,7 @@
 	<array>
 		<dict>
 			<key>UIApplicationShortcutItemType</key>
-			<string>ai.opencode.mobilecode.new-session</string>
+			<string>com.makesmores.openwork.mobile.new-session</string>
 			<key>UIApplicationShortcutItemTitle</key>
 			<string>New Session</string>
 			<key>UIApplicationShortcutItemIconSymbolName</key>
@@ -172,7 +169,7 @@
 	<array>
 		<string>INSendMessageIntent</string>
 		<!-- A drawer row dragged out to make a window carries this activity (SessionWindowTarget). -->
-		<string>ai.opencode.mobilecode.session-window</string>
+		<string>com.makesmores.openwork.mobile.session-window</string>
 	</array>
 </dict>
 </plist>

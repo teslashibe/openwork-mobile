@@ -171,7 +171,10 @@ struct VoiceOpenLinkTests {
     #expect(check("HTTPS://www.avianca.com/en/") == .success(URL(string: "HTTPS://www.avianca.com/en/")!))
     #expect(check("uber://?action=setPickup") == .success(URL(string: "uber://?action=setPickup")!))
     #expect(check("priority-pass://lounges") == .success(URL(string: "priority-pass://lounges")!))
-    for scheme in ["javascript", "file", "data", "tel", "sms", "facetime", "mailto", "http", "shortcuts", "opencode"] {
+    for url in ["openwork://pair?code=example", "OPENWORK://session/example"] {
+      #expect(check(url) == .failure(.init(VoiceOpenLinkFeature.Refusal.scheme("openwork"))))
+    }
+    for scheme in ["javascript", "file", "data", "tel", "sms", "facetime", "mailto", "http", "shortcuts", "opencode", "opencode-ios"] {
       #expect(check("\(scheme)://x/y") == .failure(.init(VoiceOpenLinkFeature.Refusal.scheme(scheme))), "\(scheme)")
     }
     #expect(check("itms-services://x/y") == .failure(.init(VoiceOpenLinkFeature.Refusal.install)))

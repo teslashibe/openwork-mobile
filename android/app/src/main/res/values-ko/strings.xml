@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s 서버와 페어링할까요?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode가 %1$s 주소로 연결을 시도하고 가장 먼저 응답하는 주소로 전환해요.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode가 %1$s 서버와 페어링하고 해당 서버로 전환해요.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode가 %1$s 및 %2$s 주소로 연결을 시도하고 가장 먼저 응답하는 주소로 전환해요.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode가 %1$s 및 %2$s 주소로 연결을 시도하고 가장 먼저 응답하는 주소로 전환해요.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork가 %1$s 주소로 연결을 시도하고 가장 먼저 응답하는 주소로 전환해요.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork가 %1$s 서버와 페어링하고 해당 서버로 전환해요.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork가 %1$s 및 %2$s 주소로 연결을 시도하고 가장 먼저 응답하는 주소로 전환해요.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork가 %1$s 및 %2$s 주소로 연결을 시도하고 가장 먼저 응답하는 주소로 전환해요.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s 서버에 저장된 인증 정보가 바뀔 수 있어요.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

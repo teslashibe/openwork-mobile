@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Rozmowy</string>
-    <string name="voice_notification_channel_description">Trwające rozmowy w OpenCode</string>
+    <string name="voice_notification_channel_description">Trwające rozmowy w OpenWork</string>
     <string name="voice_notification_connecting">Łączenie…</string>
     <string name="voice_notification_reconnecting">Ponowne łączenie…</string>
     <string name="voice_notification_call_ended">Rozmowa zakończona</string>

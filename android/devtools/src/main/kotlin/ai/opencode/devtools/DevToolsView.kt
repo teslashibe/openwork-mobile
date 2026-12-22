@@ -165,14 +165,6 @@ private fun MainPage(
         section("Recording and Diagnostics")
         item {
             SwitchRow(
-                "Developer Mode",
-                null,
-                state.developerMode,
-                hint = "Toggle adding Report a Problem to the session menu and uploading voice calls to the OpenCode log server",
-            ) { send(DevToolsFeature.Action.DeveloperModeChanged(it)) }
-        }
-        item {
-            SwitchRow(
                 "Record Diagnostics",
                 null,
                 state.recordDiagnostics,
@@ -195,10 +187,7 @@ private fun MainPage(
             }
         }
         item { NavigationRow("Troubleshooting", SFSymbol.WaveformPathEcg) { send(DevToolsFeature.Action.Navigate(DevToolsFeature.Route.Troubleshooting)) } }
-        footer(
-            if (state.developerMode) "Adds Report a Problem to the session menu and uploads voice calls (kept 30 days)."
-            else "Nothing leaves this phone while Developer Mode is off.",
-        )
+        footer("OpenWork keeps diagnostics on this device until you share them")
 
         if (state.toolsAvailable) {
             section("Tuning")

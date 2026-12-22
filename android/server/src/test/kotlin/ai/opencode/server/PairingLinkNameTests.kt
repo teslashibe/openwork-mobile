@@ -14,6 +14,21 @@ class PairingLinkNameTests {
     @get:Rule val isolation = TestIsolationRule()
 
     @Test
+    fun sharedLANAddressesDoNotTransferSettingsAcrossComputers() {
+        val original = OpenCodeServer(
+            url = "http://192.168.1.2:4096", username = "opencode", password = "old", alternateURLs = listOf("https://a.example"),
+            name = "Work", headers = listOf(OpenCodeServer.Header("X-Workspace", "A")),
+        )
+        val paired = OpenCodeServer(url = original.url, username = original.username, password = "new", alternateURLs = listOf("https://b.example"))
+        assertEquals(false, paired.supersedes(original))
+        assertEquals(paired, paired.keepingLocalSettings(listOf(original)))
+        val reordered = paired.copy(url = "https://a.example", alternateURLs = listOf(original.url))
+        assertEquals(true, reordered.supersedes(original))
+        assertEquals(original.headers, reordered.keepingLocalSettings(listOf(original)).headers)
+        assertEquals(false, reordered.copy(username = "someone-else").supersedes(original))
+    }
+
+    @Test
     fun theQRPayloadAndDeepLinkCarryAName() {
         val qr = OpenCodePairingLink.decode("""{"code":"abc","urls":["https://box.example"],"name":" Anomaly Box "}""")!!
         assertEquals("Anomaly Box", qr.name)

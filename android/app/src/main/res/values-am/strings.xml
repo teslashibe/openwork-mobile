@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">ከ%1$s ጋር ይጣመር?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$sን ይሞክራል፣ መጀመሪያ ምላሽ ወደሚሰጠውም አድራሻ ይቀየራል።</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode ከ%1$s ጋር ይጣመራል፣ ወደ እሱም ይቀየራል።</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s እና %2$sን ይሞክራል፣ መጀመሪያ ምላሽ ወደሚሰጠውም ይቀየራል።</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s፣ እና %2$sን ይሞክራል፣ መጀመሪያ ምላሽ ወደሚሰጠውም ይቀየራል።</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$sን ይሞክራል፣ መጀመሪያ ምላሽ ወደሚሰጠውም አድራሻ ይቀየራል።</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork ከ%1$s ጋር ይጣመራል፣ ወደ እሱም ይቀየራል።</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s እና %2$sን ይሞክራል፣ መጀመሪያ ምላሽ ወደሚሰጠውም ይቀየራል።</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s፣ እና %2$sን ይሞክራል፣ መጀመሪያ ምላሽ ወደሚሰጠውም ይቀየራል።</string>
     <string name="app_pairing_confirm_replaces">%1$s ለ%2$s የተቀመጡ የመግቢያ መረጃዎች ሊተኩ ይችላሉ።</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Jaňlar</string>
-    <string name="voice_notification_channel_description">Dowam edýän OpenCode jaňlary</string>
+    <string name="voice_notification_channel_description">Dowam edýän OpenWork jaňlary</string>
     <string name="voice_notification_connecting">Birikdirilýär…</string>
     <string name="voice_notification_reconnecting">Täzeden birikdirilýär…</string>
     <string name="voice_notification_call_ended">Jaň tamamlandy</string>

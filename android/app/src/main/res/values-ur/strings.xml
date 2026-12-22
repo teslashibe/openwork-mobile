@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s کے ساتھ جوڑیں؟</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s کو آزمائے گا اور جواب دینے والے پہلے پتے پر سوئچ کر دے گا۔</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s کو جوڑے گا اور اس پر سوئچ کر دے گا۔</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s اور %2$s کو آزمائے گا اور جو پہلے جواب دے اس پر سوئچ کر دے گا۔</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s، اور %2$s کو آزمائے گا اور جو پہلے جواب دے اس پر سوئچ کر دے گا۔</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s کو آزمائے گا اور جواب دینے والے پہلے پتے پر سوئچ کر دے گا۔</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s کو جوڑے گا اور اس پر سوئچ کر دے گا۔</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s اور %2$s کو آزمائے گا اور جو پہلے جواب دے اس پر سوئچ کر دے گا۔</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s، اور %2$s کو آزمائے گا اور جو پہلے جواب دے اس پر سوئچ کر دے گا۔</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s کے لیے محفوظ کردہ اسناد تبدیل ہو سکتی ہیں۔</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">%1$s سے منسلک ہو گیا</string>
-    <string name="app_pairing_invalid_code">یہ OpenCode کا جوڑنے کا کوڈ نہیں ہے۔ OpenCode Desktop میں ترتیبات › جوڑنا کھولیں یا opencode pair --remote چلائیں، پھر QR کوڈ اسکین کریں یا لنک چسپاں کریں۔</string>
+    <string name="app_pairing_invalid_code">یہ OpenCode کا جوڑنے کا کوڈ نہیں ہے۔ OpenWork / OpenCode Desktop میں ترتیبات › جوڑنا کھولیں یا opencode pair --remote چلائیں، پھر QR کوڈ اسکین کریں یا لنک چسپاں کریں۔</string>
     <string name="app_pairing_unusable_address">جوڑنے کے اس کوڈ سے \"%1$s\" استعمال نہیں کیا جا سکا: یہ %2$s۔</string>
-    <string name="app_pairing_loopback">وہ سرور صرف localhost پر کنکشن قبول کرتا ہے، اس لیے یہ %1$s اس تک نہیں پہنچ سکتا۔ کسی بھی نیٹ ورک سے منسلک ہونے کے لیے OpenCode Desktop میں ترتیبات › جوڑنا کھولیں یا opencode pair --remote چلائیں۔</string>
+    <string name="app_pairing_loopback">وہ سرور صرف localhost پر کنکشن قبول کرتا ہے، اس لیے یہ %1$s اس تک نہیں پہنچ سکتا۔ کسی بھی نیٹ ورک سے منسلک ہونے کے لیے OpenWork / OpenCode Desktop میں ترتیبات › جوڑنا کھولیں یا opencode pair --remote چلائیں۔</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">جس سرور پر آپ نے اشتراک کیا تھا وہ اب اس ڈیوائس پر محفوظ نہیں ہے۔ اس سے دوبارہ منسلک ہوں، پھر دوبارہ اشتراک کریں۔</string>

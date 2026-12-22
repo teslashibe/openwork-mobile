@@ -10,9 +10,9 @@ const timer=setTimeout(finish,600000)
 let ready = false
 try {
   const began = Date.now()
-  await sim('terminate',process.env.SIM_UDID!,'ai.opencode.mobilecode').catch(()=>{})
+  await sim('terminate',process.env.SIM_UDID!,'com.makesmores.openwork.mobile').catch(()=>{})
   await sim('install',process.env.SIM_UDID!,process.env.BENCH_APP??'.lab-output/Bench.app')
-  await sim('launch',process.env.SIM_UDID!,'ai.opencode.mobilecode','-tuning-enabled','YES','-tuning-playground','transcript','-lab-tuning-perf','YES','-tuning-link','opencode://tune?u=ws://127.0.0.1:4881/phone&c=PERF341')
+  await sim('launch',process.env.SIM_UDID!,'com.makesmores.openwork.mobile','-tuning-enabled','YES','-tuning-playground','transcript','-lab-tuning-perf','YES','-tuning-link','opencode://tune?u=ws://127.0.0.1:4881/phone&c=PERF341')
   const socket=new WebSocket('ws://127.0.0.1:4881/ui')
   await new Promise<void>((resolve,reject)=>{
     const deadline=setTimeout(()=>reject(Error('Pairing timed out')),30000)
@@ -30,5 +30,5 @@ try {
   }).join('\n')); await log.exited
 } finally {
   if (!ready && process.env.BENCH_READY_FIFO) writeFileSync(process.env.BENCH_READY_FIFO, 'failed\n')
-  clearTimeout(timer);control.stop(true);server.stop();await sim('terminate',process.env.SIM_UDID!,'ai.opencode.mobilecode').catch(()=>{})
+  clearTimeout(timer);control.stop(true);server.stop();await sim('terminate',process.env.SIM_UDID!,'com.makesmores.openwork.mobile').catch(()=>{})
 }

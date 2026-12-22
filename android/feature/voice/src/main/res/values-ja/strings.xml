@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">通話</string>
-    <string name="voice_notification_channel_description">進行中のOpenCodeの通話</string>
+    <string name="voice_notification_channel_description">進行中のOpenWorkの通話</string>
     <string name="voice_notification_connecting">接続中…</string>
     <string name="voice_notification_reconnecting">再接続中…</string>
     <string name="voice_notification_call_ended">通話が終了しました</string>

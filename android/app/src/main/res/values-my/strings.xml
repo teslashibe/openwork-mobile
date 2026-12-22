@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s နှင့် တွဲချိတ်မလား?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode က %1$s ကို စမ်းသပ်ပြီး ပထမဆုံး တုံ့ပြန်သည့်လိပ်စာသို့ ပြောင်းပါမည်။</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode က %1$s နှင့် တွဲချိတ်ပြီး ၎င်းသို့ ပြောင်းပါမည်။</string>
-    <string name="app_pairing_confirm_try_two">OpenCode က %1$s နှင့် %2$s ကို စမ်းသပ်ပြီး ပထမဆုံး တုံ့ပြန်သည့်လိပ်စာသို့ ပြောင်းပါမည်။</string>
-    <string name="app_pairing_confirm_try_many">OpenCode က %1$s နှင့် %2$s ကို စမ်းသပ်ပြီး ပထမဆုံး တုံ့ပြန်သည့်လိပ်စာသို့ ပြောင်းပါမည်။</string>
+    <string name="app_pairing_confirm_try_one">OpenWork က %1$s ကို စမ်းသပ်ပြီး ပထမဆုံး တုံ့ပြန်သည့်လိပ်စာသို့ ပြောင်းပါမည်။</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork က %1$s နှင့် တွဲချိတ်ပြီး ၎င်းသို့ ပြောင်းပါမည်။</string>
+    <string name="app_pairing_confirm_try_two">OpenWork က %1$s နှင့် %2$s ကို စမ်းသပ်ပြီး ပထမဆုံး တုံ့ပြန်သည့်လိပ်စာသို့ ပြောင်းပါမည်။</string>
+    <string name="app_pairing_confirm_try_many">OpenWork က %1$s နှင့် %2$s ကို စမ်းသပ်ပြီး ပထမဆုံး တုံ့ပြန်သည့်လိပ်စာသို့ ပြောင်းပါမည်။</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s အတွက် သိမ်းထားသည့် ဝင်ရောက်ခွင့်အချက်အလက်များကို အစားထိုးနိုင်ပါသည်။</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Зангҳо</string>
-    <string name="voice_notification_channel_description">Зангҳои ҷории OpenCode</string>
+    <string name="voice_notification_channel_description">Зангҳои ҷории OpenWork</string>
     <string name="voice_notification_connecting">Пайваст шуда истодааст…</string>
     <string name="voice_notification_reconnecting">Аз нав пайваст шуда истодааст…</string>
     <string name="voice_notification_call_ended">Занг анҷом ёфт</string>

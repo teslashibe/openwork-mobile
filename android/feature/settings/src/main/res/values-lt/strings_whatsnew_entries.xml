@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Programos veiksmai ir nuorodos</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Pradėkite skambutį ar seansą arba siųskite žinutę per Google Assistant programos veiksmus, programos nuorodas ar sparčiuosius nustatymus.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Palaikykite programos piktogramą, kad pamatytumėte naujausius seansus.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Pasakykite „Hey Google, start a voice call in OpenCode“</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Pasakykite „Hey Google, start a voice call in OpenWork“</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Būsenos rutuliukas</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Siųskite iš bendrinimo lango</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Bendrinkite bet ką į OpenCode, pasirinkite seansą, pridėkite žinutę ir siųskite neatidarę programos.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Bendrinkite bet ką į OpenWork, pasirinkite seansą, pridėkite žinutę ir siųskite neatidarę programos.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Naujausi seansai rodomi viršutinėje bendrinimo lango eilutėje.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON failai ir eksportuoti duomenys pridedami kaip failai išlaikant jų pavadinimus.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„Tęsti OpenCode“ atidaro seansą ir į žinutės lauką įdeda tai, ką bendrinote.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„Tęsti OpenWork“ atidaro seansą ir į žinutės lauką įdeda tai, ką bendrinote.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Jei išsiųsti nepavyksta, „Siųsti vėliau“ išsiųs kitą kartą atidarius programą.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Bendrinkite ekrano kopiją su OpenCode, įrašykite klausimą ir palieskite „Siųsti“</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Bendrinkite ekrano kopiją su OpenWork, įrašykite klausimą ir palieskite „Siųsti“</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klaviatūra slenka kartu su šoniniu skydeliu</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">„Pradėti skambutį“ leidžia skambinti pasirinktame arba naujame seanse. Jei nepakeisite, bus skambinama paskutiniame peržiūrėtame seanse.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Rinkitės iš prisegtų ir naujausių seansų. Plytelėje rodomas dabartinis seanso pavadinimas.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Plytelės tik atidaro programą: niekas nesiunčiama, kol nepradedate kalbėti ar rašyti.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Atidarykite greituosius nustatymus, palieskite „Redaguoti“ ir nutempkite OpenCode plytelę „Atidaryti seansą“ į norimą vietą</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Atidarykite greituosius nustatymus, palieskite „Redaguoti“ ir nutempkite OpenWork plytelę „Atidaryti seansą“ į norimą vietą</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Klaviatūra neuždengia nustatymų</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Išsiskleidimas paleidžiant</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Paleidžiant programą iš naujo, OpenCode ženklas susitraukia ir išsiskleidžia į jūsų seansą.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Paleidžiant programą iš naujo, OpenWork ženklas susitraukia ir išsiskleidžia į jūsų seansą.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Vilkite seansą, kad prisegtumėte</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Paprastas paleidimas</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode atidaroma paprastu ekranu ir iškart pereina į paruoštą seansą, be įkėlimo animacijos.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork atidaroma paprastu ekranu ir iškart pereina į paruoštą seansą, be įkėlimo animacijos.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Švelnesni skambučių garsai</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilesnis ryšys su serveriu</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode vienu metu bando visus serverio adresus ir naudoja pirmą atsakiusį, todėl išėjus iš namų prisijungia iš naujo be VPN išjungimo ir įjungimo.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork vienu metu bando visus serverio adresus ir naudoja pirmą atsakiusį, todėl išėjus iš namų prisijungia iš naujo be VPN išjungimo ir įjungimo.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Namų tinkle veikęs adresas kituose tinkluose nebebandomas pirmiausia.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Trumpam nutrūkus ryšiui, atrakinus įrenginį (%1$s) ar nuleidus sparčiuosius nustatymus, pranešimo juosta nebeblyksteli. „Jungiamasi iš naujo“ pasirodo po kelių sekundžių, o „Neprisijungęs“ – maždaug po 12 arba po 4, kai jūsų %1$s neturi tinklo ryšio.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Atidarę seansą per Tailscale susietame serveryje, išjunkite Wi-Fi ir dirbkite toliau</string>

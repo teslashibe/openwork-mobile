@@ -152,8 +152,8 @@ struct ConnectionErrorReportTests {
     )
 
     #expect(state.errorReport(appVersion: "1.2.3", build: "45", generatedAt: Date(timeIntervalSince1970: 0)) == """
-      OpenCode connection error
-      App: OpenCode 1.2.3 (45)
+      OpenWork connection error
+      App: OpenWork 1.2.3 (45)
       Report generated at: 1970-01-01T00:00:00Z
       Phase: Load sessions
       Server: box.example:4096

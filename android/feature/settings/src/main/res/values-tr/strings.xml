@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Her şey</string>
     <string name="settings_notifications_level_attention">Yalnızca beni beklediğinde</string>
     <string name="settings_notifications_off_footer">Bir oturum tamamlandığında, soru sorduğunda veya izin gerektiğinde bildirim alın.</string>
-    <string name="settings_notifications_blocked_footer">Android ayarlarında OpenCode için bildirimler kapalı.</string>
+    <string name="settings_notifications_blocked_footer">Android ayarlarında OpenWork için bildirimler kapalı.</string>
     <string name="settings_notifications_unsupported_footer">Bu sunucu bildirimleri desteklemiyor. Bilgisayarınızdaki OpenCode\'u güncelleyin.</string>
     <string name="settings_notifications_open_android_settings">Android ayarlarını aç</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">%1$s bağla</string>
     <string name="settings_connections_methods_description">%1$s bağlantısını nasıl kuracağınızı seçin.</string>
     <string name="settings_connections_environment_only">%1$s, %2$s üzerinde ortam değişkenleriyle ayarlı. Bu %3$s üzerinden bağlanacak bir şey yok.</string>
-    <string name="settings_connections_key_description">OpenCode\'da %1$s modellerini kullanmak için %1$s API anahtarınızı girin.</string>
+    <string name="settings_connections_key_description">OpenWork\'da %1$s modellerini kullanmak için %1$s API anahtarınızı girin.</string>
     <string name="settings_connections_key_label">%1$s API anahtarı</string>
     <string name="settings_connections_continue">Devam et</string>
     <string name="settings_connections_skip">Atla</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Panonuzda eşleştirme bağlantısı yok. opencode pair komutunun gösterdiği bağlantıyı kopyalayıp tekrar deneyin.</string>
     <string name="settings_pairing_point_camera">Kameranızı QR koduna doğrultun</string>
     <string name="settings_pairing_paste_link">Eşleştirme bağlantısını yapıştır</string>
-    <string name="settings_pairing_computer_hint">Bilgisayarınızda OpenCode\'un Ayarlar → Eşleştirme bölümünü açın veya terminalde %1$s komutunu çalıştırın.</string>
+    <string name="settings_pairing_computer_hint">Bilgisayarınızda OpenWork / OpenCode\'un Ayarlar → Eşleştirme bölümünü açın veya terminalde %1$s komutunu çalıştırın.</string>
 </resources>

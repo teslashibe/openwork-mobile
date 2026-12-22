@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">የምስል አባሪ %1$d ከ%2$d</string>
     <string name="composer_photo_viewer_image_format">ምስል</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">ለOpenCode የማይክሮፎን መዳረሻ ጠፍቷል። በቅንብሮች ውስጥ አንቃው።</string>
+    <string name="composer_dictation_microphone_denied">ለOpenWork የማይክሮፎን መዳረሻ ጠፍቷል። በቅንብሮች ውስጥ አንቃው።</string>
     <string name="composer_dictation_locale_unsupported">በቋንቋዎ በድምፅ መጻፍ እስካሁን አይገኝም።</string>
     <string name="composer_dictation_audio_unavailable">በድምፅ ለመጻፍ የድምጽ ክፍለ ጊዜ መጀመር አልተቻለም።</string>
     <string name="composer_dictation_recognizer_failed">ድምፁን ወደ ጽሑፍ መቀየር አልተቻለም (ስህተት %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">ምክንያት</string>
     <string name="composer_request_failed">ጥያቄው አልተሳካም</string>
     <!-- Location -->
-    <string name="composer_location_denied">ለOpenCode የአካባቢ መዳረሻ ጠፍቷል። በቅንብሮች ውስጥ አንቃው።</string>
+    <string name="composer_location_denied">ለOpenWork የአካባቢ መዳረሻ ጠፍቷል። በቅንብሮች ውስጥ አንቃው።</string>
     <string name="composer_location_unavailable">አካባቢዎን ማግኘት አልተቻለም።</string>
     <string name="composer_request_yes">አዎ</string>
     <string name="composer_request_no">አይ</string>

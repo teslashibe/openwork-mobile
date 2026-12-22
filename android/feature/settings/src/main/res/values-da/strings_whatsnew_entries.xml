@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions og genveje</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Start et opkald eller en session, eller send en besked via App Actions i Google Assistent, appgenveje eller hurtigindstillinger.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Hold appikonet nede for at se dine seneste sessioner.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sig »Hey Google, start et stemmeopkald i OpenCode«</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sig »Hey Google, start et stemmeopkald i OpenWork«</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Statuskugle</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Send fra delingsmenuen</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Del hvad som helst med OpenCode, vælg en session, tilføj en besked, og send uden at åbne appen.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Del hvad som helst med OpenWork, vælg en session, tilføj en besked, og send uden at åbne appen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Dine seneste sessioner vises i delingsmenuens øverste række.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON-filer og eksporter vedhæftes som filer med deres navne bevaret.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsæt i OpenCode åbner sessionen med det, du delte, i beskedfeltet.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsæt i OpenWork åbner sessionen med det, du delte, i beskedfeltet.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Hvis det ikke kan sendes, sender Send senere det, næste gang du åbner appen.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skærmbillede til OpenCode, skriv et spørgsmål, og tryk på Send</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skærmbillede til OpenWork, skriv et spørgsmål, og tryk på Send</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastaturet følger med sidepanelet</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Start opkald kan ringe op i en valgt eller ny session. Som standard bruges den session, du sidst så.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Vælg blandt dine fastgjorte og seneste sessioner. Feltet viser sessionens aktuelle titel.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Felterne åbner kun appen. Intet sendes, før du taler eller skriver.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Åbn hurtigindstillingerne, tryk på Rediger, og træk OpenCodes felt Åbn session på plads</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Åbn hurtigindstillingerne, tryk på Rediger, og træk OpenWorks felt Åbn session på plads</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Intet tastatur over indstillingerne</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Opstartsanimation</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Når appen starter helt forfra, trækker OpenCode-logoet sig sammen og folder sig ud til din session.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Når appen starter helt forfra, trækker OpenWork-logoet sig sammen og folder sig ud til din session.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Træk en session for at fastgøre den</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Enkel opstart</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode åbner med en enkel skærm og skifter direkte til din session, så snart den er klar, uden indlæsningsanimation.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork åbner med en enkel skærm og skifter direkte til din session, så snart den er klar, uden indlæsningsanimation.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Blødere opkaldslyde</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Mere stabile serverforbindelser</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode prøver alle serverens adresser på én gang og bruger den, der svarer først. Så genoprettes forbindelsen, når du forlader hjemmet, uden at du skal slå VPN fra og til.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork prøver alle serverens adresser på én gang og bruger den, der svarer først. Så genoprettes forbindelsen, når du forlader hjemmet, uden at du skal slå VPN fra og til.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">En adresse, der virkede på dit hjemmenetværk, prøves ikke længere først alle andre steder.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Der blinker ikke længere et banner ved et kort udfald, når du låser din %1$s op eller trækker Hurtige indstillinger ned. Genopretter forbindelse vises efter et par sekunder, og Offline efter ca. 12, eller 4 når din %1$s ikke har netværk.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Åbn en session på en server parret via Tailscale, slå Wi-Fi fra, og arbejd videre</string>

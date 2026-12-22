@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Прикачено изображение %1$d от %2$d</string>
     <string name="composer_photo_viewer_image_format">Изображение</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Достъпът до микрофона е изключен за OpenCode. Активирайте го в настройките.</string>
+    <string name="composer_dictation_microphone_denied">Достъпът до микрофона е изключен за OpenWork. Активирайте го в настройките.</string>
     <string name="composer_dictation_locale_unsupported">Диктуването все още не е налично за вашия език.</string>
     <string name="composer_dictation_audio_unavailable">Неуспешно стартиране на аудиосесия за диктуване.</string>
     <string name="composer_dictation_recognizer_failed">Неуспешно разпознаване на диктувания текст (грешка %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Причина</string>
     <string name="composer_request_failed">Неуспешна заявка</string>
     <!-- Location -->
-    <string name="composer_location_denied">Достъпът до местоположението е изключен за OpenCode. Включете го в настройките.</string>
+    <string name="composer_location_denied">Достъпът до местоположението е изключен за OpenWork. Включете го в настройките.</string>
     <string name="composer_location_unavailable">Неуспешно определяне на местоположението ви.</string>
     <string name="composer_request_yes">Да</string>
     <string name="composer_request_no">Не</string>

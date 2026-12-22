@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Par med %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode prøver %1$s og skifter til den første adresse, der svarer.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode parrer med %1$s og skifter til den.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode prøver %1$s og %2$s og skifter til den første, der svarer.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode prøver %1$s og %2$s og skifter til den første, der svarer.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork prøver %1$s og skifter til den første adresse, der svarer.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork parrer med %1$s og skifter til den.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork prøver %1$s og %2$s og skifter til den første, der svarer.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork prøver %1$s og %2$s og skifter til den første, der svarer.</string>
     <string name="app_pairing_confirm_replaces">%1$s Gemte loginoplysninger til %2$s kan blive erstattet.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Forbundet til %1$s</string>
-    <string name="app_pairing_invalid_code">Det er ikke en OpenCode-parringskode. Åbn Indstillinger › Parring i OpenCode Desktop eller kør opencode pair --remote, og scan derefter QR-koden eller indsæt linket.</string>
+    <string name="app_pairing_invalid_code">Det er ikke en OpenCode-parringskode. Åbn Indstillinger › Parring i OpenWork / OpenCode Desktop eller kør opencode pair --remote, og scan derefter QR-koden eller indsæt linket.</string>
     <string name="app_pairing_unusable_address">Kunne ikke bruge “%1$s” fra denne parringskode, fordi den %2$s.</string>
-    <string name="app_pairing_loopback">Den server lytter kun på localhost, så denne %1$s kan ikke nå den. Åbn Indstillinger › Parring i OpenCode Desktop eller kør opencode pair --remote for at forbinde fra ethvert netværk.</string>
+    <string name="app_pairing_loopback">Den server lytter kun på localhost, så denne %1$s kan ikke nå den. Åbn Indstillinger › Parring i OpenWork / OpenCode Desktop eller kør opencode pair --remote for at forbinde fra ethvert netværk.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Serveren, du delte til, er ikke længere gemt på denne enhed. Forbind til den igen, og del igen.</string>

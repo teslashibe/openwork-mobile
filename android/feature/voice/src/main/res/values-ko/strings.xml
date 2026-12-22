@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">통화</string>
-    <string name="voice_notification_channel_description">진행 중인 OpenCode 통화</string>
+    <string name="voice_notification_channel_description">진행 중인 OpenWork 통화</string>
     <string name="voice_notification_connecting">연결 중…</string>
     <string name="voice_notification_reconnecting">다시 연결 중…</string>
     <string name="voice_notification_call_ended">통화 종료됨</string>

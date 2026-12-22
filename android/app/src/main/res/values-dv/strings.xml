@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s އާ ޕެއަރ ކުރަންވީތަ؟</string>
-    <string name="app_pairing_confirm_try_one">OpenCode އިން %1$s އަށް ގުޅުވަން މަސައްކަތްކޮށް، ފުރަތަމަ ޖަވާބުދޭ އެޑްރެހަށް ބަދަލުވާނެ.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode އިން %1$s އާ ޕެއަރކޮށް، އެއަށް ބަދަލުވާނެ.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode އިން %1$s އަދި %2$s އަށް ގުޅުވަން މަސައްކަތްކޮށް، ފުރަތަމަ ޖަވާބުދޭ އެޑްރެހަށް ބަދަލުވާނެ.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode އިން %1$s، އަދި %2$s އަށް ގުޅުވަން މަސައްކަތްކޮށް، ފުރަތަމަ ޖަވާބުދޭ އެޑްރެހަށް ބަދަލުވާނެ.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork އިން %1$s އަށް ގުޅުވަން މަސައްކަތްކޮށް، ފުރަތަމަ ޖަވާބުދޭ އެޑްރެހަށް ބަދަލުވާނެ.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork އިން %1$s އާ ޕެއަރކޮށް، އެއަށް ބަދަލުވާނެ.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork އިން %1$s އަދި %2$s އަށް ގުޅުވަން މަސައްކަތްކޮށް، ފުރަތަމަ ޖަވާބުދޭ އެޑްރެހަށް ބަދަލުވާނެ.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork އިން %1$s، އަދި %2$s އަށް ގުޅުވަން މަސައްކަތްކޮށް، ފުރަތަމަ ޖަވާބުދޭ އެޑްރެހަށް ބަދަލުވާނެ.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s އަށް ރައްކާކޮށްފައިވާ ލޮގިން މައުލޫމާތު ބަދަލުވެދާނެ.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">%1$s އާ ގުޅިއްޖެ</string>
-    <string name="app_pairing_invalid_code">އެއީ OpenCode ޕެއަރިންގ ކޯޑެއް ނޫން. OpenCode Desktop ގައި ސެޓިންގްސް › ޕެއަރިންގ ހުޅުވާ، ނުވަތަ opencode pair --remote ހިންގާ، ދެން QR ކޯޑް ސްކޭން ކުރާ ނުވަތަ ލިންކް ޕޭސްޓް ކުރާ.</string>
+    <string name="app_pairing_invalid_code">އެއީ OpenCode ޕެއަރިންގ ކޯޑެއް ނޫން. OpenWork / OpenCode Desktop ގައި ސެޓިންގްސް › ޕެއަރިންގ ހުޅުވާ، ނުވަތަ opencode pair --remote ހިންގާ، ދެން QR ކޯޑް ސްކޭން ކުރާ ނުވަތަ ލިންކް ޕޭސްޓް ކުރާ.</string>
     <string name="app_pairing_unusable_address">މި ޕެއަރިންގ ކޯޑުގައިވާ “%1$s” ބޭނުމެއް ނުކުރެވުނު: %2$s.</string>
-    <string name="app_pairing_loopback">އެ ސަރވަރ ލިބޭނީ localhost ގައި އެކަނި، އެހެންވެ މި %1$s އަކުން އެއާ ނުގުޅެވޭނެ. ކޮންމެ ނެޓްވޯކަކުންވެސް ގުޅުވުމަށް OpenCode Desktop ގައި ސެޓިންގްސް › ޕެއަރިންގ ހުޅުވާ ނުވަތަ opencode pair --remote ހިންގާ.</string>
+    <string name="app_pairing_loopback">އެ ސަރވަރ ލިބޭނީ localhost ގައި އެކަނި، އެހެންވެ މި %1$s އަކުން އެއާ ނުގުޅެވޭނެ. ކޮންމެ ނެޓްވޯކަކުންވެސް ގުޅުވުމަށް OpenWork / OpenCode Desktop ގައި ސެޓިންގްސް › ޕެއަރިންގ ހުޅުވާ ނުވަތަ opencode pair --remote ހިންގާ.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">ތިބާ ހިއްސާކުރި ސަރވަރ މި ޑިވައިސްގައި މިހާރު ރައްކާކޮށްފައެއް ނެތް. އަލުން ގުޅުވާ، ދެން އަލުން ހިއްސާކުރާ.</string>

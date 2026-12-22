@@ -548,7 +548,7 @@ struct HomeView: View {
   /// servers are used.
   var menuServers: [OpenCodeServer] {
     switchableServers(current: store.server, saved: savedServers)
-      .sorted { $0.friendlyName.localizedStandardCompare($1.friendlyName) == .orderedAscending }
+      .sorted { $0.precedesInMenu($1) }
   }
 
   /// Server Flow: the server the drawer shows, the one picked from the start.

@@ -17,7 +17,7 @@ extension ServerSwapTarget {
     let shown = switchingTo ?? current
     self.init(
       id: shown.persistenceID,
-      name: shown.friendlyName,
+      name: shown.drawerName(among: servers),
       order: servers.firstIndex { $0.persistenceID == shown.persistenceID } ?? 0,
       isConnecting: switchingTo != nil
     )

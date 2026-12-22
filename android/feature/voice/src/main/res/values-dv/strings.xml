@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">ކޯލްތައް</string>
-    <string name="voice_notification_channel_description">ކުރިއަށްދާ OpenCode ކޯލްތައް</string>
+    <string name="voice_notification_channel_description">ކުރިއަށްދާ OpenWork ކޯލްތައް</string>
     <string name="voice_notification_connecting">ގުޅުވަމުން…</string>
     <string name="voice_notification_reconnecting">އަލުން ގުޅުވަމުން…</string>
     <string name="voice_notification_call_ended">ކޯލް ނިމިއްޖެ</string>

@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">აპის მოქმედებები და მალსახმობები</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">დაიწყეთ ზარი ან სესია, ან გაგზავნეთ შეტყობინება Google Assistant-ის App Actions-იდან, აპის მალსახმობებიდან ან სწრაფი პარამეტრებიდან.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">ბოლო სესიების სანახავად გეჭიროთ აპის ხატულაზე.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">თქვით: „Hey Google, დაიწყე ხმოვანი ზარი OpenCode-ში“</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">თქვით: „Hey Google, დაიწყე ხმოვანი ზარი OpenWork-ში“</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">სტატუსის სფერო</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">გაგზავნა გაზიარების პანელიდან</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">გააზიარეთ ნებისმიერი რამ OpenCode-ში, აირჩიეთ სესია, დაამატეთ შეტყობინება და გაგზავნეთ აპის გახსნის გარეშე.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">გააზიარეთ ნებისმიერი რამ OpenWork-ში, აირჩიეთ სესია, დაამატეთ შეტყობინება და გაგზავნეთ აპის გახსნის გარეშე.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">ბოლო სესიები გაზიარების პანელის ზედა რიგში ჩანს.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON ფაილები და ექსპორტირებული მონაცემები ფაილებად ერთვის და სახელებს უცვლელად ინარჩუნებს.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„OpenCode-ში გაგრძელება“ ხსნის სესიას და გაზიარებულ მასალას შეტყობინების ველში ათავსებს.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„OpenWork-ში გაგრძელება“ ხსნის სესიას და გაზიარებულ მასალას შეტყობინების ველში ათავსებს.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">თუ გაგზავნა ვერ ხერხდება, „მოგვიანებით გაგზავნა“ მას აპის შემდეგ გახსნაზე გაგზავნის.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">გააზიარეთ ეკრანის სურათი OpenCode-ში, დაწერეთ კითხვა და შეეხეთ „გაგზავნას“</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">გააზიარეთ ეკრანის სურათი OpenWork-ში, დაწერეთ კითხვა და შეეხეთ „გაგზავნას“</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">კლავიატურა პანელს მიჰყვება</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">„ზარის დაწყება“ ზარს არჩეულ ან ახალ სესიაში იწყებს. თუ არ შეცვლით, ზარი ბოლოს ნანახ სესიაში დაიწყება.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">აირჩიეთ ჩამაგრებული და ბოლო სესიებიდან; ღილაკზე სესიის მიმდინარე სათაური ჩანს.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">ღილაკები მხოლოდ აპს ხსნის: არაფერი გაიგზავნება, სანამ არ ისაუბრებთ ან დაწერთ.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">გახსენით სწრაფი პარამეტრები, შეეხეთ „რედაქტირებას“ და OpenCode-ის ღილაკი „სესიის გახსნა“ სასურველ ადგილას გადაიტანეთ</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">გახსენით სწრაფი პარამეტრები, შეეხეთ „რედაქტირებას“ და OpenWork-ის ღილაკი „სესიის გახსნა“ სასურველ ადგილას გადაიტანეთ</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">პარამეტრები კლავიატურის გარეშე</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">გაშლის ანიმაცია გახსნისას</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">აპის თავიდან გაშვებისას OpenCode-ის ნიშანი იკუმშება, შემდეგ კი იშლება და თქვენს სესიას აჩენს.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">აპის თავიდან გაშვებისას OpenWork-ის ნიშანი იკუმშება, შემდეგ კი იშლება და თქვენს სესიას აჩენს.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">გადაათრიეთ სესია ჩასამაგრებლად</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">მარტივი გაშვება</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode სადა ეკრანით იხსნება და სესიის მზადყოფნისთანავე პირდაპირ მასზე გადადის, ჩატვირთვის ანიმაციის გარეშე.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork სადა ეკრანით იხსნება და სესიის მზადყოფნისთანავე პირდაპირ მასზე გადადის, ჩატვირთვის ანიმაციის გარეშე.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">ზარის უფრო რბილი ხმები</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">უფრო საიმედო კავშირი სერვერებთან</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode სერვერის ყველა მისამართს ერთდროულად ამოწმებს და პირველსავე მოპასუხეს იყენებს. სახლიდან გასვლისას კავშირი VPN-ის გამორთვა-ჩართვის გარეშე აღდგება.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork სერვერის ყველა მისამართს ერთდროულად ამოწმებს და პირველსავე მოპასუხეს იყენებს. სახლიდან გასვლისას კავშირი VPN-ის გამორთვა-ჩართვის გარეშე აღდგება.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">სახლის ქსელში მომუშავე მისამართი სხვა ქსელებში პირველი აღარ მოწმდება.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">როცა კავშირი ცოტა ხნით წყდება, თქვენი %1$s განიბლოკება ან სწრაფ პარამეტრებს ჩამოსწევთ, ბანერი წამიერად აღარ ჩნდება. „ხელახლა უკავშირდება“ რამდენიმე წამში ჩნდება, „ქსელგარეშე“ კი — დაახლოებით 12 წამში, ან 4 წამში, როცა თქვენი %1$s ქსელის გარეშეა.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale-ით დაწყვილებულ სერვერზე სესიის გახსნის შემდეგ გამორთეთ Wi-Fi და განაგრძეთ მუშაობა</string>

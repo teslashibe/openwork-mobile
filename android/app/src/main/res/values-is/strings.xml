@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Para við %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode prófar %1$s og skiptir yfir á fyrsta vistfangið sem svarar.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode parast við %1$s og skiptir yfir á það.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode prófar %1$s og %2$s og skiptir yfir á það fyrsta sem svarar.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode prófar %1$s og %2$s og skiptir yfir á það fyrsta sem svarar.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork prófar %1$s og skiptir yfir á fyrsta vistfangið sem svarar.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork parast við %1$s og skiptir yfir á það.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork prófar %1$s og %2$s og skiptir yfir á það fyrsta sem svarar.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork prófar %1$s og %2$s og skiptir yfir á það fyrsta sem svarar.</string>
     <string name="app_pairing_confirm_replaces">%1$s Vistuðum innskráningarupplýsingum fyrir %2$s gæti verið skipt út.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

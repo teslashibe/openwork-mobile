@@ -334,11 +334,11 @@ struct QuickActionTests {
     for item in SystemQuickAction.items(for: directoryServer(), voiceAvailable: true) {
       #expect(SystemQuickAction.action(type: item.kind.rawValue, userInfo: item.userInfo) == item.action)
     }
-    #expect(SystemQuickAction.action(type: "ai.opencode.mobilecode.start-call", userInfo: ["server": serverKey])
+    #expect(SystemQuickAction.action(type: "com.makesmores.openwork.mobile.start-call", userInfo: ["server": serverKey])
       == SystemAction(serverKey: serverKey, destination: .lastViewed, startsCall: true, origin: .quickAction))
     // The static New Session item carries no user info.
-    #expect(SystemQuickAction.action(type: "ai.opencode.mobilecode.new-session", userInfo: nil) == SystemAction(destination: .draft(projectID: nil)))
-    #expect(SystemQuickAction.action(type: "ai.opencode.mobilecode.open-session", userInfo: nil) == nil)
+    #expect(SystemQuickAction.action(type: "com.makesmores.openwork.mobile.new-session", userInfo: nil) == SystemAction(destination: .draft(projectID: nil)))
+    #expect(SystemQuickAction.action(type: "com.makesmores.openwork.mobile.open-session", userInfo: nil) == nil)
     #expect(SystemQuickAction.action(type: "com.example.other", userInfo: nil) == nil)
   }
 }

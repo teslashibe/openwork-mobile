@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Τα πάντα</string>
     <string name="settings_notifications_level_attention">Μόνο όταν με χρειάζεται</string>
     <string name="settings_notifications_off_footer">Λάβετε ειδοποίηση όταν μια συνεδρία ολοκληρωθεί, κάνει μια ερώτηση ή χρειαστεί άδεια.</string>
-    <string name="settings_notifications_blocked_footer">Οι ειδοποιήσεις για το OpenCode είναι απενεργοποιημένες στις ρυθμίσεις του Android.</string>
+    <string name="settings_notifications_blocked_footer">Οι ειδοποιήσεις για το OpenWork είναι απενεργοποιημένες στις ρυθμίσεις του Android.</string>
     <string name="settings_notifications_unsupported_footer">Αυτός ο διακομιστής δεν υποστηρίζει ειδοποιήσεις. Ενημερώστε το OpenCode στον υπολογιστή σας.</string>
     <string name="settings_notifications_open_android_settings">Άνοιγμα ρυθμίσεων Android</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">Σύνδεση με %1$s</string>
     <string name="settings_connections_methods_description">Επιλέξτε τρόπο σύνδεσης με %1$s.</string>
     <string name="settings_connections_environment_only">Το %1$s έχει ρυθμιστεί με μεταβλητές περιβάλλοντος στο %2$s. Δεν χρειάζεται σύνδεση από αυτό το %3$s.</string>
-    <string name="settings_connections_key_description">Εισαγάγετε το API κλειδί %1$s για να χρησιμοποιείτε μοντέλα %1$s στο OpenCode.</string>
+    <string name="settings_connections_key_description">Εισαγάγετε το API κλειδί %1$s για να χρησιμοποιείτε μοντέλα %1$s στο OpenWork.</string>
     <string name="settings_connections_key_label">API κλειδί %1$s</string>
     <string name="settings_connections_continue">Συνέχεια</string>
     <string name="settings_connections_skip">Παράλειψη</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Το πρόχειρο δεν περιέχει σύνδεσμο ζευγοποίησης. Αντιγράψτε τον σύνδεσμο που εμφανίζει η εντολή opencode pair και δοκιμάστε ξανά.</string>
     <string name="settings_pairing_point_camera">Στρέψτε την κάμερα στον κωδικό QR</string>
     <string name="settings_pairing_paste_link">Επικόλληση συνδέσμου ζευγοποίησης</string>
-    <string name="settings_pairing_computer_hint">Στον υπολογιστή σας, ανοίξτε τις Ρυθμίσεις → Ζευγοποίηση του OpenCode ή εκτελέστε %1$s σε ένα τερματικό.</string>
+    <string name="settings_pairing_computer_hint">Στον υπολογιστή σας, ανοίξτε τις Ρυθμίσεις → Ζευγοποίηση του OpenWork / OpenCode ή εκτελέστε %1$s σε ένα τερματικό.</string>
 </resources>

@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Mit %1$s koppeln?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode versucht %1$s und wechselt zur ersten Adresse, die antwortet.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode koppelt sich mit %1$s und wechselt dorthin.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode versucht %1$s und %2$s und wechselt zur ersten Adresse, die antwortet.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode versucht %1$s und %2$s und wechselt zur ersten Adresse, die antwortet.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork versucht %1$s und wechselt zur ersten Adresse, die antwortet.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork koppelt sich mit %1$s und wechselt dorthin.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork versucht %1$s und %2$s und wechselt zur ersten Adresse, die antwortet.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork versucht %1$s und %2$s und wechselt zur ersten Adresse, die antwortet.</string>
     <string name="app_pairing_confirm_replaces">%1$s Gespeicherte Zugangsdaten für %2$s werden möglicherweise ersetzt.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Mit %1$s verbunden</string>
-    <string name="app_pairing_invalid_code">Das ist kein OpenCode-Kopplungscode. Öffne Einstellungen › Kopplung in OpenCode Desktop oder führe opencode pair --remote aus. Scanne dann den QR-Code oder füge den Link ein.</string>
+    <string name="app_pairing_invalid_code">Das ist kein OpenCode-Kopplungscode. Öffne Einstellungen › Kopplung in OpenWork / OpenCode Desktop oder führe opencode pair --remote aus. Scanne dann den QR-Code oder füge den Link ein.</string>
     <string name="app_pairing_unusable_address">„%1$s“ aus diesem Kopplungscode konnte nicht verwendet werden: Die Adresse %2$s.</string>
-    <string name="app_pairing_loopback">Dieser Server lauscht nur auf localhost, daher kann dieses %1$s ihn nicht erreichen. Öffne Einstellungen › Kopplung in OpenCode Desktop oder führe opencode pair --remote aus, um dich aus jedem Netzwerk zu verbinden.</string>
+    <string name="app_pairing_loopback">Dieser Server lauscht nur auf localhost, daher kann dieses %1$s ihn nicht erreichen. Öffne Einstellungen › Kopplung in OpenWork / OpenCode Desktop oder führe opencode pair --remote aus, um dich aus jedem Netzwerk zu verbinden.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Der Server, mit dem du Inhalte geteilt hast, ist auf diesem Gerät nicht mehr gespeichert. Verbinde dich erneut und teile die Inhalte noch einmal.</string>

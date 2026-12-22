@@ -45,7 +45,7 @@ struct AudioSessionHapticsTests {
 
 /// The real microphone and audio session in the simulator. Opt-in, because
 /// it records: `TEST_RUNNER_OPENCODE_LIVE_DICTATION=1`, with the microphone
-/// granted to the host app (`simctl privacy <udid> grant microphone ai.opencode.mobilecode`).
+/// granted to the host app (`simctl privacy <udid> grant microphone com.makesmores.openwork.mobile`).
 @Suite(.serialized, .enabled(if: ProcessInfo.processInfo.environment["OPENCODE_LIVE_DICTATION"] == "1"))
 struct LiveDictationAudioSessionTests {
   private let dictation = withDependencies { $0.context = .live } operation: { DictationClient.liveValue }

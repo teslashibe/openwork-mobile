@@ -17,11 +17,11 @@ nonisolated struct OpenCodePairingLink: Equatable, Sendable {
     return ([origin] + alternateOrigins).filter { seen.insert($0).inserted }
   }
 
-  /// A custom-scheme deep link that opens OpenCode directly without
+  /// A custom-scheme deep link that opens OpenWork directly without
   /// triggering a Safari or Messages webpage preview (`GET /auth/connect/<code>`).
   var deepLinkURL: URL? {
     var components = URLComponents()
-    components.scheme = "opencode-ios"
+    components.scheme = "openwork"
     components.host = "pair"
     components.queryItems = [URLQueryItem(name: "code", value: code)]
       + candidateOrigins.map { URLQueryItem(name: "url", value: $0) }
@@ -142,7 +142,7 @@ nonisolated struct OpenCodePairingLink: Equatable, Sendable {
   static func isPairingScheme(_ text: String) -> Bool {
     guard let components = URLComponents(string: text.trimmingCharacters(in: .whitespacesAndNewlines)),
           let scheme = components.scheme?.lowercased(),
-          scheme == "opencode" || scheme == "opencode-ios",
+          scheme == "openwork" || scheme == "opencode" || scheme == "opencode-ios",
           let host = components.host?.lowercased()
     else { return false }
     return host == "pair" || host == "connect"

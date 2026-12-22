@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Dejanja aplikacije in bližnjice</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Začni klic ali sejo oziroma pošlji sporočilo prek dejanj aplikacije v Pomočniku Google, bližnjic aplikacije ali hitrih nastavitev.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Pridrži ikono aplikacije za dostop do nedavnih sej.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Reci »Hey Google, začni glasovni klic v OpenCode«</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Reci »Hey Google, začni glasovni klic v OpenWork«</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Kroglica stanja</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Pošlji iz menija za deljenje</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Deli kar koli v OpenCode, izberi sejo, dodaj sporočilo in pošlji, ne da bi odprl aplikacijo.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Deli kar koli v OpenWork, izberi sejo, dodaj sporočilo in pošlji, ne da bi odprl aplikacijo.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Nedavne seje so prikazane v zgornji vrstici menija za deljenje.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">Datoteke JSON in izvozi se priložijo kot datoteke z nespremenjenimi imeni.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Nadaljuj v OpenCode odpre sejo z deljeno vsebino v polju za sporočilo.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Nadaljuj v OpenWork odpre sejo z deljeno vsebino v polju za sporočilo.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Če pošiljanje ne uspe, Pošlji pozneje vsebino pošlje ob naslednjem odprtju aplikacije.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Deli posnetek zaslona v OpenCode, napiši vprašanje in tapni Pošlji</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Deli posnetek zaslona v OpenWork, napiši vprašanje in tapni Pošlji</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tipkovnica drsi s stranskim predalom</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Ploščica Začni klic začne klic v izbrani ali novi seji. Če nastavitve ne spremeniš, uporabi nazadnje ogledano sejo.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Izberi med pripetimi in nedavnimi sejami; ploščica prikazuje trenutni naslov seje.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Ploščice le odprejo aplikacijo: nič se ne pošlje, dokler ne spregovoriš ali začneš tipkati.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Odpri hitre nastavitve, tapni Uredi in povleci ploščico Odpri sejo aplikacije OpenCode na želeno mesto</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Odpri hitre nastavitve, tapni Uredi in povleci ploščico Odpri sejo aplikacije OpenWork na želeno mesto</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Nastavitve brez tipkovnice</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Razcvet ob zagonu</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Ob svežem zagonu aplikacije se znak OpenCode skrči, nato pa razcveti v tvojo sejo.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Ob svežem zagonu aplikacije se znak OpenWork skrči, nato pa razcveti v tvojo sejo.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Povleci sejo, da jo pripneš</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Preprost zagon</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode se odpre s preprostim zaslonom in takoj preklopi na sejo, ko je pripravljena, brez animacije nalaganja.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork se odpre s preprostim zaslonom in takoj preklopi na sejo, ko je pripravljena, brez animacije nalaganja.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Nežnejši zvoki klicev</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Zanesljivejše povezave s strežniki</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode preizkusi vse naslove strežnika hkrati in uporabi prvega, ki se odzove. Tako se ob odhodu od doma znova poveže brez izklapljanja in vklapljanja VPN-ja.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork preizkusi vse naslove strežnika hkrati in uporabi prvega, ki se odzove. Tako se ob odhodu od doma znova poveže brez izklapljanja in vklapljanja VPN-ja.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Naslov, ki je deloval v domačem omrežju, se drugje ne preizkuša več prvi.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Kratek izpad, odklepanje naprave (%1$s) ali poteg hitrih nastavitev navzdol ne prikaže več pasice. Ponovno povezovanje se pojavi po nekaj sekundah, Brez povezave pa po približno 12 sekundah oziroma po 4, ko ta %1$s nima omrežja.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">V odprti seji na strežniku, seznanjenem prek Tailscale, izklopi Wi-Fi in nadaljuj delo</string>

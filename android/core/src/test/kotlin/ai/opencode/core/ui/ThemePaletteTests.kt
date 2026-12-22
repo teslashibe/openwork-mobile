@@ -21,7 +21,7 @@ class ThemePaletteTests {
     fun allCuratedThemesResolveLightAndDarkPalettes() {
         assertEquals(
             listOf(
-                "system", "oc-2", "alabaster", "amoled", "aura", "ayu", "carbonfox", "catppuccin",
+                "openwork", "system", "oc-2", "alabaster", "amoled", "aura", "ayu", "carbonfox", "catppuccin",
                 "catppuccin-frappe", "catppuccin-macchiato", "cobalt2", "cursor", "cyberdream", "dracula",
                 "dune", "eink", "espresso", "everforest", "flexoki", "github", "gruvbox", "kanagawa",
                 "lucent-orng", "material", "matrix", "mercury", "modus", "monokai", "nightowl", "nord",
@@ -77,7 +77,14 @@ class ThemePaletteTests {
             if (theme == AppTheme.System) continue
             val def = ThemePalette.definition(theme)
 
-            if (theme == AppTheme.OpenCode) {
+            if (theme == AppTheme.OpenWork) {
+                assertEquals(ThemeRGBA(251.0 / 255, 250.0 / 255, 246.0 / 255), def.light.canvas)
+                assertEquals(ThemeRGBA(8.0 / 255, 8.0 / 255, 8.0 / 255), def.dark.canvas)
+                for (v in listOf(def.light, def.dark)) {
+                    assertEquals(ThemeRGBA(1.0, 106.0 / 255, 43.0 / 255), v.swatchAccent)
+                    assertTrue(v.accent.highContrastForeground.contrastRatio(v.accent) >= 4.5)
+                }
+            } else if (theme == AppTheme.OpenCode) {
                 // The OpenCode theme's accent is the desktop's monochrome contrast fill: near-black
                 // in light, near-white in dark.
                 assertTrue("${theme.title} dark swatchAccent L=${def.dark.swatchAccent.oklch.first}", def.dark.swatchAccent.oklch.first > 0.85)
