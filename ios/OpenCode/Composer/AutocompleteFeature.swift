@@ -163,8 +163,9 @@ nonisolated struct ComposerAutocompleteState: Equatable, Sendable {
   }
 }
 
+// The macro's generated subscript checks each case from outside the main actor.
 @CasePathable
-nonisolated enum ComposerAutocompleteAction: Equatable, Sendable {
+nonisolated enum ComposerAutocompleteAction: Equatable, Sendable, nonisolated CasePathable {
   case catalogLoaded(
     directoryKey: String,
     skills: [OpenCodeAutocompleteSkill],

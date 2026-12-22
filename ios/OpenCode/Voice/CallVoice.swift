@@ -381,11 +381,10 @@ actor VoicePreviewCoordinator {
 }
 
 @MainActor
-private final class VoicePreviewAudioPlayer: NSObject, AVAudioPlayerDelegate {
+private final class VoicePreviewAudioPlayer {
   fileprivate static let shared = VoicePreviewAudioPlayer()
 
-  private var player: AVAudioPlayer?
-  private var continuation: CheckedContinuation<Void, any Error>?
+  private var active: Playback?
 
   func play(data: Data) async throws {
     stop()
@@ -401,7 +400,8 @@ private final class VoicePreviewAudioPlayer: NSObject, AVAudioPlayerDelegate {
     } catch {
       throw VoicePreviewError.failed
     }
-    audioPlayer.delegate = self
+    let playback = Playback(player: audioPlayer)
+    audioPlayer.delegate = playback
     audioPlayer.prepareToPlay()
     guard audioPlayer.play() else {
 #if DEBUG
@@ -412,45 +412,54 @@ private final class VoicePreviewAudioPlayer: NSObject, AVAudioPlayerDelegate {
 #endif
       throw VoicePreviewError.failed
     }
-    player = audioPlayer
+    active = playback
+    defer { if active === playback { active = nil } }
     try await withTaskCancellationHandler {
       try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, any Error>) in
-        self.continuation = continuation
+        playback.continuation = continuation
       }
     } onCancel: {
-      Task { @MainActor in
-        self.stop()
-      }
+      Task { @MainActor in playback.stop() }
     }
   }
 
   func stop() {
-    player?.stop()
-    player?.delegate = nil
-    player = nil
-    if let continuation {
-      self.continuation = nil
-      continuation.resume(throwing: CancellationError())
-    }
+    active?.stop()
+    active = nil
   }
 
-  nonisolated func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
-    Task { @MainActor in
-      guard self.player === player else { return }
-      self.player = nil
-      if let continuation = self.continuation {
-        self.continuation = nil
-        if flag {
-          continuation.resume()
-        } else {
-          continuation.resume(throwing: VoicePreviewError.failed)
-        }
+  // Each clip owns its delegate and continuation. A late callback or cancellation
+  // can only finish that clip, and the AVAudioPlayer stays on the main actor.
+  @MainActor
+  private final class Playback: NSObject, AVAudioPlayerDelegate {
+    let player: AVAudioPlayer
+    var continuation: CheckedContinuation<Void, any Error>?
+
+    init(player: AVAudioPlayer) {
+      self.player = player
+    }
+
+    func stop() {
+      player.stop()
+      finish(.failure(CancellationError()))
+    }
+
+    private func finish(_ result: Result<Void, any Error>) {
+      player.delegate = nil
+      let pending = continuation
+      continuation = nil
+      pending?.resume(with: result)
+    }
+
+    nonisolated func audioPlayerDidFinishPlaying(_: AVAudioPlayer, successfully flag: Bool) {
+      Task { @MainActor in
+        finish(flag ? .success(()) : .failure(VoicePreviewError.failed))
       }
     }
-  }
 
-  nonisolated func audioPlayerDecodeErrorDidOccur(_ player: AVAudioPlayer, error _: (any Error)?) {
-    audioPlayerDidFinishPlaying(player, successfully: false)
+    nonisolated func audioPlayerDecodeErrorDidOccur(_ player: AVAudioPlayer, error _: (any Error)?) {
+      audioPlayerDidFinishPlaying(player, successfully: false)
+    }
   }
 
 #if DEBUG
