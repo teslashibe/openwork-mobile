@@ -51,8 +51,28 @@ zip="$out/Smore-OpenWork-0.1.0-ios-$kind.zip"
 ditto -c -k --keepParent "$app" "$zip"
 unzip -tq "$zip"
 if [[ "$sdk" == iphonesimulator ]]; then
+  suites=(PairingLinkNameTests ThemePaletteTests AppStoreBuildTests BrowserLinkPolicyTests WhatsNewTests)
+  selection=()
+  for suite in "${suites[@]}"; do
+    selection+=("-only-testing:OpenCodeTests/$suite")
+  done
+  results="$SIM_DD/OpenWork.xcresult"
   xcodebuild "${common[@]}" -quiet -configuration Debug ENABLE_TESTABILITY=YES -parallel-testing-enabled NO \
-    -only-testing:OpenCodeTests/PairingLinkNameTests -only-testing:OpenCodeTests/ThemePaletteTests \
-    -only-testing:OpenCodeTests/AppStoreBuildTests -only-testing:OpenCodeTests/BrowserTests \
-    -only-testing:OpenCodeTests/WhatsNewTests test
+    -resultBundlePath "$results" "${selection[@]}" test
+  xcrun xcresulttool get test-results tests --path "$results" --compact > "$out/tests.json"
+  python3 - "$out/tests.json" "${suites[@]}" <<'PY'
+import json,sys
+from pathlib import Path
+def cases(nodes, path=()):
+    for node in nodes:
+        labels=(*path,node.get("name",""),node.get("nodeIdentifier",""))
+        if node.get("nodeType")=="Test Case":
+            yield "/".join(labels),node.get("result")
+        yield from cases(node.get("children") or [],labels)
+tests=list(cases(json.loads(Path(sys.argv[1]).read_text())["testNodes"]))
+for suite in sys.argv[2:]:
+    passed=sum(suite in name and result=="Passed" for name,result in tests)
+    if not passed: sys.exit(f"No passing cases recorded for {suite}")
+    print(f"{suite}: {passed} passed")
+PY
 fi
