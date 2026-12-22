@@ -666,7 +666,7 @@ struct AdvancedSettingsView: View {
     if store.keySource.isPhoneKey {
       Button {
         withAnimation(Motion.layout.animation(reduceMotion: reducedMotion)) {
-          store.send(.keyRowTapped)
+          _ = store.send(.keyRowTapped)
         }
       } label: {
         Group {
