@@ -384,7 +384,7 @@ actor VoicePreviewCoordinator {
 private final class VoicePreviewAudioPlayer {
   fileprivate static let shared = VoicePreviewAudioPlayer()
 
-  private var active: Playback?
+  private var active: VoicePreviewPlayback?
 
   func play(data: Data) async throws {
     stop()
@@ -400,8 +400,7 @@ private final class VoicePreviewAudioPlayer {
     } catch {
       throw VoicePreviewError.failed
     }
-    let playback = Playback(player: audioPlayer)
-    audioPlayer.delegate = playback
+    let playback = VoicePreviewPlayback(player: audioPlayer)
     audioPlayer.prepareToPlay()
     guard audioPlayer.play() else {
 #if DEBUG
@@ -414,52 +413,12 @@ private final class VoicePreviewAudioPlayer {
     }
     active = playback
     defer { if active === playback { active = nil } }
-    try await withTaskCancellationHandler {
-      try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, any Error>) in
-        playback.continuation = continuation
-      }
-    } onCancel: {
-      Task { @MainActor in playback.stop() }
-    }
+    try await playback.waitForCompletion()
   }
 
   func stop() {
     active?.stop()
     active = nil
-  }
-
-  // Each clip owns its delegate and continuation. A late callback or cancellation
-  // can only finish that clip, and the AVAudioPlayer stays on the main actor.
-  @MainActor
-  private final class Playback: NSObject, AVAudioPlayerDelegate {
-    let player: AVAudioPlayer
-    var continuation: CheckedContinuation<Void, any Error>?
-
-    init(player: AVAudioPlayer) {
-      self.player = player
-    }
-
-    func stop() {
-      player.stop()
-      finish(.failure(CancellationError()))
-    }
-
-    private func finish(_ result: Result<Void, any Error>) {
-      player.delegate = nil
-      let pending = continuation
-      continuation = nil
-      pending?.resume(with: result)
-    }
-
-    nonisolated func audioPlayerDidFinishPlaying(_: AVAudioPlayer, successfully flag: Bool) {
-      Task { @MainActor in
-        finish(flag ? .success(()) : .failure(VoicePreviewError.failed))
-      }
-    }
-
-    nonisolated func audioPlayerDecodeErrorDidOccur(_ player: AVAudioPlayer, error _: (any Error)?) {
-      audioPlayerDidFinishPlaying(player, successfully: false)
-    }
   }
 
 #if DEBUG
@@ -477,6 +436,57 @@ private final class VoicePreviewAudioPlayer {
     return VoiceCallSoundBank.wavData(from: samples)
   }
 #endif
+}
+
+// Each clip owns its delegate and continuation. A late callback or cancellation
+// can only finish that clip, and the AVAudioPlayer stays on the main actor.
+@MainActor
+final class VoicePreviewPlayback: NSObject, AVAudioPlayerDelegate {
+  private let player: AVAudioPlayer
+  private var continuation: CheckedContinuation<Void, any Error>?
+  private var result: Result<Void, any Error>?
+
+  init(player: AVAudioPlayer) {
+    self.player = player
+    super.init()
+    player.delegate = self
+  }
+
+  func waitForCompletion() async throws {
+    try await withTaskCancellationHandler {
+      try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, any Error>) in
+        // A stop can arrive before the task starts waiting.
+        if let result { return continuation.resume(with: result) }
+        self.continuation = continuation
+      }
+    } onCancel: {
+      Task { @MainActor in self.stop() }
+    }
+  }
+
+  func stop() {
+    player.stop()
+    finish(.failure(CancellationError()))
+  }
+
+  private func finish(_ result: Result<Void, any Error>) {
+    guard self.result == nil else { return }
+    self.result = result
+    player.delegate = nil
+    let pending = continuation
+    continuation = nil
+    pending?.resume(with: result)
+  }
+
+  nonisolated func audioPlayerDidFinishPlaying(_: AVAudioPlayer, successfully flag: Bool) {
+    Task { @MainActor in
+      finish(flag ? .success(()) : .failure(VoicePreviewError.failed))
+    }
+  }
+
+  nonisolated func audioPlayerDecodeErrorDidOccur(_ player: AVAudioPlayer, error _: (any Error)?) {
+    audioPlayerDidFinishPlaying(player, successfully: false)
+  }
 }
 
 #if DEBUG
