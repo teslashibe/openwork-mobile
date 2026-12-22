@@ -358,7 +358,7 @@ struct ResonanceSegmentedControl: View {
     // Two choices in one group, the chosen one selected: VoiceOver reads it as
     // a segmented control would, with each half's frame its own.
     .accessibilityElement(children: .contain)
-    .accessibilityLabel("Where OpenCode runs")
+    .accessibilityLabel("Where your server runs")
   }
 
   private func half(_ mode: ResonanceFeature.Mode, _ title: String) -> some View {

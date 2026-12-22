@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s ilə cütləşdirilsin?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s ünvanını yoxlayacaq və ilk cavab verən ünvana keçəcək.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s ilə cütləşəcək və ona keçəcək.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s ünvanını yoxlayacaq və ilk cavab verən ünvana keçəcək.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s ilə cütləşəcək və ona keçəcək.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s üçün saxlanmış giriş məlumatları əvəz oluna bilər.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">%1$s ilə bağlantı quruldu</string>
-    <string name="app_pairing_invalid_code">Bu, OpenCode cütləşdirmə kodu deyil. OpenCode Desktop-da Tənzimləmələr › Cütləşdirmə bölməsini açın və ya opencode pair --remote əmrini işə salın, sonra QR kodu skan edin və ya linki yapışdırın.</string>
+    <string name="app_pairing_invalid_code">Bu, OpenCode cütləşdirmə kodu deyil. OpenWork / OpenCode Desktop-da Tənzimləmələr › Cütləşdirmə bölməsini açın və ya opencode pair --remote əmrini işə salın, sonra QR kodu skan edin və ya linki yapışdırın.</string>
     <string name="app_pairing_unusable_address">Bu cütləşdirmə kodundakı “%1$s” istifadə edilə bilmədi: bu ünvan %2$s.</string>
-    <string name="app_pairing_loopback">Həmin server yalnız localhost-da dinləyir, buna görə bu %1$s ona qoşula bilmir. İstənilən şəbəkədən qoşulmaq üçün OpenCode Desktop-da Tənzimləmələr › Cütləşdirmə bölməsini açın və ya opencode pair --remote əmrini işə salın.</string>
+    <string name="app_pairing_loopback">Həmin server yalnız localhost-da dinləyir, buna görə bu %1$s ona qoşula bilmir. İstənilən şəbəkədən qoşulmaq üçün OpenWork / OpenCode Desktop-da Tənzimləmələr › Cütləşdirmə bölməsini açın və ya opencode pair --remote əmrini işə salın.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Paylaşdığınız server artıq bu cihazda saxlanılmır. Ona yenidən qoşulun, sonra yenidən paylaşın.</string>

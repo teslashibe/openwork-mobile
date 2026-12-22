@@ -325,7 +325,7 @@ async function main() {
     const out = flag('out') ?? join(tmpdir(), 'motion-probe-' + Date.now())
     mkdirSync(out, { recursive: true })
     const proc = Bun.spawnSync(['xcrun', 'devicectl', 'device', 'copy', 'from', '--device', device,
-      '--domain-type', 'appDataContainer', '--domain-identifier', 'ai.opencode.mobilecode',
+      '--domain-type', 'appDataContainer', '--domain-identifier', 'com.makesmores.openwork.mobile',
       '--source', 'Documents/motion-probe.jsonl', '--destination', join(out, 'motion-probe.jsonl')], { stdout: 'inherit', stderr: 'inherit' })
     if (proc.exitCode !== 0) process.exit(proc.exitCode ?? 1)
     console.log(join(out, 'motion-probe.jsonl'))

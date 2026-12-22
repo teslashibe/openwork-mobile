@@ -16,29 +16,29 @@
     <!-- Shortcuts and Ask OpenCode -->
     <string name="system_session_type_name">سیشن</string>
     <string name="system_project_type_name">پروجیکٹ</string>
-    <string name="system_intent_open_session_description">OpenCode وچ اک سیشن کھولدا اے۔</string>
-    <string name="system_intent_new_session_description">OpenCode وچ نواں سیشن شروع کردا اے۔</string>
+    <string name="system_intent_open_session_description">OpenWork وچ اک سیشن کھولدا اے۔</string>
+    <string name="system_intent_new_session_description">OpenWork وچ نواں سیشن شروع کردا اے۔</string>
     <string name="system_intent_start_voice_call_title">وائس کال شروع کرو</string>
-    <string name="system_intent_start_voice_call_description">کسے سیشن وچ OpenCode نال وائس کال شروع کردا اے۔ سیشن توں بغیر، کال اس سیشن وچ شروع ہوندی اے جیہڑا تسیں آخری واری ویکھیا سی۔</string>
+    <string name="system_intent_start_voice_call_description">کسے سیشن وچ OpenWork نال وائس کال شروع کردا اے۔ سیشن توں بغیر، کال اس سیشن وچ شروع ہوندی اے جیہڑا تسیں آخری واری ویکھیا سی۔</string>
     <string name="system_intent_background_call_title">بیک گراؤنڈ وچ وائس کال شروع کرو</string>
-    <string name="system_intent_background_call_description">ایپ کھولے بغیر OpenCode نال وائس کال شروع کردا اے۔ کال سٹیٹس بار تے لاک سکرین اُتے وکھائی دیندی اے۔</string>
+    <string name="system_intent_background_call_description">ایپ کھولے بغیر OpenWork نال وائس کال شروع کردا اے۔ کال سٹیٹس بار تے لاک سکرین اُتے وکھائی دیندی اے۔</string>
     <string name="system_delivery_type_name">ڈیلیوری</string>
     <string name="system_delivery_steer">رُخ دیو</string>
     <string name="system_delivery_queue">قطار وچ لاؤ</string>
-    <string name="system_ask_title">OpenCode توں پچھو</string>
-    <string name="system_ask_description">ایپ کھولے بغیر OpenCode سیشن نوں سنیہا گھلدا اے۔</string>
+    <string name="system_ask_title">OpenWork توں پچھو</string>
+    <string name="system_ask_description">ایپ کھولے بغیر OpenWork سیشن نوں سنیہا گھلدا اے۔</string>
     <string name="system_ask_message_title">سنیہا</string>
-    <string name="system_ask_message_placeholder">OpenCode نوں کیہ کرنا چاہیدا اے؟</string>
+    <string name="system_ask_message_placeholder">OpenWork نوں کیہ کرنا چاہیدا اے؟</string>
     <string name="system_ask_session_title">سیشن</string>
     <string name="system_ask_started_new_session">%1$s وچ نواں سیشن شروع ہویا</string>
     <string name="system_ask_queued_for">“%1$s” لئی قطار وچ لایا گیا</string>
     <string name="system_ask_sent_to">“%1$s” نوں گھلیا گیا</string>
     <string name="system_ask_your_session">تہاڈا سیشن</string>
-    <string name="system_ask_no_server">پہلاں OpenCode کھولو تے سرور نال جڑو۔</string>
-    <string name="system_ask_no_project">پہلاں OpenCode کھولو تے سیشن شروع کرو۔</string>
+    <string name="system_ask_no_server">پہلاں OpenWork کھولو تے سرور نال جڑو۔</string>
+    <string name="system_ask_no_project">پہلاں OpenWork کھولو تے سیشن شروع کرو۔</string>
     <string name="system_ask_empty_message">گھلن لئی کجھ نئیں اے۔</string>
     <!-- The server's error message follows. -->
-    <string name="system_ask_send_failed">OpenCode نوں نئیں گھلیا جا سکیا۔ %1$s</string>
+    <string name="system_ask_send_failed">OpenWork نوں نئیں گھلیا جا سکیا۔ %1$s</string>
 
     <!-- Live Updates: voice call -->
     <string name="system_call_muted">خاموش</string>
@@ -139,11 +139,11 @@
     <string name="system_push_action_reply">جواب دیو</string>
     <string name="system_push_action_open">کھولو</string>
     <string name="system_push_hint_answer">اپنا جواب لکھو</string>
-    <string name="system_push_hint_reply">OpenCode نوں جواب دیو</string>
+    <string name="system_push_hint_reply">OpenWork نوں جواب دیو</string>
     <string name="system_push_send_failed">گھلیا نئیں جا سکیا۔ سیشن کھولن لئی ٹیپ کرو۔</string>
 
     <!-- Share sheet: notifications -->
-    <string name="system_share_continue_notification_body">OpenCode وچ جاری رکھن لئی ٹیپ کرو</string>
+    <string name="system_share_continue_notification_body">OpenWork وچ جاری رکھن لئی ٹیپ کرو</string>
 
     <!-- Share sheet -->
     <string name="system_share_your_server">تہاڈا سرور</string>
@@ -156,7 +156,7 @@
     <string name="system_share_problem_uploads_unsupported">%1$s تے فائلاں اپ لوڈ نئیں ہو سکیاں</string>
     <string name="system_share_problem_sign_in">%1$s وچ سائن ان نئیں ہو سکیا</string>
     <string name="system_share_problem_send">%1$s نوں گھلیا نئیں جا سکیا</string>
-    <string name="system_share_problem_no_credentials">ایتھوں گھلن لئی اک واری OpenCode کھولو</string>
+    <string name="system_share_problem_no_credentials">ایتھوں گھلن لئی اک واری OpenWork کھولو</string>
     <plurals name="system_share_image_count">
         <item quantity="one">%d تصویر</item>
         <item quantity="other">%d تصویراں</item>
@@ -173,12 +173,12 @@
         <item quantity="one">%d فائل شامل نئیں کیتی جا سکی</item>
         <item quantity="other">%d فائلاں شامل نئیں کیتیاں جا سکیاں</item>
     </plurals>
-    <string name="system_share_save_failed_title">OpenCode لئی محفوظ نئیں ہو سکیا</string>
-    <string name="system_share_continue_description">OpenCode وچ جاری رکھو</string>
+    <string name="system_share_save_failed_title">OpenWork لئی محفوظ نئیں ہو سکیا</string>
+    <string name="system_share_continue_description">OpenWork وچ جاری رکھو</string>
     <string name="system_share_no_server_title">پہلاں سرور نال جُڑو</string>
-    <string name="system_share_no_server_message">OpenCode کھولو تے اپنے کمپیوٹر نال جُڑو، فیر دوبارہ سانجھا کرو۔</string>
+    <string name="system_share_no_server_message">OpenWork کھولو تے اپنے کمپیوٹر نال جُڑو، فیر دوبارہ سانجھا کرو۔</string>
     <string name="system_share_send_later">پچھوں گھلو</string>
-    <string name="system_share_saved_continue">محفوظ ہو گیا۔ جاری رکھن لئی OpenCode کھولو</string>
+    <string name="system_share_saved_continue">محفوظ ہو گیا۔ جاری رکھن لئی OpenWork کھولو</string>
     <string name="system_share_loading_description">شیئر کیتیاں شیواں لوڈ ہو رہیاں نیں</string>
     <string name="system_share_image_description">تصویر</string>
     <string name="system_share_image_position_description">%2$d وچوں تصویر %1$d</string>

@@ -402,7 +402,7 @@ class LinkMenuTests {
 
         // Pairing URLs never offer the browser or the in-app browser, and copy/share the custom-scheme deep link.
         val pairingURL = "https://mini-trial.taila8e7c7.ts.net:4196/auth/connect/Ab3_x-9Q"
-        val expectedShareURL = "opencode-ios://pair?code=Ab3_x-9Q&url=https://mini-trial.taila8e7c7.ts.net:4196"
+        val expectedShareURL = "openwork://pair?code=Ab3_x-9Q&url=https://mini-trial.taila8e7c7.ts.net:4196"
         val browserOn = ExperimentalFeatures.enabling(setOf(ExperimentalFeature.inAppBrowser))
         assertTrue(LinkMenuAction.offers(pairingURL))
         assertTrue(LinkMenuAction.offers(expectedShareURL))

@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s bilen jübütleşdirmelimi?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s salgysyny barlap, ilkinji jogap beren salga geçer.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s bilen jübütleşip, oňa geçer.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s we %2$s salgylaryny barlap, ilkinji jogap beren salga geçer.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s we %2$s salgylaryny barlap, ilkinji jogap beren salga geçer.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s salgysyny barlap, ilkinji jogap beren salga geçer.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s bilen jübütleşip, oňa geçer.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s we %2$s salgylaryny barlap, ilkinji jogap beren salga geçer.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s we %2$s salgylaryny barlap, ilkinji jogap beren salga geçer.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s üçin saklanan giriş maglumatlary çalşyrylyp bilner.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">%1$s bilen birikdirildi</string>
-    <string name="app_pairing_invalid_code">Bu OpenCode jübütleşdiriş kody däl. OpenCode Desktop-da Sazlamalar › Jübütleşdirme bölümini açyň ýa-da opencode pair --remote buýrugyny işlediň, soňra QR kody skanirläň ýa-da baglanyşygy goýuň.</string>
+    <string name="app_pairing_invalid_code">Bu OpenCode jübütleşdiriş kody däl. OpenWork / OpenCode Desktop-da Sazlamalar › Jübütleşdirme bölümini açyň ýa-da opencode pair --remote buýrugyny işlediň, soňra QR kody skanirläň ýa-da baglanyşygy goýuň.</string>
     <string name="app_pairing_unusable_address">Bu jübütleşdiriş kodundaky “%1$s” salgysyny ulanyp bolmady: ol %2$s.</string>
-    <string name="app_pairing_loopback">Ol serwer diňe localhost-da birikmeleri kabul edýär, şonuň üçin bu %1$s oňa birigip bilmeýär. Islendik tordan birikmek üçin OpenCode Desktop-da Sazlamalar › Jübütleşdirme bölümini açyň ýa-da opencode pair --remote buýrugyny işlediň.</string>
+    <string name="app_pairing_loopback">Ol serwer diňe localhost-da birikmeleri kabul edýär, şonuň üçin bu %1$s oňa birigip bilmeýär. Islendik tordan birikmek üçin OpenWork / OpenCode Desktop-da Sazlamalar › Jübütleşdirme bölümini açyň ýa-da opencode pair --remote buýrugyny işlediň.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Paýlaşan serweriňiz indi bu enjamda saklanan däl. Oňa täzeden birigiň, soňra gaýtadan paýlaşyň.</string>

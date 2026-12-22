@@ -29,6 +29,16 @@ fun OpenCodeServer.friendlyName(among: List<OpenCodeServer>): String {
     return if (collides) "$base · $port" else base
 }
 
+/** Stable across the recency reordering that happens on each switch. */
+fun OpenCodeServer.drawerName(among: List<OpenCodeServer>): String {
+    val label = friendlyName(among)
+    val base = baseFriendlyName
+    val matches = among.filter { it.baseFriendlyName == base && it.friendlyName(among) == label }
+    if (matches.size < 2) return label
+    val index = matches.map { it.persistenceID }.sorted().indexOf(persistenceID)
+    return if (index < 0) label else "$label · ${index + 1}"
+}
+
 private val OpenCodeServer.baseFriendlyName: String
     get() {
         val chosen = name?.trim().orEmpty()

@@ -5,8 +5,9 @@ import SwiftUI
 import UIKit
 
 /// The curated starter themes available in Settings → Appearance (D-90, Option 2).
-/// `system` is the default and preserves today's exact dynamic iOS 26 palette.
+/// The palette is independent of the System / Light / Dark appearance.
 nonisolated enum AppTheme: String, Codable, CaseIterable, Equatable, Hashable, Identifiable, Sendable {
+  case openwork
   case system
   case opencode = "oc-2"
   case tokyonight
@@ -19,6 +20,7 @@ nonisolated enum AppTheme: String, Codable, CaseIterable, Equatable, Hashable, I
 
   var title: String {
     switch self {
+    case .openwork: "S’more OpenWork"
     case .system: "System"
     case .opencode: "OpenCode"
     case .tokyonight: "Tokyo Night"
@@ -65,7 +67,7 @@ nonisolated enum AppearanceColorScheme: String, Codable, CaseIterable, Equatable
 
 extension SharedKey where Self == AppStorageKey<AppTheme>.Default {
   nonisolated static var appTheme: Self {
-    Self[.appStorage("appearance-theme"), default: .system]
+    Self[.appStorage("appearance-theme"), default: .openwork]
   }
 }
 
@@ -283,7 +285,7 @@ nonisolated struct ThemeDefinition: Equatable, Identifiable, Sendable {
 /// `affectsColorAppearance = true` so dynamic `UIColor` providers re-resolve
 /// in place across all hosted cells and views without tearing down cells.
 nonisolated struct AppThemeTrait: UITraitDefinition {
-  static let defaultValue: AppTheme = ThemePalette.launchThemeOverride ?? .system
+  static let defaultValue: AppTheme = ThemePalette.launchThemeOverride ?? .openwork
   static let affectsColorAppearance = true
 }
 
@@ -299,7 +301,7 @@ extension UIMutableTraits {
 }
 
 private struct AppThemeEnvironmentKey: UITraitBridgedEnvironmentKey {
-  static let defaultValue: AppTheme = ThemePalette.launchThemeOverride ?? .system
+  static let defaultValue: AppTheme = ThemePalette.launchThemeOverride ?? .openwork
 
   static func read(from traitCollection: UITraitCollection) -> AppTheme {
     traitCollection.appTheme
@@ -384,8 +386,40 @@ nonisolated enum ThemePalette {
     )
   )
 
+  static let openwork: ThemeDefinition = {
+    func rgb(_ value: Int) -> ThemeRGBA {
+      ThemeRGBA(r: Double(value >> 16) / 255, g: Double(value >> 8 & 255) / 255, b: Double(value & 255) / 255)
+    }
+    var light = opencode.light
+    var dark = opencode.dark
+    light.canvas = rgb(0xFBFAF6)
+    light.canvasWeak = rgb(0xF5F4EE)
+    light.codeBand = light.canvasWeak
+    light.userBubble = rgb(0xEFEDE5)
+    light.surfaceStrong = rgb(0xE7E4DA)
+    light.border = rgb(0xE1DED4)
+    light.borderStrong = rgb(0xC9C5B9)
+    light.link = rgb(0xA83E10)
+    light.accent = rgb(0xFF6A2B)
+    light.swatchCanvas = light.canvas
+    light.swatchAccent = light.accent
+    dark.canvas = rgb(0x080808)
+    dark.canvasWeak = rgb(0x161616)
+    dark.codeBand = dark.canvasWeak
+    dark.userBubble = rgb(0x242424)
+    dark.surfaceStrong = rgb(0x343434)
+    dark.border = rgb(0x303030)
+    dark.borderStrong = rgb(0x484848)
+    dark.link = rgb(0xFF955E)
+    dark.accent = light.accent
+    dark.swatchCanvas = dark.canvas
+    dark.swatchAccent = dark.accent
+    return ThemeDefinition(id: .openwork, title: AppTheme.openwork.title, light: light, dark: dark)
+  }()
+
   static func definition(for theme: AppTheme) -> ThemeDefinition {
     switch theme {
+    case .openwork: openwork
     case .system: system
     case .opencode: opencode
     case .tokyonight: tokyonight
@@ -418,7 +452,7 @@ nonisolated enum ThemePalette {
 
   static var currentTheme: AppTheme {
     if let launchThemeOverride { return launchThemeOverride }
-    @Shared(.appTheme) var theme = .system
+    @Shared(.appTheme) var theme = .openwork
     return theme
   }
 
@@ -481,7 +515,7 @@ nonisolated enum ThemePalette {
       if traits.userInterfaceStyle == .dark {
         return traits.accessibilityContrast == .high ? variant.surfaceStrong : variant.userBubble
       }
-      return variant.canvas
+      return traits.appTheme == .openwork ? ThemeRGBA(r: 1, g: 1, b: 1) : variant.canvas
     }
   )
   static let groupedCard = Color(uiColor: uiGroupedCard)
@@ -565,7 +599,9 @@ nonisolated enum ThemePalette {
 
   static let uiAccent = dynamicColor(
     system: { UIColor.tintColor.resolvedColor(with: $0) },
-    themed: { variant, _ in variant.accent }
+    themed: { variant, traits in
+      traits.appTheme == .openwork && traits.userInterfaceStyle != .dark ? variant.link : variant.accent
+    }
   )
   static let accent = Color(uiColor: uiAccent)
 
@@ -717,7 +753,7 @@ nonisolated struct SettingsThemeSurface: Equatable, Hashable, Sendable {
     if isDark {
       return (highContrast ? variant.surfaceStrong : variant.userBubble).color
     }
-    return variant.canvas.color
+    return theme == .openwork ? .white : variant.canvas.color
   }
 
   var primaryText: Color {
@@ -737,12 +773,12 @@ nonisolated struct SettingsThemeSurface: Equatable, Hashable, Sendable {
   }
 
   var accent: Color {
-    variant.accent.color
+    theme == .openwork && !isDark ? variant.link.color : variant.accent.color
   }
 }
 
 private struct AppAppearanceModifier: ViewModifier {
-  @Shared(.appTheme) private var storedTheme = .system
+  @Shared(.appTheme) private var storedTheme = .openwork
   @Shared(.appearanceColorScheme) private var storedScheme = .system
   @Environment(\.colorScheme) private var systemColorScheme
 

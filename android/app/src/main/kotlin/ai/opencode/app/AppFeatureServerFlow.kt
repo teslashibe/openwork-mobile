@@ -11,6 +11,7 @@ import ai.opencode.feature.drawer.ServerSwitchNote
 import ai.opencode.feature.session.ServerFlowTunables
 import ai.opencode.server.OpenCodeClientError
 import ai.opencode.server.OpenCodeServer
+import ai.opencode.server.drawerName
 import ai.opencode.server.friendlyName
 import kotlin.time.Duration.Companion.seconds
 
@@ -81,7 +82,11 @@ internal fun switchBack(state: AppFeature.State, reason: ServerSwitchNote.Reason
     if (next.savedServer.value?.persistenceID != home.server.persistenceID) next.savedServer.set(home.server)
     var kept = home.copy(switchingTo = null)
     if (reason != null) {
-        val note = ServerSwitchNote(server = target, returnedTo = home.server.friendlyName, reason = reason)
+        val servers = state.savedServers.value
+        val note = ServerSwitchNote(
+            server = target, returnedTo = home.server.drawerName(servers), reason = reason,
+            targetLabel = target.drawerName(servers).takeUnless { it == target.friendlyName },
+        )
         kept = kept.copy(
             serverSwitchNote = note,
             serverReachability = kept.serverReachability + (target.persistenceID to note.reachability),

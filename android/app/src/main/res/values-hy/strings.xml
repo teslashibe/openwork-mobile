@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Զուգակցե՞լ %1$s-ի հետ։</string>
-    <string name="app_pairing_confirm_try_one">OpenCode-ը կփորձի %1$s-ը և կանցնի առաջին պատասխանող հասցեին։</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode-ը կզուգակցվի %1$s-ի հետ և կանցնի դրան։</string>
-    <string name="app_pairing_confirm_try_two">OpenCode-ը կփորձի %1$s-ը և %2$s-ը ու կանցնի առաջին պատասխանողին։</string>
-    <string name="app_pairing_confirm_try_many">OpenCode-ը կփորձի %1$s և %2$s ու կանցնի առաջին պատասխանողին։</string>
+    <string name="app_pairing_confirm_try_one">OpenWork-ը կփորձի %1$s-ը և կանցնի առաջին պատասխանող հասցեին։</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork-ը կզուգակցվի %1$s-ի հետ և կանցնի դրան։</string>
+    <string name="app_pairing_confirm_try_two">OpenWork-ը կփորձի %1$s-ը և %2$s-ը ու կանցնի առաջին պատասխանողին։</string>
+    <string name="app_pairing_confirm_try_many">OpenWork-ը կփորձի %1$s և %2$s ու կանցնի առաջին պատասխանողին։</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s-ի պահպանված մուտքային տվյալները կարող են փոխարինվել։</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Կապվել է %1$s-ի հետ</string>
-    <string name="app_pairing_invalid_code">Դա OpenCode-ի զուգակցման կոդ չէ։ OpenCode Desktop-ում բացեք Կարգավորումներ › Զուգակցում կամ գործարկեք opencode pair --remote հրամանը, ապա սկանավորեք QR կոդը կամ տեղադրեք հղումը։</string>
+    <string name="app_pairing_invalid_code">Դա OpenCode-ի զուգակցման կոդ չէ։ OpenWork / OpenCode Desktop-ում բացեք Կարգավորումներ › Զուգակցում կամ գործարկեք opencode pair --remote հրամանը, ապա սկանավորեք QR կոդը կամ տեղադրեք հղումը։</string>
     <string name="app_pairing_unusable_address">Չհաջողվեց օգտագործել այս զուգակցման կոդի «%1$s» հասցեն․ այն %2$s։</string>
-    <string name="app_pairing_loopback">Այդ սերվերը լսում է միայն localhost-ում, ուստի այս %1$s-ը չի կարող միանալ դրան։ OpenCode Desktop-ում բացեք Կարգավորումներ › Զուգակցում կամ գործարկեք opencode pair --remote հրամանը՝ ցանկացած ցանցից կապվելու համար։</string>
+    <string name="app_pairing_loopback">Այդ սերվերը լսում է միայն localhost-ում, ուստի այս %1$s-ը չի կարող միանալ դրան։ OpenWork / OpenCode Desktop-ում բացեք Կարգավորումներ › Զուգակցում կամ գործարկեք opencode pair --remote հրամանը՝ ցանկացած ցանցից կապվելու համար։</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Սերվերը, որի հետ կիսվել եք, այլևս պահված չէ այս սարքում։ Կրկին կապվեք դրան, ապա նորից կիսվեք։</string>

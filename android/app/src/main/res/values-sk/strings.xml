@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Spárovať s %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode vyskúša %1$s a prepne na prvú adresu, ktorá odpovie.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode sa spáruje s %1$s a prepne na tento server.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork vyskúša %1$s a prepne na prvú adresu, ktorá odpovie.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork sa spáruje s %1$s a prepne na tento server.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
     <string name="app_pairing_confirm_replaces">%1$s Uložené prihlasovacie údaje pre %2$s sa môžu nahradiť.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Pripojené k %1$s</string>
-    <string name="app_pairing_invalid_code">Toto nie je párovací kód OpenCode. Otvorte Nastavenia › Párovanie v OpenCode Desktop alebo spustite opencode pair --remote a potom naskenujte QR kód alebo prilepte odkaz.</string>
+    <string name="app_pairing_invalid_code">Toto nie je párovací kód OpenCode. Otvorte Nastavenia › Párovanie v OpenWork / OpenCode Desktop alebo spustite opencode pair --remote a potom naskenujte QR kód alebo prilepte odkaz.</string>
     <string name="app_pairing_unusable_address">Nepodarilo sa použiť „%1$s“ z tohto párovacieho kódu: %2$s.</string>
-    <string name="app_pairing_loopback">Ten server počúva iba na localhost, takže sa k nemu tento %1$s nedostane. Otvorte Nastavenia › Párovanie v OpenCode Desktop alebo spustite opencode pair --remote, aby ste sa mohli pripojiť z akejkoľvek siete.</string>
+    <string name="app_pairing_loopback">Ten server počúva iba na localhost, takže sa k nemu tento %1$s nedostane. Otvorte Nastavenia › Párovanie v OpenWork / OpenCode Desktop alebo spustite opencode pair --remote, aby ste sa mohli pripojiť z akejkoľvek siete.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Server, na ktorý ste zdieľali, už nie je uložený na tomto zariadení. Znova sa k nemu pripojte a skúste zdieľať znova.</string>

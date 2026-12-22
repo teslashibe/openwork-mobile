@@ -21,10 +21,10 @@
     <string name="settings_resonance_clipboard_empty">تہاڈا کلپ بورڈ خالی اے</string>
     <string name="settings_resonance_link_problem">ترتیبات ← پیئرنگ یا opencode pair --remote توں پورا پیئرنگ لنک درج کرو۔</string>
     <string name="settings_resonance_title">اپنے کمپیوٹر نال پیئر کرو</string>
-    <string name="settings_resonance_mode_label">OpenCode کتھے چلدا اے</string>
+    <string name="settings_resonance_mode_label">OpenWork کتھے چلدا اے</string>
     <string name="settings_resonance_mode_desktop">ڈیسک ٹاپ</string>
     <string name="settings_resonance_mode_cli">CLI</string>
-    <string name="settings_resonance_desktop_step_open">اپنے کمپیوٹر تے **OpenCode** کھولو</string>
+    <string name="settings_resonance_desktop_step_open">اپنے کمپیوٹر تے **OpenWork / OpenCode** کھولو</string>
     <string name="settings_resonance_desktop_step_settings">**ترتیبات ← پیئرنگ** تے جاؤ</string>
     <string name="settings_resonance_desktop_step_pair">**ڈیوائس پیئر کرو** تے کلک کرو</string>
     <string name="settings_resonance_cli_step_run">اپنے ٹرمینل وچ چلاؤ</string>

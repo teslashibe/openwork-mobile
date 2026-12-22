@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions וקיצורי דרך</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">התחל שיחה או הפעלה, או שלח הודעה, דרך App Actions של Google Assistant, קיצורי הדרך של האפליקציה או ההגדרות המהירות.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">לחץ ארוכות על סמל האפליקציה כדי לראות את ההפעלות האחרונות שלך.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">אמור \"Hey Google, התחל שיחה קולית ב-OpenCode\"</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">אמור \"Hey Google, התחל שיחה קולית ב-OpenWork\"</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">כדור מצב</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">שלח מגיליון השיתוף</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">שתף כל דבר אל OpenCode, בחר הפעלה, הוסף הודעה ושלח בלי לפתוח את האפליקציה.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">שתף כל דבר אל OpenWork, בחר הפעלה, הוסף הודעה ושלח בלי לפתוח את האפליקציה.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">ההפעלות האחרונות שלך מופיעות בשורה העליונה של גיליון השיתוף.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">קובצי JSON וייצואים מצורפים כקבצים עם השמות המקוריים שלהם.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">\"המשך ב-OpenCode\" פותח את ההפעלה כשהתוכן ששיתפת כבר בתיבת ההודעה.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">\"המשך ב-OpenWork\" פותח את ההפעלה כשהתוכן ששיתפת כבר בתיבת ההודעה.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">אם אי אפשר לשלוח כרגע, \"שלח מאוחר יותר\" שולח בפעם הבאה שתפתח את האפליקציה.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">שתף צילום מסך אל OpenCode, הקלד שאלה והקש על \"שלח\"</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">שתף צילום מסך אל OpenWork, הקלד שאלה והקש על \"שלח\"</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">המקלדת מחליקה עם המגירה</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">\"התחל שיחה\" יכול להתקשר להפעלה שתבחר, או להפעלה חדשה. אם לא תשנה זאת, הוא יתקשר להפעלה האחרונה שצפית בה.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">בחר מההפעלות המוצמדות והאחרונות שלך; האריח מציג את הכותרת הנוכחית של ההפעלה.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">האריחים רק פותחים את האפליקציה: שום דבר לא נשלח עד שתדבר או תקליד.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">פתח את ההגדרות המהירות, הקש על \"ערוך\" וגרור למקומו את אריח \"פתח הפעלה\" של OpenCode</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">פתח את ההגדרות המהירות, הקש על \"ערוך\" וגרור למקומו את אריח \"פתח הפעלה\" של OpenWork</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">בלי מקלדת מעל ההגדרות</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">התרחבות בפתיחה</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">פתיחת האפליקציה מהתחלה מכווצת פנימה את סמל OpenCode ומרחיבה אותו אל תוך ההפעלה שלך.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">פתיחת האפליקציה מהתחלה מכווצת פנימה את סמל OpenWork ומרחיבה אותו אל תוך ההפעלה שלך.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">גרור הפעלה כדי להצמיד</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">פתיחה פשוטה</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode נפתחת במסך נקי ועוברת ישירות להפעלה שלך ברגע שהיא מוכנה, בלי אנימציית טעינה.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork נפתחת במסך נקי ועוברת ישירות להפעלה שלך ברגע שהיא מוכנה, בלי אנימציית טעינה.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">צלילי שיחה רכים יותר</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">חיבורים יציבים יותר לשרת</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode מנסה את כל הכתובות של השרת במקביל ומשתמש בזו שעונה ראשונה, כך שהוא מתחבר מחדש כשאתה יוצא מהבית בלי שתצטרך לכבות ולהדליק את ה-VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork מנסה את כל הכתובות של השרת במקביל ומשתמש בזו שעונה ראשונה, כך שהוא מתחבר מחדש כשאתה יוצא מהבית בלי שתצטרך לכבות ולהדליק את ה-VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">כתובת שעבדה ברשת הביתית שלך כבר לא מנוסה ראשונה בכל מקום אחר.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">ניתוק קצר, ביטול נעילת ה-%1$s שלך או פתיחת ההגדרות המהירות כבר לא מהבהבים באנר. \"מתחבר מחדש\" מופיע אחרי כמה שניות, ו\"לא מקוון\" אחרי כ-12 שניות, או 4 כשאין רשת ב-%1$s שלך.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">כשהפעלה פתוחה בשרת המוצמד עם Tailscale, כבה את ה-Wi-Fi והמשך לעבוד</string>

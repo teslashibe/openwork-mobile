@@ -17,7 +17,7 @@ import androidx.core.graphics.drawable.IconCompat
  * reranking or changing the launcher's items.
  */
 object ShareSuggestion {
-    const val CATEGORY = "ai.opencode.mobilecode.category.SHARE_SESSION"
+    const val CATEGORY = "com.makesmores.openwork.mobile.category.SHARE_SESSION"
     private const val SESSION_PREFIX = SystemQuickAction.SHORTCUT_PREFIX + "session:"
     private const val MATCH_SESSIONS = ShortcutManagerCompat.FLAG_MATCH_DYNAMIC or ShortcutManagerCompat.FLAG_MATCH_CACHED
 

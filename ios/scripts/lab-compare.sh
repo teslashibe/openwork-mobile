@@ -47,7 +47,7 @@ export PATH="$PATH:/opt/homebrew/bin:/usr/local/bin:$HOME/bin"
 
 SELF=${0:A}
 ROOT=${SELF:h:h}
-BUNDLE=ai.opencode.mobilecode
+BUNDLE=com.makesmores.openwork.mobile
 FPS=60
 TASK_BASE=
 TASK_WT_NAME=

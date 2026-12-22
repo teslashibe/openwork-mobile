@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Овој сервер не поддржува архивирање. Ажурирај OpenCode на твојот компјутер.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode нема дозвола за пристап до уреди на локалната мрежа. Во Поставки, вклучи „Уреди во близина“ за OpenCode, па обиди се повторно.</string>
+    <string name="server_local_network_denied">OpenWork нема дозвола за пристап до уреди на локалната мрежа. Во Поставки, вклучи „Уреди во близина“ за OpenWork, па обиди се повторно.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Сесија без наслов</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">Не успеа вчитувањето на деталите за серверот</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Овој код за спарување истече или веќе е искористен. Врските за спарување важат еднаш и брзо истекуваат — прегледите на врски во Messages или Slack може да ги искористат. Земи нов код од Поставки › Спарување во OpenCode Desktop или изврши `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Овој код за спарување истече или веќе е искористен. Врските за спарување важат еднаш и брзо истекуваат — прегледите на врски во Messages или Slack може да ги искористат. Земи нов код од Поставки › Спарување во OpenWork / OpenCode Desktop или изврши `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Не успеа спарувањето бидејќи овој сервер не поддржува врски за спарување. Ажурирај го OpenCode Desktop или CLI на твојот компјутер, или внеси го серверот рачно.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

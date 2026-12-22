@@ -401,11 +401,11 @@ class QuickActionTests {
         }
         assertEquals(
             SystemAction(serverKey, SystemAction.Destination.LastViewed, startsCall = true, origin = SystemActionOrigin.quickAction),
-            SystemQuickAction.action("ai.opencode.mobilecode.start-call", mapOf("server" to serverKey)),
+            SystemQuickAction.action("com.makesmores.openwork.mobile.start-call", mapOf("server" to serverKey)),
         )
         // The static New Session item carries no user info.
-        assertEquals(SystemAction(destination = SystemAction.Destination.Draft(null)), SystemQuickAction.action("ai.opencode.mobilecode.new-session", null))
-        assertNull(SystemQuickAction.action("ai.opencode.mobilecode.open-session", null))
+        assertEquals(SystemAction(destination = SystemAction.Destination.Draft(null)), SystemQuickAction.action("com.makesmores.openwork.mobile.new-session", null))
+        assertNull(SystemQuickAction.action("com.makesmores.openwork.mobile.open-session", null))
         assertNull(SystemQuickAction.action("com.example.other", null))
     }
 }

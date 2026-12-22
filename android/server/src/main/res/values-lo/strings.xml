@@ -62,7 +62,7 @@
     <string name="server_error_archiving_unsupported">ເຊີບເວີນີ້ບໍ່ຮອງຮັບການຮວບຮວມ. ອັບເດດ OpenCode ໃນຄອມພິວເຕີຂອງເຈົ້າ.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode ບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງອຸປະກອນໃນເຄືອຂ່າຍທ້ອງຖິ່ນຂອງເຈົ້າ. ເປີດສິດອຸປະກອນໃກ້ຄຽງໃຫ້ OpenCode ໃນການຕັ້ງຄ່າ ແລ້ວລອງໃໝ່.</string>
+    <string name="server_local_network_denied">OpenWork ບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງອຸປະກອນໃນເຄືອຂ່າຍທ້ອງຖິ່ນຂອງເຈົ້າ. ເປີດສິດອຸປະກອນໃກ້ຄຽງໃຫ້ OpenWork ໃນການຕັ້ງຄ່າ ແລ້ວລອງໃໝ່.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">ເຊດຊັນບໍ່ມີຊື່</string>

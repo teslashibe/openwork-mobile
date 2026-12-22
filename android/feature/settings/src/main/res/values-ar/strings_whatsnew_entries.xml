@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">إجراءات التطبيق والاختصارات</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">ابدأ مكالمة أو جلسة أو أرسل رسالة من إجراءات التطبيق في مساعد Google أو اختصارات التطبيق أو الإعدادات السريعة.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">اضغط مطولًا على أيقونة التطبيق للوصول إلى جلساتك الأخيرة.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">قل «مرحبًا Google، ابدأ مكالمة صوتية في OpenCode»</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">قل «مرحبًا Google، ابدأ مكالمة صوتية في OpenWork»</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">كرة الحالة</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">الإرسال من قائمة المشاركة</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">شارك أي شيء إلى OpenCode، واختر جلسة، وأضف رسالة، ثم أرسلها دون فتح التطبيق.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">شارك أي شيء إلى OpenWork، واختر جلسة، وأضف رسالة، ثم أرسلها دون فتح التطبيق.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">تظهر جلساتك الأخيرة في الصف العلوي من قائمة المشاركة.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">تُرفق ملفات JSON والتصديرات كملفات مع الاحتفاظ بأسمائها كما هي.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">يفتح خيار «متابعة في OpenCode» الجلسة مع وجود ما شاركته في مربع الرسائل.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">يفتح خيار «متابعة في OpenWork» الجلسة مع وجود ما شاركته في مربع الرسائل.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">إذا تعذّر الإرسال، يرسله خيار «إرسال لاحقًا» في المرة القادمة التي تفتح فيها التطبيق.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">شارك لقطة شاشة إلى OpenCode، واكتب سؤالًا، ثم اضغط على «إرسال»</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">شارك لقطة شاشة إلى OpenWork، واكتب سؤالًا، ثم اضغط على «إرسال»</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">انزلاق لوحة المفاتيح مع القائمة الجانبية</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">يمكن لمربع «بدء مكالمة» الاتصال بجلسة تختارها أو بجلسة جديدة، ويتصل افتراضيًا بآخر جلسة عرضتها ما لم تغيّر ذلك.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">اختر من جلساتك المثبّتة والأخيرة؛ ويعرض المربع عنوان الجلسة الحالي.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">تفتح المربعات التطبيق فقط؛ لا يُرسل شيء حتى تتحدث أو تكتب.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">افتح الإعدادات السريعة واضغط على تعديل، ثم اسحب مربع «فتح جلسة» الخاص بـ OpenCode إلى مكانه</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">افتح الإعدادات السريعة واضغط على تعديل، ثم اسحب مربع «فتح جلسة» الخاص بـ OpenWork إلى مكانه</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">إخفاء لوحة المفاتيح عند فتح الإعدادات</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">تأثير فتح التطبيق</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">عند فتح التطبيق من جديد، ينكمش شعار OpenCode بلطف ثم يتفتح مباشرة إلى جلستك.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">عند فتح التطبيق من جديد، ينكمش شعار OpenWork بلطف ثم يتفتح مباشرة إلى جلستك.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">اسحب الجلسة لتثبيتها</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">تشغيل بسيط</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">يفتح OpenCode على شاشة بسيطة وينتقل مباشرة إلى جلستك فور جاهزيتها، من دون حركة تحميل.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">يفتح OpenWork على شاشة بسيطة وينتقل مباشرة إلى جلستك فور جاهزيتها، من دون حركة تحميل.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">أصوات مكالمات أهدأ</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">اتصال أكثر ثباتًا بالخوادم</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">يجرّب OpenCode جميع عناوين الخادم في وقت واحد ويستخدم أول عنوان يستجيب، فيعيد الاتصال عند مغادرة المنزل دون الحاجة لإيقاف VPN وتشغيله.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">يجرّب OpenWork جميع عناوين الخادم في وقت واحد ويستخدم أول عنوان يستجيب، فيعيد الاتصال عند مغادرة المنزل دون الحاجة لإيقاف VPN وتشغيله.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">لم يعد العنوان الذي عمل على شبكتك المنزلية يُجرَّب أولًا في كل مكان آخر.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">لم يعد الانقطاع العابر أو فتح قفل %1$s أو سحب «الإعدادات السريعة» يُظهر شريط تنبيه فجأة. تظهر حالة «جارٍ إعادة الاتصال» بعد بضع ثوانٍ، وحالة «غير متصل» بعد نحو 12 ثانية، أو 4 ثوانٍ عندما لا يتوفر اتصال بالشبكة على %1$s.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">أثناء فتح جلسة على خادم مقترن عبر Tailscale، أوقف Wi-Fi وواصل العمل</string>

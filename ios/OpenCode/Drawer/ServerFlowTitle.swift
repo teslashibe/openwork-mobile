@@ -50,7 +50,7 @@ struct ServerFlowTitle: View {
       } else {
         label(presentation, chevron: false)
           .accessibilityElement(children: .ignore)
-          .accessibilityLabel(shown.friendlyName)
+          .accessibilityLabel(target.name)
           .accessibilityValue(accessibilityValue(presentation))
           .accessibilityAddTraits(.isHeader)
           .accessibilityIdentifier("drawer-title")
@@ -73,16 +73,17 @@ struct ServerFlowTitle: View {
         Section {
           ForEach(servers, id: \.persistenceID) { server in
             let isShown = server.persistenceID == shown.persistenceID
+            let name = server.drawerName(among: servers)
             let serverStatus = ServerMenuStatus.of(
               server, current: current, status: status, credentialsRejected: credentialsRejected,
               switchingTo: switchingTo, reachability: reachability
             )
             Toggle(isOn: Binding(get: { isShown }, set: { if $0, !isShown { onSwitch(server) } })) {
               if let serverStatus {
-                Label(server.friendlyName, systemImage: serverStatus.systemImage)
+                Label(name, systemImage: serverStatus.systemImage)
                 Text(serverStatus.title)
               } else {
-                Text(server.friendlyName)
+                Text(name)
               }
             }
           }
@@ -102,7 +103,7 @@ struct ServerFlowTitle: View {
     }
     .menuStyle(.button)
     .buttonStyle(.plain)
-    .accessibilityLabel(shown.friendlyName)
+    .accessibilityLabel(target.name)
     .accessibilityValue(accessibilityValue(presentation))
     .accessibilityHint(presentation.accessibilityHint ?? "")
     .accessibilityAddTraits(.isHeader)
@@ -138,7 +139,7 @@ struct ServerFlowTitle: View {
           .blur(radius: abs(pose.position) * blur)
       }
       if motion.names.isEmpty {
-        name(shown.friendlyName, presentation, limit: limit)
+        name(target.name, presentation, limit: limit)
       }
     }
     // Names lay out at full width and never truncate as the box springs;
@@ -155,7 +156,7 @@ struct ServerFlowTitle: View {
     .background(alignment: .leading) {
       // The shown name's width, truncated to the room, which the title
       // springs to, so the chevron sits right after a truncated name.
-      nameText(shown.friendlyName, presentation)
+      nameText(target.name, presentation)
         .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { [id = shown.persistenceID] in
           motion.measured(id, width: $0)
         }

@@ -5,39 +5,25 @@ import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.diagnostics.DiagnosticsErrorCategory
 import ai.opencode.core.diagnostics.DiagnosticsRecorder
 import ai.opencode.core.diagnostics.LabMarks
-import ai.opencode.core.tuning.DeveloperMode
 import ai.opencode.feature.composer.PendingPrompt
 import ai.opencode.feature.composer.PromptOutbox
 import ai.opencode.feature.composer.ComposerFileAttachment
 import ai.opencode.feature.voice.ShutterSystemSound
 import ai.opencode.feature.voice.VoiceAdmissionRecorder
 import ai.opencode.feature.voice.VoiceCallDiagnostics
-import ai.opencode.feature.voice.VoiceCallLogUploadClient
 import ai.opencode.feature.voice.VoiceDiagnostics
-import ai.opencode.feature.voice.VoiceLogUploader
 import ai.opencode.feature.voice.VoiceScreenActivityRegistry
-import ai.opencode.server.DeveloperModeUploads
-import ai.opencode.devtools.SavedVoiceLogUploads
 import ai.opencode.feature.voice.AudioSessionOwner
-import ai.opencode.feature.voice.VoiceCallLogClient
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.launch
 import ai.opencode.core.capture.ScreenCaptureShutterSound
 import ai.opencode.core.sound.AudioSessionIdleState
 import android.app.Activity
 import android.app.Application
 import android.os.Bundle
-import java.util.Locale
 
 /**
  * Cross-module services installed at the root because they live above the module that calls them.
  */
 internal object AppDependencies {
-    /** Detached uploads. */
-    private val uploadScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
-
     fun install(application: Application) {
         val registry = VoiceScreenActivityRegistry()
         DependencyValues.installRoot {
@@ -66,21 +52,6 @@ internal object AppDependencies {
                     sessionID,
                     serverKey,
                 )
-            }
-            this[VoiceLogUploader] = VoiceLogUploader(
-                isEnabled = { DeveloperMode.isEnabled },
-                upload = { log -> DeveloperModeUploads.uploadVoiceLog(log.id, log.boundedJSON()) },
-                url = { id -> "${DeveloperModeUploads.webURL()}/${id.toString().uppercase(Locale.ROOT)}" },
-            )
-            // A finished call's log, uploaded when Developer Mode is on (the recorder gates it).
-            this[VoiceCallLogUploadClient] = VoiceCallLogUploadClient { log ->
-                DeveloperModeUploads.uploadVoiceLog(log.id, log.boundedJSON())
-            }
-            // Every saved call log goes up, detached.
-            this[SavedVoiceLogUploads] = SavedVoiceLogUploads {
-                uploadScope.launch {
-                    for (log in dependency(VoiceCallLogClient).list()) DeveloperModeUploads.uploadVoiceLog(log.id, log.boundedJSON())
-                }
             }
             this[VoiceDiagnostics] = VoiceDiagnostics(
                 voice = { name, sessionID, detail, excerpt -> DiagnosticsRecorder.shared.recordVoice(name, sessionID, detail, excerpt) },

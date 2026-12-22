@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Samrøður</string>
-    <string name="voice_notification_channel_description">Virknar OpenCode-samrøður</string>
+    <string name="voice_notification_channel_description">Virknar OpenWork-samrøður</string>
     <string name="voice_notification_connecting">Fær samband…</string>
     <string name="voice_notification_reconnecting">Fær samband aftur…</string>
     <string name="voice_notification_call_ended">Samrøðan er endað</string>

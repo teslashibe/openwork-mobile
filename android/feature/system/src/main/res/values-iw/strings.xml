@@ -16,29 +16,29 @@
     <!-- Shortcuts and Ask OpenCode -->
     <string name="system_session_type_name">הפעלה</string>
     <string name="system_project_type_name">פרויקט</string>
-    <string name="system_intent_open_session_description">פותח הפעלה ב-OpenCode.</string>
-    <string name="system_intent_new_session_description">מתחיל הפעלה חדשה ב-OpenCode.</string>
+    <string name="system_intent_open_session_description">פותח הפעלה ב-OpenWork.</string>
+    <string name="system_intent_new_session_description">מתחיל הפעלה חדשה ב-OpenWork.</string>
     <string name="system_intent_start_voice_call_title">התחל שיחה קולית</string>
-    <string name="system_intent_start_voice_call_description">מתחיל שיחה קולית עם OpenCode בהפעלה. ללא הפעלה, השיחה מתחילה בהפעלה האחרונה שבה צפית.</string>
+    <string name="system_intent_start_voice_call_description">מתחיל שיחה קולית עם OpenWork בהפעלה. ללא הפעלה, השיחה מתחילה בהפעלה האחרונה שבה צפית.</string>
     <string name="system_intent_background_call_title">התחל שיחה קולית ברקע</string>
-    <string name="system_intent_background_call_description">מתחיל שיחה קולית עם OpenCode בלי לפתוח את האפליקציה. השיחה מוצגת בשורת המצב ובמסך הנעילה.</string>
+    <string name="system_intent_background_call_description">מתחיל שיחה קולית עם OpenWork בלי לפתוח את האפליקציה. השיחה מוצגת בשורת המצב ובמסך הנעילה.</string>
     <string name="system_delivery_type_name">אופן שליחה</string>
     <string name="system_delivery_steer">הכוונה</string>
     <string name="system_delivery_queue">הוספה לתור</string>
-    <string name="system_ask_title">שאל את OpenCode</string>
-    <string name="system_ask_description">שולח הודעה להפעלה ב-OpenCode בלי לפתוח את האפליקציה.</string>
+    <string name="system_ask_title">שאל את OpenWork</string>
+    <string name="system_ask_description">שולח הודעה להפעלה ב-OpenWork בלי לפתוח את האפליקציה.</string>
     <string name="system_ask_message_title">הודעה</string>
-    <string name="system_ask_message_placeholder">מה OpenCode צריך לעשות?</string>
+    <string name="system_ask_message_placeholder">מה OpenWork צריך לעשות?</string>
     <string name="system_ask_session_title">הפעלה</string>
     <string name="system_ask_started_new_session">נפתחה הפעלה חדשה ב-%1$s</string>
     <string name="system_ask_queued_for">נוסף לתור עבור \"%1$s\"</string>
     <string name="system_ask_sent_to">נשלח אל \"%1$s\"</string>
     <string name="system_ask_your_session">ההפעלה שלך</string>
-    <string name="system_ask_no_server">פתח את OpenCode והתחבר לשרת קודם.</string>
-    <string name="system_ask_no_project">פתח את OpenCode והתחל הפעלה קודם.</string>
+    <string name="system_ask_no_server">פתח את OpenWork והתחבר לשרת קודם.</string>
+    <string name="system_ask_no_project">פתח את OpenWork והתחל הפעלה קודם.</string>
     <string name="system_ask_empty_message">אין מה לשלוח.</string>
     <!-- The server's error message follows. -->
-    <string name="system_ask_send_failed">לא ניתן לשלוח ל-OpenCode. %1$s</string>
+    <string name="system_ask_send_failed">לא ניתן לשלוח ל-OpenWork. %1$s</string>
 
     <!-- Live Updates: voice call -->
     <string name="system_call_muted">מושתקת</string>
@@ -148,11 +148,11 @@
     <string name="system_push_action_reply">השב</string>
     <string name="system_push_action_open">פתח</string>
     <string name="system_push_hint_answer">הקלד תשובה משלך</string>
-    <string name="system_push_hint_reply">השב ל-OpenCode</string>
+    <string name="system_push_hint_reply">השב ל-OpenWork</string>
     <string name="system_push_send_failed">לא ניתן לשלוח. הקש לפתיחת ההפעלה.</string>
 
     <!-- Share sheet: notifications -->
-    <string name="system_share_continue_notification_body">הקש כדי להמשיך ב-OpenCode</string>
+    <string name="system_share_continue_notification_body">הקש כדי להמשיך ב-OpenWork</string>
 
     <!-- Share sheet -->
     <string name="system_share_your_server">השרת שלך</string>
@@ -165,7 +165,7 @@
     <string name="system_share_problem_uploads_unsupported">לא ניתן להעלות קבצים אל %1$s</string>
     <string name="system_share_problem_sign_in">לא ניתן להתחבר אל %1$s</string>
     <string name="system_share_problem_send">לא ניתן לשלוח אל %1$s</string>
-    <string name="system_share_problem_no_credentials">פתח את OpenCode פעם אחת כדי לשלוח מכאן</string>
+    <string name="system_share_problem_no_credentials">פתח את OpenWork פעם אחת כדי לשלוח מכאן</string>
     <plurals name="system_share_image_count">
         <item quantity="one">תמונה %d</item>
         <item quantity="two">%d תמונות</item>
@@ -186,12 +186,12 @@
         <item quantity="two">לא ניתן היה להוסיף %d קבצים</item>
         <item quantity="other">לא ניתן היה להוסיף %d קבצים</item>
     </plurals>
-    <string name="system_share_save_failed_title">לא ניתן לשמור עבור OpenCode</string>
-    <string name="system_share_continue_description">המשך ב-OpenCode</string>
+    <string name="system_share_save_failed_title">לא ניתן לשמור עבור OpenWork</string>
+    <string name="system_share_continue_description">המשך ב-OpenWork</string>
     <string name="system_share_no_server_title">התחבר קודם לשרת</string>
-    <string name="system_share_no_server_message">פתח את OpenCode והתחבר למחשב שלך, ואז שתף שוב.</string>
+    <string name="system_share_no_server_message">פתח את OpenWork והתחבר למחשב שלך, ואז שתף שוב.</string>
     <string name="system_share_send_later">שלח מאוחר יותר</string>
-    <string name="system_share_saved_continue">נשמר. פתח את OpenCode כדי להמשיך</string>
+    <string name="system_share_saved_continue">נשמר. פתח את OpenWork כדי להמשיך</string>
     <string name="system_share_loading_description">טוען פריטים משותפים</string>
     <string name="system_share_image_description">תמונה</string>
     <string name="system_share_image_position_description">תמונה %1$d מתוך %2$d</string>

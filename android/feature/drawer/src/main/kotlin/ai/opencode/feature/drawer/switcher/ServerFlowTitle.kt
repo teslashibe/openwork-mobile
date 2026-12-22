@@ -19,7 +19,7 @@ import ai.opencode.feature.drawer.ServerReachability
 import ai.opencode.feature.drawer.style.DrawerTunables
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.ServerSharedKeys
-import ai.opencode.server.friendlyName
+import ai.opencode.server.drawerName
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.foundation.Canvas
@@ -90,6 +90,7 @@ fun ServerFlowTitle(
     reachability: Map<String, ServerReachability> = emptyMap(),
 ) {
     val shown = switchingTo ?: current
+    val title = shown.drawerName(servers)
     // A switch speaks for itself: the server it left has nothing to offer.
     val presentation = DrawerTitle.Presentation(
         serverCount = servers.size,
@@ -104,7 +105,7 @@ fun ServerFlowTitle(
             var expanded by rememberSaveable { mutableStateOf(false) }
             Box {
                 Label(
-                    shown, presentation, isConnecting = switchingTo != null, chevron = true, available = available,
+                    title, presentation, isConnecting = switchingTo != null, chevron = true, available = available,
                     modifier = Modifier
                         .clickable(
                             interactionSource = remember { MutableInteractionSource() },
@@ -113,7 +114,7 @@ fun ServerFlowTitle(
                             onClickLabel = presentation.accessibilityHint,
                         ) { expanded = true }
                         .clearAndSetSemantics {
-                            contentDescription = shown.friendlyName
+                            contentDescription = title
                             stateDescription = accessibilityValue
                             heading()
                             testTag = DrawerTitle.TAG
@@ -127,7 +128,7 @@ fun ServerFlowTitle(
                             DropdownMenuItem(
                                 text = {
                                     Column {
-                                        Text(server.friendlyName, maxLines = 1, overflow = TextOverflow.MiddleEllipsis)
+                                        Text(server.drawerName(servers), maxLines = 1, overflow = TextOverflow.MiddleEllipsis)
                                         if (serverStatus != null) {
                                             Text(serverStatus.title, style = OpenCodeTextStyles.footnote, color = OpenCodeTheme.colors.secondaryText)
                                         }
@@ -181,10 +182,10 @@ fun ServerFlowTitle(
             }
         } else {
             Label(
-                shown, presentation, isConnecting = switchingTo != null, chevron = false, available = available,
+                title, presentation, isConnecting = switchingTo != null, chevron = false, available = available,
                 modifier = Modifier
                     .clearAndSetSemantics {
-                        contentDescription = shown.friendlyName
+                        contentDescription = title
                         stateDescription = accessibilityValue
                         heading()
                     }
@@ -230,7 +231,7 @@ private val chevronWidth = chevronSize + chevronGap
 
 @Composable
 private fun Label(
-    shown: OpenCodeServer,
+    title: String,
     presentation: DrawerTitle.Presentation,
     isConnecting: Boolean,
     chevron: Boolean,
@@ -245,7 +246,7 @@ private fun Label(
         horizontalArrangement = Arrangement.spacedBy(chevronGap),
     ) {
         Box {
-            Name(shown.friendlyName, presentation, limit = limit)
+            Name(title, presentation, limit = limit)
             if (isConnecting) {
                 Box(Modifier.matchParentSize(), contentAlignment = Alignment.BottomStart) {
                     ServerFlowUnderline(reducedMotion = rememberReduceMotion(), modifier = Modifier.offset(y = 2.dp))

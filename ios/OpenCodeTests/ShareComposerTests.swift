@@ -491,7 +491,7 @@ struct ShareCompositionTests {
     #expect(ShareComposition.problem(.unreachable, serverName: "Studio") == .init(message: "Couldn’t reach Studio", canRetry: true))
     #expect(ShareComposition.problem(.rejected(status: 401), serverName: "Studio").canRetry == false)
     #expect(ShareComposition.problem(.tooLarge, serverName: "Studio").canRetry == false)
-    #expect(ShareComposition.problem(nil, serverName: "Studio").message == "Open OpenCode once to send from here")
+    #expect(ShareComposition.problem(nil, serverName: "Studio").message == "Open OpenWork once to send from here")
   }
 
   @Test func handoffsCarryTheirDeliveryAndOnlyATriedID() {

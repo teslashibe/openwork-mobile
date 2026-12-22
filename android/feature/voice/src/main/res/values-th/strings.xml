@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">การโทร</string>
-    <string name="voice_notification_channel_description">การโทร OpenCode ที่กำลังดำเนินอยู่</string>
+    <string name="voice_notification_channel_description">การโทร OpenWork ที่กำลังดำเนินอยู่</string>
     <string name="voice_notification_connecting">กำลังเชื่อมต่อ…</string>
     <string name="voice_notification_reconnecting">กำลังเชื่อมต่อใหม่…</string>
     <string name="voice_notification_call_ended">การโทรสิ้นสุดแล้ว</string>

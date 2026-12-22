@@ -17,6 +17,7 @@ import ai.opencode.feature.settings.SettingsSection
 import ai.opencode.feature.settings.SettingsText
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.ServerSharedKeys
+import ai.opencode.server.drawerName
 import ai.opencode.server.friendlyName
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.combinedClickable
@@ -92,7 +93,8 @@ fun SettingsServersSection(
     var removing by remember { mutableStateOf<OpenCodeServer?>(null) }
     // A steady order, so rows never move as servers are used.
     val servers = remember(current, savedServers) {
-        switchableServers(current, savedServers).sortedWith { a, b -> localizedStandardCompare(a.friendlyName, b.friendlyName) }
+        val choices = switchableServers(current, savedServers)
+        choices.sortedWith { a, b -> localizedStandardCompare(a.drawerName(choices), b.drawerName(choices)) }
     }
 
     SettingsSection(modifier, header = stringResource(R.string.settings_servers_header)) {
@@ -100,6 +102,7 @@ fun SettingsServersSection(
             if (index > 0) SettingsDivider()
             SettingsServerRow(
                 server = server,
+                name = server.drawerName(servers),
                 isCurrent = server.persistenceID == current.persistenceID,
                 onSwitch = onSwitch,
                 onRename = {
@@ -113,7 +116,7 @@ fun SettingsServersSection(
         if (offersEditCurrent && (connectionErrorMessage != null || status == ConnectionStatus.disconnected)) {
             SettingsDivider()
             SettingsButtonRow(
-                stringResource(R.string.settings_servers_edit_server, current.friendlyName),
+                stringResource(R.string.settings_servers_edit_server, current.drawerName(servers)),
                 onClick = { send(SettingsDelegate.EditServer(current)) },
                 symbol = SFSymbol.ExclamationmarkTriangle,
             )
@@ -153,7 +156,7 @@ fun SettingsServersSection(
     removing?.let { server ->
         OpenCodeAlertDialog(
             onDismissRequest = { removing = null },
-            title = { Text(stringResource(R.string.settings_servers_remove_title, server.friendlyName)) },
+            title = { Text(stringResource(R.string.settings_servers_remove_title, server.drawerName(servers))) },
             text = { Text(stringResource(R.string.settings_servers_remove_message, ai.opencode.core.ui.ThisDevice.name)) },
             confirmButton = {
                 TextButton(onClick = {
@@ -171,6 +174,7 @@ fun SettingsServersSection(
 @Composable
 private fun SettingsServerRow(
     server: OpenCodeServer,
+    name: String,
     isCurrent: Boolean,
     onSwitch: (OpenCodeServer) -> Unit,
     onRename: () -> Unit,
@@ -178,7 +182,6 @@ private fun SettingsServerRow(
     onRemove: () -> Unit,
 ) {
     var menuShown by remember { mutableStateOf(false) }
-    val name = server.friendlyName
     val currentServerState = stringResource(R.string.settings_servers_current_server_state, server.host)
     val switchLabel = stringResource(R.string.settings_servers_switch_label)
     Row(

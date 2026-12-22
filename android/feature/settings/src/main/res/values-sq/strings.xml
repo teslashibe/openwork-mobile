@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Gjithçka</string>
     <string name="settings_notifications_level_attention">Vetëm kur ka nevojë për mua</string>
     <string name="settings_notifications_off_footer">Merr një njoftim kur një sesion përfundon, bën një pyetje ose kërkon leje.</string>
-    <string name="settings_notifications_blocked_footer">Njoftimet janë çaktivizuar për OpenCode në cilësimet e Android.</string>
+    <string name="settings_notifications_blocked_footer">Njoftimet janë çaktivizuar për OpenWork në cilësimet e Android.</string>
     <string name="settings_notifications_unsupported_footer">Ky server nuk mbështet njoftime. Përditëso OpenCode në kompjuterin tënd.</string>
     <string name="settings_notifications_open_android_settings">Hap cilësimet e Android</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">Lidh %1$s</string>
     <string name="settings_connections_methods_description">Zgjidh si ta lidhësh %1$s.</string>
     <string name="settings_connections_environment_only">%1$s është konfiguruar me variabla mjedisi në %2$s. Nuk ka asgjë për të lidhur nga ky %3$s.</string>
-    <string name="settings_connections_key_description">Vendos tastin API të %1$s për të përdorur modelet e %1$s në OpenCode.</string>
+    <string name="settings_connections_key_description">Vendos tastin API të %1$s për të përdorur modelet e %1$s në OpenWork.</string>
     <string name="settings_connections_key_label">Tasti API i %1$s</string>
     <string name="settings_connections_continue">Vazhdoni</string>
     <string name="settings_connections_skip">Kapërce</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Nuk ke lidhje çiftimi në kujtesën e fragmenteve. Kopjo lidhjen që shfaq opencode pair, pastaj provo sërish.</string>
     <string name="settings_pairing_point_camera">Drejto kamerën nga kodi QR</string>
     <string name="settings_pairing_paste_link">Ngjit lidhjen e çiftimit</string>
-    <string name="settings_pairing_computer_hint">Në kompjuterin tënd, hap Cilësimet → Çiftimi në OpenCode, ose ekzekuto %1$s në një terminal.</string>
+    <string name="settings_pairing_computer_hint">Në kompjuterin tënd, hap Cilësimet → Çiftimi në OpenWork / OpenCode, ose ekzekuto %1$s në një terminal.</string>
 </resources>

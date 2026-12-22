@@ -62,7 +62,7 @@
     <string name="server_error_archiving_unsupported">此伺服器不支援封存。請更新電腦上的 OpenCode。</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode 未獲准存取區域網路上的裝置。請在設定中開啟 OpenCode 的「附近的裝置」權限，然後再試一次。</string>
+    <string name="server_local_network_denied">OpenWork 未獲准存取區域網路上的裝置。請在設定中開啟 OpenWork 的「附近的裝置」權限，然後再試一次。</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">未命名工作階段</string>

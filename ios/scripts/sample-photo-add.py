@@ -18,7 +18,7 @@ try:
         pending += tail.stdout.read1(65536)
         if b"PHOTO_PROFILE_READY" not in pending:
             continue
-        container = subprocess.check_output(["xcrun", "simctl", "get_app_container", udid, "ai.opencode.mobilecode", "data"], text=True).strip()
+        container = subprocess.check_output(["xcrun", "simctl", "get_app_container", udid, "com.makesmores.openwork.mobile", "data"], text=True).strip()
         pid = (pathlib.Path(container) / "tmp/photo-profile.pid").read_text().strip()
         if not pid.isdigit():
             raise ValueError("Invalid photo profile PID")

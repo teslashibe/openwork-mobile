@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Denne serveren støtter ikke arkivering. Oppdater OpenCode på datamaskinen din.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode har ikke tilgang til enheter på lokalnettverket ditt. Slå på Enheter i nærheten for OpenCode i Innstillinger, og prøv igjen.</string>
+    <string name="server_local_network_denied">OpenWork har ikke tilgang til enheter på lokalnettverket ditt. Slå på Enheter i nærheten for OpenWork i Innstillinger, og prøv igjen.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesjon uten tittel</string>

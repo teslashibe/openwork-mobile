@@ -74,7 +74,7 @@
     <string name="server_error_archiving_unsupported">Ovaj poslužitelj ne podržava arhiviranje. Ažurirajte OpenCode na svom računalu.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nema dopuštenje za pristup uređajima na lokalnoj mreži. U postavkama uključite dopuštenje Uređaji u blizini za OpenCode pa pokušajte ponovno.</string>
+    <string name="server_local_network_denied">OpenWork nema dopuštenje za pristup uređajima na lokalnoj mreži. U postavkama uključite dopuštenje Uređaji u blizini za OpenWork pa pokušajte ponovno.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesija bez naslova</string>
@@ -119,7 +119,7 @@
     <string name="server_error_load_server_details">Nije moguće učitati pojedinosti o poslužitelju</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Ovaj kod za uparivanje istekao je ili je već iskorišten. Poveznice za uparivanje vrijede samo jednom i brzo istječu – pregledi poveznica u Porukama ili Slacku mogu ih potrošiti. Dohvatite novi kod pod Postavke › Uparivanje u aplikaciji OpenCode Desktop ili pokrenite `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Ovaj kod za uparivanje istekao je ili je već iskorišten. Poveznice za uparivanje vrijede samo jednom i brzo istječu – pregledi poveznica u Porukama ili Slacku mogu ih potrošiti. Dohvatite novi kod pod Postavke › Uparivanje u aplikaciji OpenWork / OpenCode Desktop ili pokrenite `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Nije moguće upariti jer ovaj poslužitelj ne podržava poveznice za uparivanje. Ažurirajte OpenCode Desktop ili CLI na svom računalu ili ručno unesite poslužitelj.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

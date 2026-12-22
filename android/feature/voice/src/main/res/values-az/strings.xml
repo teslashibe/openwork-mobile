@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Zənglər</string>
-    <string name="voice_notification_channel_description">Davam edən OpenCode zəngləri</string>
+    <string name="voice_notification_channel_description">Davam edən OpenWork zəngləri</string>
     <string name="voice_notification_connecting">Qoşulur…</string>
     <string name="voice_notification_reconnecting">Yenidən qoşulur…</string>
     <string name="voice_notification_call_ended">Zəng bitdi</string>

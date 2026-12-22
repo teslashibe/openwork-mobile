@@ -74,7 +74,7 @@
     <string name="server_error_archiving_unsupported">השרת הזה לא תומך בהעברה לארכיון. עדכן את OpenCode במחשב שלך.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">ל-OpenCode אין הרשאה להגיע למכשירים ברשת המקומית שלך. הפעל את ״מכשירים בקרבת מקום״ עבור OpenCode בהגדרות, ונסה שוב.</string>
+    <string name="server_local_network_denied">ל-OpenWork אין הרשאה להגיע למכשירים ברשת המקומית שלך. הפעל את ״מכשירים בקרבת מקום״ עבור OpenWork בהגדרות, ונסה שוב.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">הפעלה ללא כותרת</string>
@@ -119,7 +119,7 @@
     <string name="server_error_load_server_details">לא ניתן לטעון את פרטי השרת</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">תוקף קוד הצימוד הזה פג או שהוא כבר נוצל. קישורי צימוד פועלים פעם אחת ותוקפם פג מהר — תצוגה מקדימה של קישור ב-Messages או ב-Slack עלולה לנצל אותם. קבל קוד חדש תחת הגדרות › צימוד ב-OpenCode Desktop או הפעל `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">תוקף קוד הצימוד הזה פג או שהוא כבר נוצל. קישורי צימוד פועלים פעם אחת ותוקפם פג מהר — תצוגה מקדימה של קישור ב-Messages או ב-Slack עלולה לנצל אותם. קבל קוד חדש תחת הגדרות › צימוד ב-OpenWork / OpenCode Desktop או הפעל `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">לא ניתן לבצע צימוד כי השרת הזה לא תומך בקישורי צימוד. עדכן את OpenCode Desktop או את ה-CLI במחשב שלך, או הזן את השרת ידנית.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

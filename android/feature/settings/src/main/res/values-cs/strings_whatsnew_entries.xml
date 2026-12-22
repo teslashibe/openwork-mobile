@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Akce aplikace a zkratky</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Zahajte hovor či relaci nebo odešlete zprávu pomocí akcí aplikace v Asistentovi Google, zkratek aplikace nebo rychlého nastavení.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Podržením ikony aplikace zobrazíte nedávné relace.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Řekněte „Hey Google, zahaj hlasový hovor v OpenCode“</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Řekněte „Hey Google, zahaj hlasový hovor v OpenWork“</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Stavová koule</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Odesílání z nabídky sdílení</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Sdílejte cokoli do OpenCode, vyberte relaci, přidejte zprávu a odešlete ji bez otevření aplikace.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Sdílejte cokoli do OpenWork, vyberte relaci, přidejte zprávu a odešlete ji bez otevření aplikace.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Nedávné relace se zobrazují v horním řádku nabídky sdílení.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">Soubory JSON a exporty se přiloží jako soubory s původními názvy.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Volba Pokračovat v OpenCode otevře relaci se sdíleným obsahem v poli zprávy.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Volba Pokračovat v OpenWork otevře relaci se sdíleným obsahem v poli zprávy.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Pokud se odeslání nezdaří, volba Odeslat později zprávu odešle při příštím otevření aplikace.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Sdílejte snímek obrazovky do OpenCode, napište otázku a klepněte na Odeslat</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Sdílejte snímek obrazovky do OpenWork, napište otázku a klepněte na Odeslat</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klávesnice se posouvá s panelem</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Dlaždice Zahájit hovor spustí hovor ve vybrané nebo nové relaci. Pokud nastavení nezměníte, použije naposledy zobrazenou relaci.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Vybírejte z připnutých a nedávných relací. Dlaždice zobrazuje aktuální název relace.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Dlaždice jen otevřou aplikaci. Nic se neodešle, dokud nezačnete mluvit nebo psát.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Otevřete rychlé nastavení, klepněte na Upravit a přetáhněte dlaždici Otevřít relaci od OpenCode na požadované místo</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Otevřete rychlé nastavení, klepněte na Upravit a přetáhněte dlaždici Otevřít relaci od OpenWork na požadované místo</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Nastavení bez klávesnice</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Animace při spuštění</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Při spuštění vypnuté aplikace se logo OpenCode stáhne a pak rozvine do vaší relace.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Při spuštění vypnuté aplikace se logo OpenWork stáhne a pak rozvine do vaší relace.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Připnutí relace přetažením</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Jednoduché spuštění</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode se otevře na prosté obrazovce a hned po načtení přejde do relace, bez animace načítání.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork se otevře na prosté obrazovce a hned po načtení přejde do relace, bez animace načítání.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Jemnější zvuky hovorů</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Spolehlivější připojení k serverům</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode zkouší všechny adresy serveru najednou a použije tu, která odpoví první. Po odchodu z domova se tak znovu připojí bez vypínání a zapínání VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork zkouší všechny adresy serveru najednou a použije tu, která odpoví první. Po odchodu z domova se tak znovu připojí bez vypínání a zapínání VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Adresa, která fungovala v domácí síti, už jinde nemá při připojování přednost.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Banner už neproblikne při krátkém výpadku, ani když odemknete svůj %1$s nebo stáhnete Rychlé nastavení. Opětovné připojování se zobrazí po několika sekundách a Bez připojení asi po 12, nebo po 4, když je váš %1$s bez sítě.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">V otevřené relaci na serveru spárovaném přes Tailscale vypněte Wi-Fi a pokračujte v práci</string>

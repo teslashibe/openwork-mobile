@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Kas siduda serveriga %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode proovib aadressi %1$s ja lülitub esimesele vastavale aadressile.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode seob end serveriga %1$s ja lülitub sellele.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode proovib aadresse %1$s ja %2$s ning lülitub esimesele, mis vastab.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode proovib aadresse %1$s ja %2$s ning lülitub esimesele, mis vastab.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork proovib aadressi %1$s ja lülitub esimesele vastavale aadressile.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork seob end serveriga %1$s ja lülitub sellele.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork proovib aadresse %1$s ja %2$s ning lülitub esimesele, mis vastab.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork proovib aadresse %1$s ja %2$s ning lülitub esimesele, mis vastab.</string>
     <string name="app_pairing_confirm_replaces">%1$s Serveri %2$s salvestatud sisselogimisandmed võidakse asendada.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

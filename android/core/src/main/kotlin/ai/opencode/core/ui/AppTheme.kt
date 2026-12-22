@@ -17,11 +17,12 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /**
- * The curated starter themes in Settings → Appearance. [System] is the default palette, not
- * Material You. Stored by raw value, so don't rename the values.
+ * The palette is independent of the System / Light / Dark appearance.
+ * Stored by raw value, so don't rename the values.
  */
 @Serializable
 enum class AppTheme(val rawValue: String, private val brandTitle: String?) {
+    @SerialName("openwork") OpenWork("openwork", "S’more OpenWork"),
     @SerialName("system") System("system", null),
     @SerialName("oc-2") OpenCode("oc-2", "OpenCode"),
     @SerialName("alabaster") Alabaster("alabaster", "Alabaster"),
@@ -407,6 +408,7 @@ object ThemePalette {
     val zenburn: ThemeDefinition get() = GeneratedThemePalettes.zenburn
 
     fun definition(theme: AppTheme): ThemeDefinition = when (theme) {
+        AppTheme.OpenWork -> BrandPalette.openwork
         AppTheme.System -> system
         AppTheme.OpenCode -> BrandPalette.opencode
         AppTheme.Alabaster -> alabaster

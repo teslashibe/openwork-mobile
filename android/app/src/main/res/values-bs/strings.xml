@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Upariti se sa %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode će pokušati %1$s i prebaciti se na prvu adresu koja odgovori.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode će se upariti sa %1$s i prebaciti se na taj server.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode će pokušati %1$s i %2$s i prebaciti se na prvu adresu koja odgovori.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode će pokušati %1$s i %2$s i prebaciti se na prvu adresu koja odgovori.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork će pokušati %1$s i prebaciti se na prvu adresu koja odgovori.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork će se upariti sa %1$s i prebaciti se na taj server.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork će pokušati %1$s i %2$s i prebaciti se na prvu adresu koja odgovori.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork će pokušati %1$s i %2$s i prebaciti se na prvu adresu koja odgovori.</string>
     <string name="app_pairing_confirm_replaces">%1$s Sačuvani pristupni podaci za %2$s mogu biti zamijenjeni.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Povezano sa %1$s</string>
-    <string name="app_pairing_invalid_code">To nije OpenCode kod za uparivanje. Otvori Postavke › Uparivanje u aplikaciji OpenCode Desktop ili pokreni opencode pair --remote, zatim skeniraj QR kod ili zalijepi link.</string>
+    <string name="app_pairing_invalid_code">To nije OpenCode kod za uparivanje. Otvori Postavke › Uparivanje u aplikaciji OpenWork / OpenCode Desktop ili pokreni opencode pair --remote, zatim skeniraj QR kod ili zalijepi link.</string>
     <string name="app_pairing_unusable_address">Nije moguće koristiti „%1$s” iz ovog koda za uparivanje jer %2$s.</string>
-    <string name="app_pairing_loopback">Taj server sluša samo na adresi localhost, pa mu ovaj %1$s ne može pristupiti. Otvori Postavke › Uparivanje u aplikaciji OpenCode Desktop ili pokreni opencode pair --remote da se povežeš s bilo koje mreže.</string>
+    <string name="app_pairing_loopback">Taj server sluša samo na adresi localhost, pa mu ovaj %1$s ne može pristupiti. Otvori Postavke › Uparivanje u aplikaciji OpenWork / OpenCode Desktop ili pokreni opencode pair --remote da se povežeš s bilo koje mreže.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Server na koji si podijelio sadržaj više nije sačuvan na ovom uređaju. Ponovo se poveži s njim pa ponovi dijeljenje.</string>

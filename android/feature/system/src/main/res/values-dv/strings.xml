@@ -16,29 +16,29 @@
     <!-- Shortcuts and Ask OpenCode -->
     <string name="system_session_type_name">ސެޝަން</string>
     <string name="system_project_type_name">ޕްރޮޖެކްޓް</string>
-    <string name="system_intent_open_session_description">OpenCode ގައި ސެޝަނެއް ހުޅުވައެވެ.</string>
-    <string name="system_intent_new_session_description">OpenCode ގައި އައު ސެޝަނެއް ފަށައެވެ.</string>
+    <string name="system_intent_open_session_description">OpenWork ގައި ސެޝަނެއް ހުޅުވައެވެ.</string>
+    <string name="system_intent_new_session_description">OpenWork ގައި އައު ސެޝަނެއް ފަށައެވެ.</string>
     <string name="system_intent_start_voice_call_title">އަޑު ކޯލް ފަށާ</string>
-    <string name="system_intent_start_voice_call_description">ސެޝަނެއްގައި OpenCode އާއެކު އަޑު ކޯލެއް ފަށައެވެ. ސެޝަނެއް ނެތްނަމަ، އެންމެ ފަހުން ބެލި ސެޝަންގައި ކޯލް ފެށޭނެއެވެ.</string>
+    <string name="system_intent_start_voice_call_description">ސެޝަނެއްގައި OpenWork އާއެކު އަޑު ކޯލެއް ފަށައެވެ. ސެޝަނެއް ނެތްނަމަ، އެންމެ ފަހުން ބެލި ސެޝަންގައި ކޯލް ފެށޭނެއެވެ.</string>
     <string name="system_intent_background_call_title">ބެކްގްރައުންޑްގައި އަޑު ކޯލް ފަށާ</string>
-    <string name="system_intent_background_call_description">އެޕް ނުހުޅުވައި OpenCode އާއެކު އަޑު ކޯލެއް ފަށައެވެ. ކޯލް ފެންނާނީ ސްޓޭޓަސް ބާރ އަދި ލޮކް ސްކްރީނުގައެވެ.</string>
+    <string name="system_intent_background_call_description">އެޕް ނުހުޅުވައި OpenWork އާއެކު އަޑު ކޯލެއް ފަށައެވެ. ކޯލް ފެންނާނީ ސްޓޭޓަސް ބާރ އަދި ލޮކް ސްކްރީނުގައެވެ.</string>
     <string name="system_delivery_type_name">ފޮނުވާ ގޮތް</string>
     <string name="system_delivery_steer">މަގުދައްކާ</string>
     <string name="system_delivery_queue">ކިއޫކުރާ</string>
-    <string name="system_ask_title">OpenCode އާ ސުވާލުކުރާ</string>
-    <string name="system_ask_description">އެޕް ނުހުޅުވައި OpenCode ސެޝަނަކަށް މެސެޖެއް ފޮނުވައެވެ.</string>
+    <string name="system_ask_title">OpenWork އާ ސުވާލުކުރާ</string>
+    <string name="system_ask_description">އެޕް ނުހުޅުވައި OpenWork ސެޝަނަކަށް މެސެޖެއް ފޮނުވައެވެ.</string>
     <string name="system_ask_message_title">މެސެޖް</string>
-    <string name="system_ask_message_placeholder">OpenCode ކުރަންވީ ކޮން ކަމެއް؟</string>
+    <string name="system_ask_message_placeholder">OpenWork ކުރަންވީ ކޮން ކަމެއް؟</string>
     <string name="system_ask_session_title">ސެޝަން</string>
     <string name="system_ask_started_new_session">%1$s ގައި އައު ސެޝަނެއް ފަށައިފި</string>
     <string name="system_ask_queued_for">“%1$s” އަށް ކިއޫކޮށްފި</string>
     <string name="system_ask_sent_to">“%1$s” އަށް ފޮނުވައިފި</string>
     <string name="system_ask_your_session">ތިބާގެ ސެޝަން</string>
-    <string name="system_ask_no_server">ފުރަތަމަ OpenCode ހުޅުވައި ސަރވަރަކާ ގުޅުވާށެވެ.</string>
-    <string name="system_ask_no_project">ފުރަތަމަ OpenCode ހުޅުވައި ސެޝަނެއް ފަށާށެވެ.</string>
+    <string name="system_ask_no_server">ފުރަތަމަ OpenWork ހުޅުވައި ސަރވަރަކާ ގުޅުވާށެވެ.</string>
+    <string name="system_ask_no_project">ފުރަތަމަ OpenWork ހުޅުވައި ސެޝަނެއް ފަށާށެވެ.</string>
     <string name="system_ask_empty_message">ފޮނުވާނެ އެއްޗެއް ނެތެވެ.</string>
     <!-- The server's error message follows. -->
-    <string name="system_ask_send_failed">OpenCode އަށް ނުފޮނުވުނު. %1$s</string>
+    <string name="system_ask_send_failed">OpenWork އަށް ނުފޮނުވުނު. %1$s</string>
 
     <!-- Live Updates: voice call -->
     <string name="system_call_muted">މިއުޓްކޮށްފައި</string>
@@ -139,11 +139,11 @@
     <string name="system_push_action_reply">ޖަވާބު ދީ</string>
     <string name="system_push_action_open">ހުޅުވާ</string>
     <string name="system_push_hint_answer">އަމިއްލަ ޖަވާބެއް ލިޔޭ</string>
-    <string name="system_push_hint_reply">OpenCode އަށް ޖަވާބު ދީ</string>
+    <string name="system_push_hint_reply">OpenWork އަށް ޖަވާބު ދީ</string>
     <string name="system_push_send_failed">ނުފޮނުވުނު. ސެޝަން ހުޅުވަން ޓެޕްކުރޭ.</string>
 
     <!-- Share sheet: notifications -->
-    <string name="system_share_continue_notification_body">OpenCode ގައި ކުރިއަށްގެންދަން ޓެޕްކުރޭ</string>
+    <string name="system_share_continue_notification_body">OpenWork ގައި ކުރިއަށްގެންދަން ޓެޕްކުރޭ</string>
 
     <!-- Share sheet -->
     <string name="system_share_your_server">ތިބާގެ ސަރވަރ</string>
@@ -156,7 +156,7 @@
     <string name="system_share_problem_uploads_unsupported">%1$s އަށް ފައިލްތައް އަޕްލޯޑް ނުކުރެވުނު</string>
     <string name="system_share_problem_sign_in">%1$s އަށް ސައިން އިން ނުވެވުނު</string>
     <string name="system_share_problem_send">%1$s އަށް ނުފޮނުވުނު</string>
-    <string name="system_share_problem_no_credentials">މިތަނުން ފޮނުވަން އެއްފަހަރު OpenCode ހުޅުވާ</string>
+    <string name="system_share_problem_no_credentials">މިތަނުން ފޮނުވަން އެއްފަހަރު OpenWork ހުޅުވާ</string>
     <plurals name="system_share_image_count">
         <item quantity="one">%d ފޮޓޯ</item>
         <item quantity="other">%d ފޮޓޯ</item>
@@ -173,12 +173,12 @@
         <item quantity="one">%d ފައިލް އިތުރު ނުކުރެވުނު</item>
         <item quantity="other">%d ފައިލް އިތުރު ނުކުރެވުނު</item>
     </plurals>
-    <string name="system_share_save_failed_title">OpenCode އަށް ރައްކާ ނުކުރެވުނު</string>
-    <string name="system_share_continue_description">OpenCode ގައި ކުރިއަށްގެންދޭ</string>
+    <string name="system_share_save_failed_title">OpenWork އަށް ރައްކާ ނުކުރެވުނު</string>
+    <string name="system_share_continue_description">OpenWork ގައި ކުރިއަށްގެންދޭ</string>
     <string name="system_share_no_server_title">ފުރަތަމަ ސަރވަރަކާ ގުޅުވާ</string>
-    <string name="system_share_no_server_message">OpenCode ހުޅުވައި ތިބާގެ ކޮމްޕިއުޓަރާ ގުޅުވާ، ދެން އަލުން ޝެއަރކުރޭ.</string>
+    <string name="system_share_no_server_message">OpenWork ހުޅުވައި ތިބާގެ ކޮމްޕިއުޓަރާ ގުޅުވާ، ދެން އަލުން ޝެއަރކުރޭ.</string>
     <string name="system_share_send_later">ފަހުން ފޮނުވާ</string>
-    <string name="system_share_saved_continue">ރައްކާކުރެވިއްޖެ. ކުރިއަށްގެންދަން OpenCode ހުޅުވާ</string>
+    <string name="system_share_saved_continue">ރައްކާކުރެވިއްޖެ. ކުރިއަށްގެންދަން OpenWork ހުޅުވާ</string>
     <string name="system_share_loading_description">ޝެއަރކުރި ތަކެތި ލޯޑްކުރަމުން</string>
     <string name="system_share_image_description">ފޮޓޯ</string>
     <string name="system_share_image_position_description">%2$d ގެ ތެރެއިން %1$d ވަނަ ފޮޓޯ</string>

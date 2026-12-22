@@ -75,4 +75,37 @@ internal object BrandPalette {
             swatchAccent = hex("#DBDBDB"),
         ),
     )
+
+    private val flame = hex("#FF6A2B")
+    val openwork = ThemeDefinition(
+        id = AppTheme.OpenWork,
+        title = AppTheme.OpenWork.title,
+        light = opencode.light.copy(
+            canvas = hex("#FBFAF6"),
+            canvasWeak = hex("#F5F4EE"),
+            codeBand = hex("#F5F4EE"),
+            userBubble = hex("#EFEDE5"),
+            surfaceStrong = hex("#E7E4DA"),
+            border = hex("#E1DED4"),
+            borderStrong = hex("#C9C5B9"),
+            link = hex("#A83E10"),
+            diffAddedText = hex("#006B2E"),
+            accent = flame,
+            swatchCanvas = hex("#FBFAF6"),
+            swatchAccent = flame,
+        ),
+        dark = opencode.dark.copy(
+            canvas = hex("#080808"),
+            canvasWeak = hex("#161616"),
+            codeBand = hex("#161616"),
+            userBubble = hex("#242424"),
+            surfaceStrong = hex("#343434"),
+            border = hex("#303030"),
+            borderStrong = hex("#484848"),
+            link = hex("#FF955E"),
+            accent = flame,
+            swatchCanvas = hex("#080808"),
+            swatchAccent = flame,
+        ),
+    )
 }

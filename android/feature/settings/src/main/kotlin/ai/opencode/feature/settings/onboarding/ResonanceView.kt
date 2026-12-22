@@ -201,7 +201,7 @@ fun ResonanceView(
         val measured = textTop.floatValue.takeIf { !it.isNaN() && screen.page == ResonanceScreen.Page.Onboarding && !flowing }
         val scene = ResonanceFieldScene.make(screen, geometry, measured, isAccessibilitySize = flowing, highContrast = highContrast)
 
-        ResonanceStatusBarEffect(lightIcons = !dark && !screen.isOverCamera)
+        ResonanceStatusBarEffect(dark, screen.isOverCamera)
         ResonanceCameraLayer(
             visible = screen.isOverCamera,
             isLocked = screen.isLocked,

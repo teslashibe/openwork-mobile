@@ -80,7 +80,7 @@
     <string name="server_error_archiving_unsupported">Tento server nepodporuje archivaci. Aktualizujte OpenCode na svém počítači.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nemá povolený přístup k zařízením v místní síti. V nastavení povolte pro OpenCode oprávnění Zařízení v okolí a zkuste to znovu.</string>
+    <string name="server_local_network_denied">OpenWork nemá povolený přístup k zařízením v místní síti. V nastavení povolte pro OpenWork oprávnění Zařízení v okolí a zkuste to znovu.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Relace bez názvu</string>
@@ -125,7 +125,7 @@
     <string name="server_error_load_server_details">Nepodařilo se načíst podrobnosti o serveru</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Tento párovací kód vypršel nebo už byl použit. Párovací odkazy fungují jen jednou a rychle vyprší – náhledy odkazů ve Zprávách nebo Slacku je mohou spotřebovat. Získejte nový kód v Nastavení › Párování v OpenCode Desktop nebo spusťte `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Tento párovací kód vypršel nebo už byl použit. Párovací odkazy fungují jen jednou a rychle vyprší – náhledy odkazů ve Zprávách nebo Slacku je mohou spotřebovat. Získejte nový kód v Nastavení › Párování v OpenWork / OpenCode Desktop nebo spusťte `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Nepodařilo se spárovat, protože tento server nepodporuje párovací odkazy. Aktualizujte OpenCode Desktop nebo CLI na počítači, nebo zadejte server ručně.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

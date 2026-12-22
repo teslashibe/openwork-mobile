@@ -78,10 +78,9 @@ nonisolated struct OpenCodeServer: Equatable, Codable, Sendable, Identifiable {
   /// Stable across whichever LAN/tailnet address won the latest connection.
   var persistenceID: String { ([username] + candidateURLs.sorted()).joined(separator: "|") }
 
-  /// The same server under a changed address set or username still replaces
-  /// its old entry rather than listing twice.
+  /// A LAN address can belong to different computers on different networks.
   func supersedes(_ saved: OpenCodeServer) -> Bool {
-    saved.persistenceID == persistenceID || saved.url == url
+    saved.persistenceID == persistenceID
   }
 
   /// Every address to try, primary first, deduplicated.

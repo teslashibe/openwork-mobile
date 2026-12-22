@@ -105,7 +105,7 @@ nonisolated private enum KeychainStorageKey: DependencyKey {
   /// saved under the earlier item, so installing over TestFlight keeps them
   /// paired. The earlier item stays where it is, for TestFlight builds.
   static let liveValue: KeychainStorage = {
-    let store = KeychainStorage.live(service: "ai.opencode.mobilecode.servers")
+    let store = KeychainStorage.live(service: "com.makesmores.openwork.mobile.servers")
     store.adopt(KeychainStorage.carriedFromTestFlight, from: .live(service: "dev.kitlangton.opencode.servers"))
     return store
   }()

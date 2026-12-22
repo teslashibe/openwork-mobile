@@ -1,14 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- iOS OpenCodeWidgets/Assets.xcassets/OpenCodeMark (viewBox 128 96 256 320), drawn in one colour
-     (notification small icons and widgets tint it). -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp"
-    android:height="24dp"
-    android:viewportWidth="320"
-    android:viewportHeight="320">
-    <group android:translateX="-96" android:translateY="-96">
-        <path android:fillColor="#FFFFFFFF" android:fillAlpha="0.3" android:pathData="M320,224V352H192V224H320Z" />
-        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
-            android:pathData="M384,416H128V96H384V416ZM320,160H192V352H320V160Z" />
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <group android:translateX="0" android:translateY="0">
+        <path android:fillColor="#FFFFFF" android:pathData="M12 1.5C15.5 7.4 19 10.7 19 15.8a7 7 0 1 1-14 0C5 10.7 8.5 7.4 12 1.5Z" />
     </group>
 </vector>

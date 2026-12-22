@@ -60,7 +60,7 @@
     <string name="settings_notifications_level_all">كل شيء</string>
     <string name="settings_notifications_level_attention">عند الحاجة إليّ فقط</string>
     <string name="settings_notifications_off_footer">احصل على إشعار عندما تنتهي جلسة أو تطرح سؤالًا أو تحتاج إلى إذن.</string>
-    <string name="settings_notifications_blocked_footer">تم إيقاف الإشعارات لتطبيق OpenCode في إعدادات Android.</string>
+    <string name="settings_notifications_blocked_footer">تم إيقاف الإشعارات لتطبيق OpenWork في إعدادات Android.</string>
     <string name="settings_notifications_unsupported_footer">لا يدعم هذا الخادم الإشعارات. حدّث OpenCode على حاسوبك.</string>
     <string name="settings_notifications_open_android_settings">فتح إعدادات Android</string>
 
@@ -138,7 +138,7 @@
     <string name="settings_connections_connect_title">الاتصال بـ %1$s</string>
     <string name="settings_connections_methods_description">اختر طريقة الاتصال بـ %1$s.</string>
     <string name="settings_connections_environment_only">تم إعداد %1$s بمتغيرات البيئة على %2$s. لا يلزم إجراء أي اتصال من هذا %3$s.</string>
-    <string name="settings_connections_key_description">أدخل مفتاح API الخاص بـ %1$s لاستخدام نماذج %1$s في OpenCode.</string>
+    <string name="settings_connections_key_description">أدخل مفتاح API الخاص بـ %1$s لاستخدام نماذج %1$s في OpenWork.</string>
     <string name="settings_connections_key_label">مفتاح API لـ %1$s</string>
     <string name="settings_connections_continue">متابعة</string>
     <string name="settings_connections_skip">تخطي</string>
@@ -338,5 +338,5 @@
     <string name="settings_pairing_nothing_to_paste_message">لا تحتوي الحافظة على رابط إقران. انسخ الرابط الذي يعرضه opencode pair، ثم حاول مرة أخرى.</string>
     <string name="settings_pairing_point_camera">وجّه الكاميرا نحو رمز QR</string>
     <string name="settings_pairing_paste_link">لصق رابط الإقران</string>
-    <string name="settings_pairing_computer_hint">على جهاز الكمبيوتر، افتح الإعدادات ← الإقران في OpenCode، أو شغّل %1$s في محطة طرفية.</string>
+    <string name="settings_pairing_computer_hint">على جهاز الكمبيوتر، افتح الإعدادات ← الإقران في OpenWork / OpenCode، أو شغّل %1$s في محطة طرفية.</string>
 </resources>

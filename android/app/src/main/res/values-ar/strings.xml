@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">الإقران بـ %1$s؟</string>
-    <string name="app_pairing_confirm_try_one">سيجرّب OpenCode %1$s وينتقل إلى أول عنوان يستجيب.</string>
-    <string name="app_pairing_confirm_pair_one">سيقترن OpenCode بـ %1$s وينتقل إليه.</string>
-    <string name="app_pairing_confirm_try_two">سيجرّب OpenCode %1$s و%2$s وينتقل إلى أول عنوان يستجيب.</string>
-    <string name="app_pairing_confirm_try_many">سيجرّب OpenCode %1$s و%2$s وينتقل إلى أول عنوان يستجيب.</string>
+    <string name="app_pairing_confirm_try_one">سيجرّب OpenWork %1$s وينتقل إلى أول عنوان يستجيب.</string>
+    <string name="app_pairing_confirm_pair_one">سيقترن OpenWork بـ %1$s وينتقل إليه.</string>
+    <string name="app_pairing_confirm_try_two">سيجرّب OpenWork %1$s و%2$s وينتقل إلى أول عنوان يستجيب.</string>
+    <string name="app_pairing_confirm_try_many">سيجرّب OpenWork %1$s و%2$s وينتقل إلى أول عنوان يستجيب.</string>
     <string name="app_pairing_confirm_replaces">%1$s قد يتم استبدال بيانات الاعتماد المحفوظة لـ %2$s.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">تم الاتصال بـ %1$s</string>
-    <string name="app_pairing_invalid_code">هذا ليس رمز إقران لـ OpenCode. افتح الإعدادات › الإقران في OpenCode Desktop أو شغّل opencode pair --remote، ثم امسح رمز QR أو الصق الرابط.</string>
+    <string name="app_pairing_invalid_code">هذا ليس رمز إقران لـ OpenCode. افتح الإعدادات › الإقران في OpenWork / OpenCode Desktop أو شغّل opencode pair --remote، ثم امسح رمز QR أو الصق الرابط.</string>
     <string name="app_pairing_unusable_address">تعذّر استخدام «%1$s» من رمز الإقران هذا: %2$s.</string>
-    <string name="app_pairing_loopback">يستمع هذا الخادم على localhost فقط، لذا لا يمكن لهذا %1$s الوصول إليه. افتح الإعدادات › الإقران في OpenCode Desktop أو شغّل opencode pair --remote للاتصال من أي شبكة.</string>
+    <string name="app_pairing_loopback">يستمع هذا الخادم على localhost فقط، لذا لا يمكن لهذا %1$s الوصول إليه. افتح الإعدادات › الإقران في OpenWork / OpenCode Desktop أو شغّل opencode pair --remote للاتصال من أي شبكة.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">لم يعد الخادم الذي شاركت إليه محفوظًا على هذا الجهاز. اتصل به مجددًا، ثم أعد المشاركة.</string>

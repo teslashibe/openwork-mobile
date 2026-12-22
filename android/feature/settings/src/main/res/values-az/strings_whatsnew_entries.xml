@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Tətbiq əməliyyatları və qısa yollar</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant tətbiq əməliyyatları, tətbiqin qısa yolları və ya Sürətli tənzimləmələr vasitəsilə zəngə və ya sessiyaya başlayın, yaxud mesaj göndərin.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Son sessiyaları görmək üçün tətbiqin ikonunu basıb saxlayın.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenCode-da səsli zəng başlat” deyin</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenWork-da səsli zəng başlat” deyin</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Status kürəsi</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Paylaşım panelindən göndərin</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">İstənilən məzmunu OpenCode ilə paylaşın, sessiya seçin, mesaj əlavə edin və tətbiqi açmadan göndərin.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">İstənilən məzmunu OpenWork ilə paylaşın, sessiya seçin, mesaj əlavə edin və tətbiqi açmadan göndərin.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Son istifadə etdiyiniz sessiyalar paylaşım panelinin üst sətrində görünür.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON faylları və ixrac edilmiş məlumatlar adları dəyişmədən fayl kimi əlavə olunur.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenCode-da davam et” sessiyanı açır və paylaşdığınızı mesaj xanasına yerləşdirir.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenWork-da davam et” sessiyanı açır və paylaşdığınızı mesaj xanasına yerləşdirir.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Göndərmək alınmasa, “Sonra göndər” tətbiqi növbəti dəfə açanda onu göndərir.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran görüntüsünü OpenCode ilə paylaşın, sual yazın və “Göndər”ə toxunun</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran görüntüsünü OpenWork ilə paylaşın, sual yazın və “Göndər”ə toxunun</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klaviatura yan panellə sürüşür</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Zəng başlat seçdiyiniz və ya yeni sessiyada zəng başlada bilər. Dəyişməsəniz, son baxdığınız sessiyaya zəng edir.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Bərkidilmiş və son istifadə olunan sessiyalardan seçin; qısayolda sessiyanın cari başlığı göstərilir.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Qısayollar yalnız tətbiqi açır: siz danışana və ya yazana qədər heç nə göndərilmir.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Sürətli tənzimləmələri açın, Redaktə et düyməsinə toxunun və OpenCode-un Sessiyanı aç qısayolunu yerinə sürükləyin</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Sürətli tənzimləmələri açın, Redaktə et düyməsinə toxunun və OpenWork-un Sessiyanı aç qısayolunu yerinə sürükləyin</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Tənzimləmələrdə klaviatura gizlənir</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Açılış animasiyası</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Tətbiq sıfırdan açılarkən OpenCode nişanı yığılır, sonra genişlənərək sessiyanıza keçid edir.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Tətbiq sıfırdan açılarkən OpenWork nişanı yığılır, sonra genişlənərək sessiyanıza keçid edir.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Sessiyanı sürükləyib bərkit</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Sadə açılış</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode sadə ekranla açılır və sessiyanız hazır olan kimi yüklənmə animasiyası olmadan birbaşa ona keçir.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork sadə ekranla açılır və sessiyanız hazır olan kimi yüklənmə animasiyası olmadan birbaşa ona keçir.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Daha yumşaq zəng səsləri</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Daha sabit server əlaqələri</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode serverin bütün ünvanlarını eyni vaxtda yoxlayır və ilk cavab verəndən istifadə edir. Beləliklə, evdən çıxanda VPN-i söndürüb yandırmadan yenidən qoşulur.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork serverin bütün ünvanlarını eyni vaxtda yoxlayır və ilk cavab verəndən istifadə edir. Beləliklə, evdən çıxanda VPN-i söndürüb yandırmadan yenidən qoşulur.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Ev şəbəkəsində işləyən ünvan artıq başqa hər yerdə ilk olaraq yoxlanmır.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Qısa kəsinti, %1$s kilidini açmaq və ya Sürətli tənzimləmələri aşağı çəkmək artıq banner göstərmir. “Yenidən qoşulur” bir neçə saniyə sonra, “Oflayn” isə təxminən 12, %1$s şəbəkəyə qoşulu olmadıqda 4 saniyə sonra görünür.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale ilə cütləşdirilmiş serverdə sessiya açıq olarkən Wi-Fi-ı söndürün və işə davam edin</string>

@@ -55,7 +55,7 @@ def main():
         # on each reducer action, which is not production streaming work.
     }.items()}
     launched = subprocess.check_output([
-        "xcrun", "simctl", "launch", "--terminate-running-process", args.device, "ai.opencode.mobilecode",
+        "xcrun", "simctl", "launch", "--terminate-running-process", args.device, "com.makesmores.openwork.mobile",
     ], env=environment, text=True)
     pid = int(launched.strip().rsplit(":", 1)[1])
     time.sleep(5)

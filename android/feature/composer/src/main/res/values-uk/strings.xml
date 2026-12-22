@@ -186,7 +186,7 @@
     <string name="composer_photo_viewer_image_label">Вкладене зображення %1$d з %2$d</string>
     <string name="composer_photo_viewer_image_format">Зображення</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Доступ до мікрофона для OpenCode вимкнено. Увімкніть його в налаштуваннях.</string>
+    <string name="composer_dictation_microphone_denied">Доступ до мікрофона для OpenWork вимкнено. Увімкніть його в налаштуваннях.</string>
     <string name="composer_dictation_locale_unsupported">Диктування вашою мовою поки недоступне.</string>
     <string name="composer_dictation_audio_unavailable">Не вдалося почати аудіосесію для диктування.</string>
     <string name="composer_dictation_recognizer_failed">Не вдалося розпізнати диктування (помилка %1$d)</string>
@@ -203,7 +203,7 @@
     <string name="composer_request_reason_description">Причина</string>
     <string name="composer_request_failed">Запит не виконано</string>
     <!-- Location -->
-    <string name="composer_location_denied">Доступ до розташування для OpenCode вимкнено. Увімкніть його в налаштуваннях.</string>
+    <string name="composer_location_denied">Доступ до розташування для OpenWork вимкнено. Увімкніть його в налаштуваннях.</string>
     <string name="composer_location_unavailable">Не вдалося визначити ваше розташування.</string>
     <string name="composer_request_yes">Так</string>
     <string name="composer_request_no">Ні</string>

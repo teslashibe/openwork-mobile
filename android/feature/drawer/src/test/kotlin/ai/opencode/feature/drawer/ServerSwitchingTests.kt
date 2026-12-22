@@ -10,6 +10,7 @@ import ai.opencode.feature.session.ServerFlowTunables
 import ai.opencode.server.OpenCodeClient
 import ai.opencode.server.OpenCodeClientError
 import ai.opencode.server.OpenCodeServer
+import ai.opencode.server.drawerName
 import ai.opencode.server.model.OpenCodeHomeSnapshot
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
@@ -21,6 +22,15 @@ import kotlin.time.Duration.Companion.seconds
 
 class ServerSwitchingTests {
     @get:Rule val isolation = TestIsolationRule()
+
+    @Test
+    fun matchingComputerNamesStayDistinctWhenRecencyChanges() {
+        val a = OpenCodeServer(url = "https://a.opentunnel.xyz", username = "opencode", password = "a", name = "Studio")
+        val b = OpenCodeServer(url = "https://b.opentunnel.xyz", username = "opencode", password = "b", name = "Studio")
+        assertEquals("Studio", a.drawerName(listOf(a)))
+        assertEquals("Studio · 1", a.drawerName(listOf(b, a)))
+        assertEquals("Studio · 2", b.drawerName(listOf(a, b)))
+    }
 
     private val snapshot = OpenCodeHomeSnapshot(projects = emptyList(), sessions = emptyList(), activeSessionIDs = emptySet())
 
@@ -47,8 +57,8 @@ class ServerSwitchingTests {
     fun theDrawerTitleDimsOnlyOnAConfirmedOutageAndItsMenuOffersTryAgain() {
         val one = DrawerTitle.Presentation(serverCount = 1, status = ConnectionStatus.connected)
         assertTrue(
-            "One server, all well: just the name",
-            !one.isDimmed && !one.hasMenu && one.accessibilityValue.isEmpty() && one.accessibilityHint == null,
+            "Manage Servers is available from the first computer",
+            !one.isDimmed && one.hasMenu && !one.listsServers && one.accessibilityHint == "Show your servers",
         )
         val several = DrawerTitle.Presentation(serverCount = 3, status = ConnectionStatus.connected)
         assertTrue(!several.isDimmed && several.hasMenu && several.listsServers && !several.offersTryAgain)
@@ -57,7 +67,7 @@ class ServerSwitchingTests {
         for (count in listOf(1, 3)) {
             val reconnecting = DrawerTitle.Presentation(serverCount = count, status = ConnectionStatus.reconnecting)
             assertTrue("A reconnect earns nothing", !reconnecting.isDimmed && !reconnecting.offersTryAgain)
-            assertTrue(reconnecting.hasMenu == (count > 1) && reconnecting.accessibilityValue == "Reconnecting")
+            assertTrue(reconnecting.hasMenu && reconnecting.accessibilityValue == "Reconnecting")
 
             val offline = DrawerTitle.Presentation(serverCount = count, status = ConnectionStatus.disconnected)
             assertTrue("An outage dims it; Try Again is in its menu", offline.isDimmed && offline.hasMenu && offline.offersTryAgain)
@@ -104,7 +114,7 @@ class ServerSwitchingTests {
 
         store.send(HomeFeature.Action.ConnectionLost)
         assertEquals(ConnectionStatus.reconnecting, store.state.connectionStatus)
-        assertTrue("A blip shows nothing", !title().isDimmed && !title().hasMenu && title().issue == null)
+        assertTrue("A blip leaves the menu unchanged", !title().isDimmed && title().hasMenu && title().issue == null)
         store.send(HomeFeature.Action.ConnectionLost)
         assertEquals("A second failure inside the grace isn't an outage yet", ConnectionStatus.reconnecting, store.state.connectionStatus)
         clock.advance(ServerFlowTunables.grace.seconds)

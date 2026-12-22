@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Alt</string>
     <string name="settings_notifications_level_attention">Bert tá ið brúk er fyri mær</string>
     <string name="settings_notifications_off_footer">Fá eina fráboðan, tá ið ein seta endar, setir ein spurning ella krevur loyvi.</string>
-    <string name="settings_notifications_blocked_footer">Fráboðanir eru sløktar fyri OpenCode í Android-innstillingunum.</string>
+    <string name="settings_notifications_blocked_footer">Fráboðanir eru sløktar fyri OpenWork í Android-innstillingunum.</string>
     <string name="settings_notifications_unsupported_footer">Hesin ambætarin stuðlar ikki fráboðanum. Dagfør OpenCode á tíni teldu.</string>
     <string name="settings_notifications_open_android_settings">Opna Android-innstillingar</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">Set samband við %1$s</string>
     <string name="settings_connections_methods_description">Vel, hvussu tú vilt seta samband við %1$s.</string>
     <string name="settings_connections_environment_only">%1$s er sett upp við umhvørvisvariablum á %2$s. Einki er at seta samband við frá hesi %3$s.</string>
-    <string name="settings_connections_key_description">Skriva tín %1$s API lykil fyri at brúka %1$s modell í OpenCode.</string>
+    <string name="settings_connections_key_description">Skriva tín %1$s API lykil fyri at brúka %1$s modell í OpenWork.</string>
     <string name="settings_connections_key_label">%1$s API lykil</string>
     <string name="settings_connections_continue">Halt fram</string>
     <string name="settings_connections_skip">Leyp um</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Eingin paringarleinkja er á klippiborðinum. Avrita leinkjuna, sum opencode pair vísir, og royn aftur.</string>
     <string name="settings_pairing_point_camera">Vend myndatólinum móti QR-kotuni</string>
     <string name="settings_pairing_paste_link">Set paringarleinkju inn</string>
-    <string name="settings_pairing_computer_hint">Opna innstillingarnar í OpenCode → Paring á telduni, ella koyr %1$s í eini farstøð.</string>
+    <string name="settings_pairing_computer_hint">Opna innstillingarnar í OpenWork / OpenCode → Paring á telduni, ella koyr %1$s í eini farstøð.</string>
 </resources>

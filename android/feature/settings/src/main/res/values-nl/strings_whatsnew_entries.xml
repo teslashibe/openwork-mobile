@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App-acties en snelkoppelingen</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Start een oproep of sessie, of verstuur een bericht, via app-acties van Google Assistent, app-snelkoppelingen of snelle instellingen.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Houd het app-pictogram ingedrukt voor je recente sessies.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Zeg “Hey Google, start een spraakoproep in OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Zeg “Hey Google, start een spraakoproep in OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Statusbol</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Verzenden vanuit het deelmenu</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Deel iets met OpenCode, kies een sessie, voeg een bericht toe en verstuur het zonder de app te openen.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Deel iets met OpenWork, kies een sessie, voeg een bericht toe en verstuur het zonder de app te openen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Je recente sessies staan op de bovenste rij van het deelmenu.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON-bestanden en exports worden als bestanden bijgevoegd, met behoud van hun naam.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Doorgaan in OpenCode opent de sessie met wat je hebt gedeeld in het berichtveld.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Doorgaan in OpenWork opent de sessie met wat je hebt gedeeld in het berichtveld.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Lukt verzenden niet? Met Later verzenden wordt het verstuurd zodra je de app weer opent.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Deel een schermafbeelding met OpenCode, typ een vraag en tik op Verzenden</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Deel een schermafbeelding met OpenWork, typ een vraag en tik op Verzenden</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Toetsenbord schuift mee met het zijmenu</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Oproep starten kan een oproep starten in een gekozen of nieuwe sessie. Standaard wordt de laatst bekeken sessie gebruikt.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Kies uit je vastgezette en recente sessies; de tegel toont de huidige titel van de sessie.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Tegels openen alleen de app: er wordt niets verzonden totdat je spreekt of typt.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Open Snelle instellingen, tik op Bewerken en sleep de tegel Sessie openen van OpenCode naar de gewenste plek</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Open Snelle instellingen, tik op Bewerken en sleep de tegel Sessie openen van OpenWork naar de gewenste plek</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Geen toetsenbord over instellingen</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Openingsanimatie</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Als de app volledig opnieuw start, krimpt het OpenCode-logo even en ontvouwt het zich naar je sessie.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Als de app volledig opnieuw start, krimpt het OpenWork-logo even en ontvouwt het zich naar je sessie.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Sleep een sessie om die vast te zetten</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Eenvoudig opstarten</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode opent met een eenvoudig scherm en gaat direct naar je sessie zodra die klaar is, zonder laadanimatie.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork opent met een eenvoudig scherm en gaat direct naar je sessie zodra die klaar is, zonder laadanimatie.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Zachtere oproepgeluiden</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Stabielere serververbindingen</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode probeert alle adressen van een server tegelijk en gebruikt het eerste dat reageert. Zo maakt de app opnieuw verbinding als je van huis gaat, zonder je VPN uit en aan te zetten.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork probeert alle adressen van een server tegelijk en gebruikt het eerste dat reageert. Zo maakt de app opnieuw verbinding als je van huis gaat, zonder je VPN uit en aan te zetten.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Een adres dat op je thuisnetwerk werkte, wordt elders niet meer als eerste geprobeerd.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Bij een korte onderbreking, het ontgrendelen van je %1$s of het omlaag vegen van Snelle instellingen flitst er geen banner meer in beeld. Opnieuw verbinden verschijnt na een paar seconden en Offline na ongeveer 12, of na 4 als je %1$s geen netwerk heeft.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Open een sessie op een via Tailscale gekoppelde server, zet wifi uit en werk verder</string>

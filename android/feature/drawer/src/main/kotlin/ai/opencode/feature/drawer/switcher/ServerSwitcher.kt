@@ -28,7 +28,10 @@ fun switchableServers(current: OpenCodeServer, saved: List<OpenCodeServer>): Lis
  * used.
  */
 fun drawerTitleServers(current: OpenCodeServer, saved: List<OpenCodeServer>): List<OpenCodeServer> =
-    switchableServers(current, saved).sortedWith { a, b -> localizedStandardCompare(a.friendlyName, b.friendlyName) }
+    switchableServers(current, saved).sortedWith { a, b ->
+        localizedStandardCompare(a.friendlyName, b.friendlyName).takeIf { it != 0 }
+            ?: a.persistenceID.compareTo(b.persistenceID)
+    }
 
 /** Finder-like ordering: runs of digits compare by value, text by the locale's collator. */
 internal fun localizedStandardCompare(a: String, b: String): Int {
@@ -73,7 +76,7 @@ object DrawerTitle {
     data class Presentation(
         /** A confirmed outage of the server in use; not a reconnect or a switch. */
         val isDimmed: Boolean,
-        /** A pull-down: with several servers always, with one only while offline. */
+        /** The first computer's menu is also the way to add the next one. */
         val hasMenu: Boolean,
         val listsServers: Boolean,
         val offersTryAgain: Boolean,
@@ -100,7 +103,7 @@ object DrawerTitle {
                 val listsServers = serverCount > 1
                 val offersTryAgain = status == HomeConnectionFeature.State.ConnectionStatus.disconnected && !rejected
                 val offersEdit = rejected
-                val hasMenu = listsServers || offersTryAgain || offersEdit
+                val hasMenu = serverCount > 0 || offersTryAgain || offersEdit
                 return Presentation(
                     isDimmed = status == HomeConnectionFeature.State.ConnectionStatus.disconnected && switchingTo == null,
                     hasMenu = hasMenu,
@@ -112,7 +115,8 @@ object DrawerTitle {
                     accessibilityHint = when {
                         listsServers -> localized(R.string.drawer_server_show_servers_hint)
                         offersEdit -> localized(R.string.drawer_server_offer_edit_hint)
-                        hasMenu -> localized(R.string.drawer_server_offer_try_again_hint)
+                        offersTryAgain -> localized(R.string.drawer_server_offer_try_again_hint)
+                        hasMenu -> localized(R.string.drawer_server_show_servers_hint)
                         else -> null
                     },
                 )

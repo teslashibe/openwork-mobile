@@ -80,7 +80,7 @@
     <string name="server_error_archiving_unsupported">Ten serwer nie obsługuje archiwizacji. Zaktualizuj OpenCode na swoim komputerze.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nie ma dostępu do urządzeń w sieci lokalnej. W ustawieniach włącz uprawnienie „Urządzenia w pobliżu” dla OpenCode i spróbuj ponownie.</string>
+    <string name="server_local_network_denied">OpenWork nie ma dostępu do urządzeń w sieci lokalnej. W ustawieniach włącz uprawnienie „Urządzenia w pobliżu” dla OpenWork i spróbuj ponownie.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesja bez tytułu</string>
@@ -125,7 +125,7 @@
     <string name="server_error_load_server_details">Nie udało się wczytać szczegółów serwera</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Ten kod parowania wygasł lub został już użyty. Linki parowania są jednorazowe i szybko wygasają — podglądy linków w Wiadomościach lub na Slacku mogą je wykorzystać. Uzyskaj nowy kod w sekcji Ustawienia › Parowanie w OpenCode Desktop albo uruchom `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Ten kod parowania wygasł lub został już użyty. Linki parowania są jednorazowe i szybko wygasają — podglądy linków w Wiadomościach lub na Slacku mogą je wykorzystać. Uzyskaj nowy kod w sekcji Ustawienia › Parowanie w OpenWork / OpenCode Desktop albo uruchom `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Nie udało się sparować, bo ten serwer nie obsługuje linków parowania. Zaktualizuj OpenCode Desktop lub CLI na komputerze albo wpisz adres serwera ręcznie.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

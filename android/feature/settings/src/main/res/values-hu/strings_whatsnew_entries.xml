@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Alkalmazásműveletek és parancsikonok</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Indítson hívást vagy munkamenetet, illetve küldjön üzenetet a Google Asszisztens alkalmazásműveleteivel, parancsikonokkal vagy a gyorsbeállításokból.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Tartsa nyomva az alkalmazás ikonját a legutóbbi munkamenetekhez.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Mondja: „Hey Google, indíts hanghívást az OpenCode-ban”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Mondja: „Hey Google, indíts hanghívást az OpenWork-ban”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Állapotjelző gömb</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Küldés a megosztási panelről</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Osszon meg bármit az OpenCode-dal, válasszon munkamenetet, írjon üzenetet, és küldje el az alkalmazás megnyitása nélkül.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Osszon meg bármit az OpenWork-dal, válasszon munkamenetet, írjon üzenetet, és küldje el az alkalmazás megnyitása nélkül.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">A legutóbbi munkamenetek a megosztási panel felső sorában jelennek meg.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">A JSON-fájlok és exportok fájlként, változatlan névvel csatolódnak.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">A Folytatás az OpenCode-ban megnyitja a munkamenetet, a megosztott tartalommal az üzenetmezőben.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">A Folytatás az OpenWork-ban megnyitja a munkamenetet, a megosztott tartalommal az üzenetmezőben.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ha a küldés nem sikerül, a Küldés később az alkalmazás következő megnyitásakor küldi el.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Osszon meg egy képernyőképet az OpenCode-dal, írjon hozzá kérdést, majd koppintson a Küldés gombra</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Osszon meg egy képernyőképet az OpenWork-dal, írjon hozzá kérdést, majd koppintson a Küldés gombra</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Az oldalmenüvel csúszó billentyűzet</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">A Hívás indítása egy kiválasztott vagy új munkamenetben indíthat hívást. Alapértelmezés szerint a legutóbb megtekintett munkamenetet hívja.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Válasszon a rögzített és legutóbbi munkamenetek közül; a csempén a munkamenet aktuális címe látható.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">A csempék csak az alkalmazást nyitják meg: semmit sem küldenek el, amíg nem beszél vagy gépel.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Nyissa meg a gyorsbeállításokat, koppintson a Szerkesztés gombra, és húzza a helyére az OpenCode Munkamenet megnyitása csempéjét</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Nyissa meg a gyorsbeállításokat, koppintson a Szerkesztés gombra, és húzza a helyére az OpenWork Munkamenet megnyitása csempéjét</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">A billentyűzet nem takarja a beállításokat</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Kibomló indítóanimáció</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Az alkalmazás teljes indításakor az OpenCode emblémája összehúzódik, majd a munkamenetté bomlik ki.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Az alkalmazás teljes indításakor az OpenWork emblémája összehúzódik, majd a munkamenetté bomlik ki.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Munkamenet rögzítése húzással</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Egyszerű indítás</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">Az OpenCode egyszerű képernyővel indul, majd amint a munkamenet készen áll, betöltési animáció nélkül rögtön átvált rá.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">Az OpenWork egyszerű képernyővel indul, majd amint a munkamenet készen áll, betöltési animáció nélkül rögtön átvált rá.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Lágyabb híváshangok</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilabb kiszolgálókapcsolat</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">Az OpenCode egyszerre próbálja a kiszolgáló összes címét, és az elsőként válaszolót használja. Így otthonról elindulva a VPN ki-be kapcsolása nélkül is újracsatlakozik.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">Az OpenWork egyszerre próbálja a kiszolgáló összes címét, és az elsőként válaszolót használja. Így otthonról elindulva a VPN ki-be kapcsolása nélkül is újracsatlakozik.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Az otthoni hálózaton működő címet máshol már nem próbálja elsőként.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Rövid megszakadás, a %1$s feloldása vagy a Gyorsbeállítások lehúzása esetén már nem villan fel figyelmeztető sáv. Az Újracsatlakozás néhány másodperc után jelenik meg, a Nincs kapcsolat pedig körülbelül 12, illetve 4 másodperc után, ha a %1$s nem csatlakozik hálózathoz.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Egy Tailscale-lel párosított kiszolgáló nyitott munkamenetében kapcsolja ki a Wi-Fi-t, és dolgozzon tovább</string>

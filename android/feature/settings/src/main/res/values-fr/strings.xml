@@ -57,7 +57,7 @@
     <string name="settings_notifications_level_all">Tout</string>
     <string name="settings_notifications_level_attention">Seulement quand on a besoin de moi</string>
     <string name="settings_notifications_off_footer">Recevez une notification quand une session se termine, pose une question ou demande une autorisation.</string>
-    <string name="settings_notifications_blocked_footer">Les notifications sont désactivées pour OpenCode dans les paramètres Android.</string>
+    <string name="settings_notifications_blocked_footer">Les notifications sont désactivées pour OpenWork dans les paramètres Android.</string>
     <string name="settings_notifications_unsupported_footer">Ce serveur ne prend pas en charge les notifications. Mettez à jour OpenCode sur votre ordinateur.</string>
     <string name="settings_notifications_open_android_settings">Ouvrir les paramètres Android</string>
 
@@ -129,7 +129,7 @@
     <string name="settings_connections_connect_title">Connecter %1$s</string>
     <string name="settings_connections_methods_description">Choisissez comment connecter %1$s.</string>
     <string name="settings_connections_environment_only">%1$s est configuré avec des variables d’environnement sur %2$s. Il n’y a rien à connecter depuis votre %3$s.</string>
-    <string name="settings_connections_key_description">Saisissez votre clé API %1$s pour utiliser les modèles %1$s dans OpenCode.</string>
+    <string name="settings_connections_key_description">Saisissez votre clé API %1$s pour utiliser les modèles %1$s dans OpenWork.</string>
     <string name="settings_connections_key_label">Clé API %1$s</string>
     <string name="settings_connections_continue">Continuer</string>
     <string name="settings_connections_skip">Passer</string>
@@ -323,5 +323,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Le presse-papiers ne contient pas de lien de couplage. Copiez le lien affiché par opencode pair, puis réessayez.</string>
     <string name="settings_pairing_point_camera">Pointez la caméra vers le code QR</string>
     <string name="settings_pairing_paste_link">Coller le lien de couplage</string>
-    <string name="settings_pairing_computer_hint">Sur votre ordinateur, ouvrez les paramètres d’OpenCode → Couplage, ou exécutez %1$s dans un terminal.</string>
+    <string name="settings_pairing_computer_hint">Sur votre ordinateur, ouvrez les paramètres d’OpenWork / OpenCode → Couplage, ou exécutez %1$s dans un terminal.</string>
 </resources>

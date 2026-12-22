@@ -4,7 +4,7 @@
 <dict>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)ai.opencode.mobilecode.controls</string>
+		<string>$(AppIdentifierPrefix)com.makesmores.openwork.mobile.controls</string>
 	</array>
 </dict>
 </plist>

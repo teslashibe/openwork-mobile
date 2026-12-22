@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">މި ސަރވަރއިން އާކައިވްކުރުމަށް ސަޕޯޓެއް ނުކުރޭ. ކޮމްޕިއުޓަރުގައިވާ OpenCode އަޕްޑޭޓްކުރައްވާ.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">ތިބާގެ ލޯކަލް ނެޓްވޯކުގައިވާ ޑިވައިސްތަކާ ގުޅުމުގެ ހުއްދަ OpenCode އަކަށް ނެތް. ސެޓިންގްސްއިން OpenCode އަށް ކައިރީގައިވާ ޑިވައިސްތައް އޮންކުރުމަށްފަހު، އަލުން ޖައްސަވާ.</string>
+    <string name="server_local_network_denied">ތިބާގެ ލޯކަލް ނެޓްވޯކުގައިވާ ޑިވައިސްތަކާ ގުޅުމުގެ ހުއްދަ OpenWork އަކަށް ނެތް. ސެޓިންގްސްއިން OpenWork އަށް ކައިރީގައިވާ ޑިވައިސްތައް އޮންކުރުމަށްފަހު، އަލުން ޖައްސަވާ.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">ސުރުޚީއެއް ނެތް ސެޝަން</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">ސަރވަރގެ ތަފްޞީލު ލޯޑް ނުކުރެވުނު</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">މި ޕެއަރިންގ ކޯޑުގެ މުއްދަތު ހަމަވެއްޖެ ނުވަތަ ކުރިން ބޭނުންކޮށްފި. ޕެއަރިންގ ލިންކްތައް މަސައްކަތްކުރާނީ އެއްފަހަރު އަދި އަވަހަށް މުއްދަތު ހަމަވާނެ—Messages ނުވަތަ Slack ގައި ދައްކާ ލިންކް ޕްރިވިއުތަކުން ވެސް އެ ބޭނުންކުރެވިދާނެ. OpenCode Desktop ގެ ސެޓިންގްސް › ޕެއަރިންގ އިން އާ ކޯޑެއް ހޯދާ ނުވަތަ `opencode pair --remote` ހިންގާ.</string>
+    <string name="server_error_pairing_expired">މި ޕެއަރިންގ ކޯޑުގެ މުއްދަތު ހަމަވެއްޖެ ނުވަތަ ކުރިން ބޭނުންކޮށްފި. ޕެއަރިންގ ލިންކްތައް މަސައްކަތްކުރާނީ އެއްފަހަރު އަދި އަވަހަށް މުއްދަތު ހަމަވާނެ—Messages ނުވަތަ Slack ގައި ދައްކާ ލިންކް ޕްރިވިއުތަކުން ވެސް އެ ބޭނުންކުރެވިދާނެ. OpenWork / OpenCode Desktop ގެ ސެޓިންގްސް › ޕެއަރިންގ އިން އާ ކޯޑެއް ހޯދާ ނުވަތަ `opencode pair --remote` ހިންގާ.</string>
     <string name="server_error_pairing_unsupported">މި ސަރވަރއިން ޕެއަރިންގ ލިންކްތަކަށް ސަޕޯޓް ނުކުރާތީ ޕެއަރ ނުކުރެވުނު. ކޮމްޕިއުޓަރުގައި ހުރި OpenCode Desktop ނުވަތަ CLI އަޕްޑޭޓް ކުރޭ، ނުވަތަ ސަރވަރ އަމިއްލައަށް ޖަހާ.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s نال پیئر کریے؟</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s ازمائے گا تے پہلاں جواب دین والے پتے تے سوئچ کر لوے گا۔</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s نال پیئر کرے گا تے اُس تے سوئچ کر لوے گا۔</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s تے %2$s ازمائے گا تے جو پہلاں جواب دیوے گا اُس تے سوئچ کر لوے گا۔</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s، تے %2$s ازمائے گا تے جو پہلاں جواب دیوے گا اُس تے سوئچ کر لوے گا۔</string>
+    <string name="app_pairing_confirm_try_one">OpenWork %1$s ازمائے گا تے پہلاں جواب دین والے پتے تے سوئچ کر لوے گا۔</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork %1$s نال پیئر کرے گا تے اُس تے سوئچ کر لوے گا۔</string>
+    <string name="app_pairing_confirm_try_two">OpenWork %1$s تے %2$s ازمائے گا تے جو پہلاں جواب دیوے گا اُس تے سوئچ کر لوے گا۔</string>
+    <string name="app_pairing_confirm_try_many">OpenWork %1$s، تے %2$s ازمائے گا تے جو پہلاں جواب دیوے گا اُس تے سوئچ کر لوے گا۔</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s دیاں محفوظ لاگ ان تفصیلاں بدلیاں جا سکدیاں نیں۔</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

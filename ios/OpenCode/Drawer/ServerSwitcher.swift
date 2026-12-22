@@ -17,7 +17,7 @@ enum DrawerTitle {
   struct Presentation: Equatable {
     /// A confirmed outage of the server in use; not a reconnect or a switch.
     var isDimmed: Bool
-    /// A pull-down: with several servers always, with one only while offline.
+    /// The first computer's menu is also the way to add the next one.
     var hasMenu: Bool
     var listsServers: Bool
     var offersTryAgain: Bool
@@ -42,16 +42,30 @@ enum DrawerTitle {
       listsServers = serverCount > 1
       offersTryAgain = status == .disconnected && !rejected
       offersEdit = rejected
-      hasMenu = listsServers || offersTryAgain || offersEdit
+      hasMenu = serverCount > 0 || offersTryAgain || offersEdit
       accessibilityValue = switchingTo.map { "Connecting to \($0)" } ?? issue ?? ""
       accessibilityHint = listsServers ? "Shows your servers"
         : offersEdit ? "Offers to edit the server"
-        : hasMenu ? "Offers to try again" : nil
+        : offersTryAgain ? "Offers to try again"
+        : hasMenu ? "Shows your servers" : nil
     }
   }
 }
 
 nonisolated extension OpenCodeServer {
+  func precedesInMenu(_ other: OpenCodeServer) -> Bool {
+    let order = friendlyName.localizedStandardCompare(other.friendlyName)
+    return order == .orderedSame ? persistenceID < other.persistenceID : order == .orderedAscending
+  }
+
+  /// Two tunnels can report the same computer name. Saved order changes on each switch.
+  func drawerName(among servers: [OpenCodeServer]) -> String {
+    let label = friendlyName
+    let matches = servers.filter { $0.friendlyName == label }.map(\.persistenceID)
+    guard matches.count > 1, let index = matches.sorted().firstIndex(of: persistenceID) else { return label }
+    return "\(label) · \(index + 1)"
+  }
+
   /// A name to show, never an address: the user's name, else the machine's
   /// from a tailnet or Bonjour address, else the address in use when it's a
   /// name ("my-mac" → "My Mac"). An IP the server hasn't named reads as

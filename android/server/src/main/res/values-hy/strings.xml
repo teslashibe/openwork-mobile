@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Այս սերվերը չի աջակցում արխիվացմանը։ Թարմացրեք OpenCode-ը ձեր համակարգչում։</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode-ին թույլատրված չէ կապվել ձեր տեղական ցանցի սարքերին։ Կարգավորումներում OpenCode-ի համար միացրեք «Մոտակա սարքեր» թույլտվությունը և կրկին փորձեք։</string>
+    <string name="server_local_network_denied">OpenWork-ին թույլատրված չէ կապվել ձեր տեղական ցանցի սարքերին։ Կարգավորումներում OpenWork-ի համար միացրեք «Մոտակա սարքեր» թույլտվությունը և կրկին փորձեք։</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Անանուն նիստ</string>

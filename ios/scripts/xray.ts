@@ -20,7 +20,7 @@ const PREFERRED_TMP_ROOT = '/private/var/folders/4t/_jnrck017r5f_jttbc19b7s40000
 const TMP_ROOT = existsSync(PREFERRED_TMP_ROOT) ? PREFERRED_TMP_ROOT : join(tmpdir(), 'opencode')
 const CAPTURES_DIR = join(TMP_ROOT, 'xray-captures')
 const DEFAULT_VIEWER_PORT = 4895
-const BUNDLE_ID = 'ai.opencode.mobilecode'
+const BUNDLE_ID = 'com.makesmores.openwork.mobile'
 
 function resolveDefaultTuneUrl(): string {
   if (process.env.TUNE_URL) return process.env.TUNE_URL.replace(/\/$/, '')

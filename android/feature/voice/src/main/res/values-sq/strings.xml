@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Thirrjet</string>
-    <string name="voice_notification_channel_description">Thirrjet në vazhdim në OpenCode</string>
+    <string name="voice_notification_channel_description">Thirrjet në vazhdim në OpenWork</string>
     <string name="voice_notification_connecting">Po lidhet…</string>
     <string name="voice_notification_reconnecting">Po rilidhet…</string>
     <string name="voice_notification_call_ended">Thirrja përfundoi</string>

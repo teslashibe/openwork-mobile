@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Berpasangan dengan %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode akan mencuba %1$s dan beralih ke alamat pertama yang memberi respons.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode akan berpasangan dengan %1$s dan beralih kepadanya.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode akan mencuba %1$s dan %2$s dan beralih ke alamat pertama yang memberi respons.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode akan mencuba %1$s, dan %2$s dan beralih ke alamat pertama yang memberi respons.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork akan mencuba %1$s dan beralih ke alamat pertama yang memberi respons.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork akan berpasangan dengan %1$s dan beralih kepadanya.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork akan mencuba %1$s dan %2$s dan beralih ke alamat pertama yang memberi respons.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork akan mencuba %1$s, dan %2$s dan beralih ke alamat pertama yang memberi respons.</string>
     <string name="app_pairing_confirm_replaces">%1$s Maklumat log masuk yang disimpan untuk %2$s mungkin diganti.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Disambungkan ke %1$s</string>
-    <string name="app_pairing_invalid_code">Itu bukan kod pemasangan OpenCode. Buka Tetapan › Memasangkan dalam OpenCode Desktop atau jalankan opencode pair --remote, kemudian imbas kod QR atau tampal pautan.</string>
+    <string name="app_pairing_invalid_code">Itu bukan kod pemasangan OpenCode. Buka Tetapan › Memasangkan dalam OpenWork / OpenCode Desktop atau jalankan opencode pair --remote, kemudian imbas kod QR atau tampal pautan.</string>
     <string name="app_pairing_unusable_address">Tidak dapat menggunakan “%1$s” daripada kod pemasangan ini: ia %2$s.</string>
-    <string name="app_pairing_loopback">Pelayan itu hanya mendengar pada localhost, jadi %1$s ini tidak dapat mencapainya. Buka Tetapan › Memasangkan dalam OpenCode Desktop atau jalankan opencode pair --remote untuk menyambung dari mana-mana rangkaian.</string>
+    <string name="app_pairing_loopback">Pelayan itu hanya mendengar pada localhost, jadi %1$s ini tidak dapat mencapainya. Buka Tetapan › Memasangkan dalam OpenWork / OpenCode Desktop atau jalankan opencode pair --remote untuk menyambung dari mana-mana rangkaian.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Pelayan yang anda kongsikan item kepadanya tidak lagi disimpan pada peranti ini. Sambung semula, kemudian kongsi lagi.</string>

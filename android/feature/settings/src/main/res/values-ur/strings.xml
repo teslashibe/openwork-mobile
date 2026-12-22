@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">سب کچھ</string>
     <string name="settings_notifications_level_attention">صرف جب میری ضرورت ہو</string>
     <string name="settings_notifications_off_footer">جب کوئی سیشن مکمل ہو، سوال پوچھے یا اجازت درکار ہو تو اطلاع حاصل کریں۔</string>
-    <string name="settings_notifications_blocked_footer">Android کی ترتیبات میں OpenCode کے لیے اطلاعات آف ہیں۔</string>
+    <string name="settings_notifications_blocked_footer">Android کی ترتیبات میں OpenWork کے لیے اطلاعات آف ہیں۔</string>
     <string name="settings_notifications_unsupported_footer">یہ سرور اطلاعات کو سپورٹ نہیں کرتا۔ اپنے کمپیوٹر پر OpenCode اپ ڈیٹ کریں۔</string>
     <string name="settings_notifications_open_android_settings">Android ترتیبات کھولیں</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">%1$s منسلک کریں</string>
     <string name="settings_connections_methods_description">منتخب کریں کہ %1$s کو کیسے منسلک کرنا ہے۔</string>
     <string name="settings_connections_environment_only">%1$s کو %2$s پر انوائرنمنٹ ویری ایبلز کے ساتھ سیٹ اپ کیا گیا ہے۔ اس %3$s سے منسلک کرنے کے لیے کچھ نہیں ہے۔</string>
-    <string name="settings_connections_key_description">OpenCode میں %1$s ماڈلز استعمال کرنے کے لیے اپنی %1$s API کلید درج کریں۔</string>
+    <string name="settings_connections_key_description">OpenWork میں %1$s ماڈلز استعمال کرنے کے لیے اپنی %1$s API کلید درج کریں۔</string>
     <string name="settings_connections_key_label">%1$s API کلید</string>
     <string name="settings_connections_continue">جاری رکھیں</string>
     <string name="settings_connections_skip">چھوڑیں</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">آپ کے کلپ بورڈ میں جوڑنے کا کوئی لنک نہیں ہے۔ وہ لنک کاپی کریں جو opencode pair دکھاتا ہے، پھر دوبارہ کوشش کریں۔</string>
     <string name="settings_pairing_point_camera">اپنا کیمرہ QR کوڈ کی طرف کریں</string>
     <string name="settings_pairing_paste_link">جوڑنے کا لنک چسپاں کریں</string>
-    <string name="settings_pairing_computer_hint">اپنے کمپیوٹر پر OpenCode کی ترتیبات ← جوڑنا کھولیں، یا ٹرمینل میں %1$s چلائیں۔</string>
+    <string name="settings_pairing_computer_hint">اپنے کمپیوٹر پر OpenWork / OpenCode کی ترتیبات ← جوڑنا کھولیں، یا ٹرمینل میں %1$s چلائیں۔</string>
 </resources>

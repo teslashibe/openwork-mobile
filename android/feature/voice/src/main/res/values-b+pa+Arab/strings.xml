@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">کالاں</string>
-    <string name="voice_notification_channel_description">جاری OpenCode کالاں</string>
+    <string name="voice_notification_channel_description">جاری OpenWork کالاں</string>
     <string name="voice_notification_connecting">جڑ رہیا اے…</string>
     <string name="voice_notification_reconnecting">فیر جڑ رہیا اے…</string>
     <string name="voice_notification_call_ended">کال مُک گئی</string>

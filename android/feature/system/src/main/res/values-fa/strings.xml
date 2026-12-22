@@ -16,29 +16,29 @@
     <!-- Shortcuts and Ask OpenCode -->
     <string name="system_session_type_name">جلسه</string>
     <string name="system_project_type_name">پروژه</string>
-    <string name="system_intent_open_session_description">یک جلسه را در OpenCode باز می‌کند.</string>
-    <string name="system_intent_new_session_description">یک جلسه جدید در OpenCode شروع می‌کند.</string>
+    <string name="system_intent_open_session_description">یک جلسه را در OpenWork باز می‌کند.</string>
+    <string name="system_intent_new_session_description">یک جلسه جدید در OpenWork شروع می‌کند.</string>
     <string name="system_intent_start_voice_call_title">شروع تماس صوتی</string>
-    <string name="system_intent_start_voice_call_description">یک تماس صوتی با OpenCode در یک جلسه شروع می‌کند. اگر جلسه‌ای انتخاب نشود، تماس در آخرین جلسه‌ای که دیده‌اید شروع می‌شود.</string>
+    <string name="system_intent_start_voice_call_description">یک تماس صوتی با OpenWork در یک جلسه شروع می‌کند. اگر جلسه‌ای انتخاب نشود، تماس در آخرین جلسه‌ای که دیده‌اید شروع می‌شود.</string>
     <string name="system_intent_background_call_title">شروع تماس صوتی در پس‌زمینه</string>
-    <string name="system_intent_background_call_description">بدون باز کردن برنامه یک تماس صوتی با OpenCode شروع می‌کند. تماس در نوار وضعیت و صفحه قفل نمایش داده می‌شود.</string>
+    <string name="system_intent_background_call_description">بدون باز کردن برنامه یک تماس صوتی با OpenWork شروع می‌کند. تماس در نوار وضعیت و صفحه قفل نمایش داده می‌شود.</string>
     <string name="system_delivery_type_name">نحوه ارسال</string>
     <string name="system_delivery_steer">هدایت</string>
     <string name="system_delivery_queue">افزودن به صف</string>
-    <string name="system_ask_title">از OpenCode بپرسید</string>
-    <string name="system_ask_description">بدون باز کردن برنامه پیامی به یک جلسه OpenCode ارسال می‌کند.</string>
+    <string name="system_ask_title">از OpenWork بپرسید</string>
+    <string name="system_ask_description">بدون باز کردن برنامه پیامی به یک جلسه OpenWork ارسال می‌کند.</string>
     <string name="system_ask_message_title">پیام</string>
-    <string name="system_ask_message_placeholder">OpenCode چه کاری انجام دهد؟</string>
+    <string name="system_ask_message_placeholder">OpenWork چه کاری انجام دهد؟</string>
     <string name="system_ask_session_title">جلسه</string>
     <string name="system_ask_started_new_session">جلسه جدیدی در %1$s شروع شد</string>
     <string name="system_ask_queued_for">برای «%1$s» در صف قرار گرفت</string>
     <string name="system_ask_sent_to">به «%1$s» ارسال شد</string>
     <string name="system_ask_your_session">جلسه شما</string>
-    <string name="system_ask_no_server">ابتدا OpenCode را باز کنید و به یک سرور متصل شوید.</string>
-    <string name="system_ask_no_project">ابتدا OpenCode را باز کنید و یک جلسه شروع کنید.</string>
+    <string name="system_ask_no_server">ابتدا OpenWork را باز کنید و به یک سرور متصل شوید.</string>
+    <string name="system_ask_no_project">ابتدا OpenWork را باز کنید و یک جلسه شروع کنید.</string>
     <string name="system_ask_empty_message">چیزی برای ارسال وجود ندارد.</string>
     <!-- The server's error message follows. -->
-    <string name="system_ask_send_failed">ارسال به OpenCode ممکن نشد. %1$s</string>
+    <string name="system_ask_send_failed">ارسال به OpenWork ممکن نشد. %1$s</string>
 
     <!-- Live Updates: voice call -->
     <string name="system_call_muted">بی‌صدا</string>
@@ -139,11 +139,11 @@
     <string name="system_push_action_reply">پاسخ</string>
     <string name="system_push_action_open">باز کردن</string>
     <string name="system_push_hint_answer">پاسخ خود را بنویسید</string>
-    <string name="system_push_hint_reply">پاسخ به OpenCode</string>
+    <string name="system_push_hint_reply">پاسخ به OpenWork</string>
     <string name="system_push_send_failed">ارسال نشد. برای باز کردن جلسه ضربه بزنید.</string>
 
     <!-- Share sheet: notifications -->
-    <string name="system_share_continue_notification_body">برای ادامه در OpenCode ضربه بزنید</string>
+    <string name="system_share_continue_notification_body">برای ادامه در OpenWork ضربه بزنید</string>
 
     <!-- Share sheet -->
     <string name="system_share_your_server">سرور شما</string>
@@ -156,7 +156,7 @@
     <string name="system_share_problem_uploads_unsupported">بارگذاری فایل‌ها در %1$s ممکن نشد</string>
     <string name="system_share_problem_sign_in">ورود به %1$s ممکن نشد</string>
     <string name="system_share_problem_send">ارسال به %1$s ممکن نشد</string>
-    <string name="system_share_problem_no_credentials">برای ارسال از اینجا، یک بار OpenCode را باز کنید</string>
+    <string name="system_share_problem_no_credentials">برای ارسال از اینجا، یک بار OpenWork را باز کنید</string>
     <plurals name="system_share_image_count">
         <item quantity="one">%d تصویر</item>
         <item quantity="other">%d تصویر</item>
@@ -173,12 +173,12 @@
         <item quantity="one">%d فایل اضافه نشد</item>
         <item quantity="other">%d فایل اضافه نشد</item>
     </plurals>
-    <string name="system_share_save_failed_title">ذخیره برای OpenCode ممکن نشد</string>
-    <string name="system_share_continue_description">ادامه در OpenCode</string>
+    <string name="system_share_save_failed_title">ذخیره برای OpenWork ممکن نشد</string>
+    <string name="system_share_continue_description">ادامه در OpenWork</string>
     <string name="system_share_no_server_title">ابتدا به یک سرور متصل شوید</string>
-    <string name="system_share_no_server_message">OpenCode را باز کنید و به کامپیوتر خود متصل شوید، سپس دوباره به اشتراک بگذارید.</string>
+    <string name="system_share_no_server_message">OpenWork را باز کنید و به کامپیوتر خود متصل شوید، سپس دوباره به اشتراک بگذارید.</string>
     <string name="system_share_send_later">بعداً ارسال شود</string>
-    <string name="system_share_saved_continue">ذخیره شد. برای ادامه OpenCode را باز کنید</string>
+    <string name="system_share_saved_continue">ذخیره شد. برای ادامه OpenWork را باز کنید</string>
     <string name="system_share_loading_description">در حال بارگیری موارد اشتراک‌گذاری‌شده</string>
     <string name="system_share_image_description">تصویر</string>
     <string name="system_share_image_position_description">تصویر %1$d از %2$d</string>

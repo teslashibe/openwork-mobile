@@ -79,7 +79,7 @@ struct DictationShortcutSettingsView: View {
       } header: {
         Text("Presets")
       } footer: {
-        Text("On iPad, Full Keyboard Access in Accessibility settings may capture hardware modifier keys before OpenCode sees them.")
+        Text("On iPad, Full Keyboard Access in Accessibility settings may capture hardware modifier keys before OpenWork sees them.")
       }
 
       if shortcut != .default {

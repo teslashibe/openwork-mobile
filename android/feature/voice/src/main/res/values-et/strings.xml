@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Kõned</string>
-    <string name="voice_notification_channel_description">Käimasolevad OpenCode\'i kõned</string>
+    <string name="voice_notification_channel_description">Käimasolevad OpenWork\'i kõned</string>
     <string name="voice_notification_connecting">Ühendamine…</string>
     <string name="voice_notification_reconnecting">Taasühendamine…</string>
     <string name="voice_notification_call_ended">Kõne lõppes</string>

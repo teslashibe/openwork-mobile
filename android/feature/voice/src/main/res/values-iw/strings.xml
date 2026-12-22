@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">שיחות</string>
-    <string name="voice_notification_channel_description">שיחות OpenCode פעילות</string>
+    <string name="voice_notification_channel_description">שיחות OpenWork פעילות</string>
     <string name="voice_notification_connecting">מתחבר…</string>
     <string name="voice_notification_reconnecting">מתחבר מחדש…</string>
     <string name="voice_notification_call_ended">השיחה הסתיימה</string>

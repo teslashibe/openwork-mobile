@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Կցված պատկեր՝ %1$d՝ %2$d-ից</string>
     <string name="composer_photo_viewer_image_format">Պատկեր</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode-ի համար խոսափողի հասանելիությունն անջատված է։ Միացրեք կարգավորումներում։</string>
+    <string name="composer_dictation_microphone_denied">OpenWork-ի համար խոսափողի հասանելիությունն անջատված է։ Միացրեք կարգավորումներում։</string>
     <string name="composer_dictation_locale_unsupported">Ձեր լեզվով թելադրումը դեռ հասանելի չէ։</string>
     <string name="composer_dictation_audio_unavailable">Չհաջողվեց սկսել թելադրման ձայնային նիստը։</string>
     <string name="composer_dictation_recognizer_failed">Չհաջողվեց թելադրումը տեքստի վերածել (սխալ՝ %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Պատճառ</string>
     <string name="composer_request_failed">Հարցումը ձախողվեց</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode-ի համար տեղանքի հասանելիությունն անջատված է։ Միացրեք կարգավորումներում։</string>
+    <string name="composer_location_denied">OpenWork-ի համար տեղանքի հասանելիությունն անջատված է։ Միացրեք կարգավորումներում։</string>
     <string name="composer_location_unavailable">Չհաջողվեց որոշել ձեր տեղանքը։</string>
     <string name="composer_request_yes">Այո</string>
     <string name="composer_request_no">Ոչ</string>

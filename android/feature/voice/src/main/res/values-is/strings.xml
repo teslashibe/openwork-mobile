@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Símtöl</string>
-    <string name="voice_notification_channel_description">OpenCode-símtöl í gangi</string>
+    <string name="voice_notification_channel_description">OpenWork-símtöl í gangi</string>
     <string name="voice_notification_connecting">Tengist…</string>
     <string name="voice_notification_reconnecting">Tengist aftur…</string>
     <string name="voice_notification_call_ended">Símtali lokið</string>

@@ -31,7 +31,7 @@ nonisolated enum ShareConversation {
   /// Opens the app without asking it to do anything: the share waiting in
   /// the App Group says where to go. `SystemAction(url:)` doesn't know the
   /// host, so it routes nowhere and only the share is delivered.
-  static let continueURL = URL(string: "opencode://share")!
+  static let continueURL = URL(string: "openwork://share")!
 
   static func isContinueURL(_ url: URL) -> Bool {
     url.scheme?.lowercased() == continueURL.scheme && url.host?.lowercased() == continueURL.host

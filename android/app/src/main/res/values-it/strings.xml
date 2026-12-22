@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Associare %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode proverà %1$s e passerà al primo indirizzo che risponde.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode si assocerà a %1$s e passerà a quel server.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode proverà %1$s e %2$s e passerà al primo che risponde.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode proverà %1$s e %2$s e passerà al primo che risponde.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork proverà %1$s e passerà al primo indirizzo che risponde.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork si assocerà a %1$s e passerà a quel server.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork proverà %1$s e %2$s e passerà al primo che risponde.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork proverà %1$s e %2$s e passerà al primo che risponde.</string>
     <string name="app_pairing_confirm_replaces">%1$s Le credenziali salvate per %2$s potrebbero essere sostituite.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Connesso a %1$s</string>
-    <string name="app_pairing_invalid_code">Questo non è un codice di associazione OpenCode. Apri Impostazioni › Associazione in OpenCode Desktop o esegui opencode pair --remote, poi scansiona il codice QR o incolla il link.</string>
+    <string name="app_pairing_invalid_code">Questo non è un codice di associazione OpenCode. Apri Impostazioni › Associazione in OpenWork / OpenCode Desktop o esegui opencode pair --remote, poi scansiona il codice QR o incolla il link.</string>
     <string name="app_pairing_unusable_address">Impossibile usare “%1$s” da questo codice di associazione: %2$s.</string>
-    <string name="app_pairing_loopback">Quel server è in ascolto solo su localhost, quindi questo %1$s non può raggiungerlo. Apri Impostazioni › Associazione in OpenCode Desktop o esegui opencode pair --remote per connetterti da qualsiasi rete.</string>
+    <string name="app_pairing_loopback">Quel server è in ascolto solo su localhost, quindi questo %1$s non può raggiungerlo. Apri Impostazioni › Associazione in OpenWork / OpenCode Desktop o esegui opencode pair --remote per connetterti da qualsiasi rete.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Il server con cui hai condiviso non è più salvato su questo dispositivo. Connettiti di nuovo, poi ripeti la condivisione.</string>

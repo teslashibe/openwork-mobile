@@ -303,10 +303,11 @@ private const val LOCKED_SCALE = 0.94f
 
 /** Light status bar icons over the camera; the app's own again when it goes. */
 @Composable
-internal fun ResonanceStatusBarEffect(lightIcons: Boolean) {
+internal fun ResonanceStatusBarEffect(dark: Boolean, overCamera: Boolean) {
     val window = LocalActivity.current?.window ?: return
     val insets = remember(window) { WindowCompat.getInsetsController(window, window.decorView) }
-    val initial = remember(window) { insets.isAppearanceLightStatusBars }
-    LaunchedEffect(lightIcons) { insets.isAppearanceLightStatusBars = lightIcons }
-    DisposableEffect(window) { onDispose { insets.isAppearanceLightStatusBars = initial } }
+    DisposableEffect(window, dark, overCamera) {
+        insets.isAppearanceLightStatusBars = !dark && !overCamera
+        onDispose { insets.isAppearanceLightStatusBars = !dark }
+    }
 }

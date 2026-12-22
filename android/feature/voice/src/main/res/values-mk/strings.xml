@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Повици</string>
-    <string name="voice_notification_channel_description">Тековни повици со OpenCode</string>
+    <string name="voice_notification_channel_description">Тековни повици со OpenWork</string>
     <string name="voice_notification_connecting">Се поврзува…</string>
     <string name="voice_notification_reconnecting">Повторно се поврзува…</string>
     <string name="voice_notification_call_ended">Повикот заврши</string>

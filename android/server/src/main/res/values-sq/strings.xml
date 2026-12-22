@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Ky server nuk mbështet arkivimin. Përditëso OpenCode në kompjuterin tënd.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nuk ka leje të lidhet me pajisjet në rrjetin lokal. Aktivizo Pajisjet në afërsi për OpenCode te Cilësimet, pastaj provo sërish.</string>
+    <string name="server_local_network_denied">OpenWork nuk ka leje të lidhet me pajisjet në rrjetin lokal. Aktivizo Pajisjet në afërsi për OpenWork te Cilësimet, pastaj provo sërish.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesion pa titull</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">Nuk u ngarkuan dot detajet e serverit</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Ky kod çiftimi ka skaduar ose është përdorur tashmë. Lidhjet e çiftimit funksionojnë një herë dhe skadojnë shpejt — pamjet paraprake të lidhjeve në Messages ose Slack mund t\'i harxhojnë. Merr një kod të ri te Cilësimet › Çiftimi në OpenCode Desktop ose ekzekuto `opencode pair --remote`.</string>
+    <string name="server_error_pairing_expired">Ky kod çiftimi ka skaduar ose është përdorur tashmë. Lidhjet e çiftimit funksionojnë një herë dhe skadojnë shpejt — pamjet paraprake të lidhjeve në Messages ose Slack mund t\'i harxhojnë. Merr një kod të ri te Cilësimet › Çiftimi në OpenWork / OpenCode Desktop ose ekzekuto `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Nuk u çiftua dot sepse ky server nuk mbështet lidhje çiftimi. Përditëso OpenCode Desktop ose CLI në kompjuterin tënd, ose vendos serverin manualisht.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

@@ -41,7 +41,7 @@ struct QRCodeCamera: UIViewRepresentable {
     /// thread. Confining those calls to one serial queue keeps session control safe.
     nonisolated final class CaptureSession: @unchecked Sendable {
       let session = AVCaptureSession()
-      private let queue = DispatchQueue(label: "ai.opencode.mobilecode.qr-camera")
+      private let queue = DispatchQueue(label: "com.makesmores.openwork.mobile.qr-camera")
 
       func start() {
         queue.async { if !self.session.isRunning { self.session.startRunning() } }

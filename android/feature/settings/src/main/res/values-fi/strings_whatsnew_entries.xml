@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Sovellustoiminnot ja pikakuvakkeet</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Aloita puhelu tai istunto tai lähetä viesti Google Assistantin App Actions -toiminnoista, sovelluksen pikakuvakkeista tai pika-asetuksista.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Näet viimeaikaiset istunnot pitämällä sovelluskuvaketta painettuna.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sano ”Hei Google, aloita äänipuhelu OpenCodessa”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sano ”Hei Google, aloita äänipuhelu OpenWorkssa”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Tilapallo</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Lähetä jakovalikosta</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Jaa mitä tahansa OpenCode-sovellukseen, valitse istunto, lisää viesti ja lähetä avaamatta sovellusta.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Jaa mitä tahansa OpenWork-sovellukseen, valitse istunto, lisää viesti ja lähetä avaamatta sovellusta.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Viimeaikaiset istuntosi näkyvät jakovalikon ylimmällä rivillä.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON-tiedostot ja viennit liitetään tiedostoina alkuperäisillä nimillään.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Jatka OpenCodessa avaa istunnon ja tuo jakamasi sisällön viestikenttään.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Jatka OpenWorkssa avaa istunnon ja tuo jakamasi sisällön viestikenttään.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Jos lähetys ei onnistu, Lähetä myöhemmin lähettää sisällön, kun seuraavan kerran avaat sovelluksen.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Jaa kuvakaappaus OpenCodeen, kirjoita kysymys ja napauta Lähetä</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Jaa kuvakaappaus OpenWorken, kirjoita kysymys ja napauta Lähetä</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Näppäimistö liukuu sivuvalikon mukana</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Aloita puhelu -painike aloittaa puhelun valitsemassasi tai uudessa istunnossa. Oletuksena se käyttää viimeksi katsomaasi istuntoa.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Valitse kiinnitetyistä ja viimeaikaisista istunnoista. Painikkeessa näkyy istunnon nykyinen otsikko.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Painikkeet vain avaavat sovelluksen: mitään ei lähetetä ennen kuin puhut tai kirjoitat.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Avaa pika-asetukset, napauta Muokkaa ja vedä OpenCoden Avaa istunto -painike paikalleen</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Avaa pika-asetukset, napauta Muokkaa ja vedä OpenWorkn Avaa istunto -painike paikalleen</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Näppäimistö ei peitä asetuksia</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Avautumisanimaatio</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Kun sovellus käynnistyy alusta, OpenCode-tunnus supistuu ja avautuu istunnoksesi.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Kun sovellus käynnistyy alusta, OpenWork-tunnus supistuu ja avautuu istunnoksesi.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Kiinnitä istunto vetämällä</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Pelkistetty käynnistys</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode avautuu pelkistettyyn näkymään ja siirtyy suoraan istuntoosi heti sen valmistuttua, ilman latausanimaatiota.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork avautuu pelkistettyyn näkymään ja siirtyy suoraan istuntoosi heti sen valmistuttua, ilman latausanimaatiota.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Pehmeämmät puheluäänet</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Vakaammat palvelinyhteydet</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode kokeilee palvelimen kaikkia osoitteita yhtä aikaa ja käyttää ensimmäisenä vastaavaa. Yhteys palautuu kotoa lähtiessä ilman VPN:n sammuttamista ja käynnistämistä.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork kokeilee palvelimen kaikkia osoitteita yhtä aikaa ja käyttää ensimmäisenä vastaavaa. Yhteys palautuu kotoa lähtiessä ilman VPN:n sammuttamista ja käynnistämistä.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Kotiverkossa toiminutta osoitetta ei enää kokeilla ensimmäisenä kaikkialla muualla.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Banneri ei enää välähdä lyhyestä katkoksesta eikä silloin, kun %1$s avataan lukituksesta tai Pika-asetukset vedetään alas. Yhdistetään uudelleen näkyy muutaman sekunnin kuluttua ja Ei yhteyttä noin 12 sekunnin kuluttua – tai 4 sekunnin, kun %1$s ei ole verkossa.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Avaa istunto Tailscalen kautta paritetulla palvelimella, poista Wi-Fi käytöstä ja jatka työskentelyä</string>

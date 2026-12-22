@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Дзвінки</string>
-    <string name="voice_notification_channel_description">Поточні дзвінки OpenCode</string>
+    <string name="voice_notification_channel_description">Поточні дзвінки OpenWork</string>
     <string name="voice_notification_connecting">Підключення…</string>
     <string name="voice_notification_reconnecting">Повторне підключення…</string>
     <string name="voice_notification_call_ended">Дзвінок завершено</string>

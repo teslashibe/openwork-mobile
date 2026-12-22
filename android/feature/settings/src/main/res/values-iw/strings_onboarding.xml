@@ -21,10 +21,10 @@
     <string name="settings_resonance_clipboard_empty">הלוח שלך ריק</string>
     <string name="settings_resonance_link_problem">הזן קישור צימוד מלא מתוך הגדרות ← צימוד או מ-opencode pair --remote.</string>
     <string name="settings_resonance_title">צימוד עם המחשב שלך</string>
-    <string name="settings_resonance_mode_label">היכן OpenCode פועל</string>
+    <string name="settings_resonance_mode_label">היכן OpenWork פועל</string>
     <string name="settings_resonance_mode_desktop">שולחן עבודה</string>
     <string name="settings_resonance_mode_cli">CLI</string>
-    <string name="settings_resonance_desktop_step_open">פתח את **OpenCode** במחשב שלך</string>
+    <string name="settings_resonance_desktop_step_open">פתח את **OpenWork / OpenCode** במחשב שלך</string>
     <string name="settings_resonance_desktop_step_settings">עבור אל **הגדרות ← צימוד**</string>
     <string name="settings_resonance_desktop_step_pair">לחץ על **צימוד מכשיר**</string>
     <string name="settings_resonance_cli_step_run">הרץ במסוף שלך</string>

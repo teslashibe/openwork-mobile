@@ -631,7 +631,7 @@ struct AppFeatureTests {
     #expect(pathForm == .init(origin: "https://mini-trial.taila8e7c7.ts.net:4196", code: "Ab3_x-9Q"))
 
     let roundTrip = try #require(multiple?.deepLinkURL)
-    #expect(roundTrip.scheme == "opencode-ios")
+    #expect(roundTrip.scheme == "openwork")
     #expect(OpenCodePairingLink.decode(roundTrip.absoluteString) == multiple)
     #expect(OpenCodePairingLink.shouldHandleOpenURL(roundTrip))
   }
@@ -706,7 +706,7 @@ struct AppFeatureTests {
       try await OpenCodeClient.liveValue.redeemPairing(link)
     }
     #expect(error?.statusCode == 401)
-    #expect(error?.message == "Couldn’t pair because this code expired or was already used. Pairing links work once and expire quickly—link previews in Messages or Slack can use them up. Open Settings › Pairing in OpenCode Desktop or run opencode pair --remote to generate a fresh code.")
+    #expect(error?.message == "Couldn’t pair because this code expired or was already used. Pairing links work once and expire quickly—link previews in Messages or Slack can use them up. Open Settings › Pairing in OpenWork / OpenCode Desktop or run opencode pair --remote to generate a fresh code.")
     #expect(fixture.requests.filter { $0.path == "/auth/connect/synth_code_1" }.count == 2)
   }
 
@@ -828,7 +828,7 @@ struct AppFeatureTests {
     #expect(firstPending.title == "Pair with mini-trial.taila8e7c7.ts.net:4196?")
     #expect(
       firstPending.message
-        == "OpenCode will pair with mini-trial.taila8e7c7.ts.net:4196 and switch to it. Saved credentials for Mini Trial may be replaced."
+        == "OpenWork will pair with mini-trial.taila8e7c7.ts.net:4196 and switch to it. Saved credentials for Mini Trial may be replaced."
     )
 
     let freshPending = AppFeature.State.PendingPairing(
@@ -837,7 +837,7 @@ struct AppFeatureTests {
       replacedServerNames: []
     )
     #expect(freshPending.title == "Pair with opencode.abc123.opentunnel.xyz?")
-    #expect(freshPending.message == "OpenCode will pair with opencode.abc123.opentunnel.xyz and switch to it.")
+    #expect(freshPending.message == "OpenWork will pair with opencode.abc123.opentunnel.xyz and switch to it.")
 
     let freshMultiPending = AppFeature.State.PendingPairing(
       id: UUID(100),
@@ -851,7 +851,7 @@ struct AppFeatureTests {
     #expect(freshMultiPending.title == "Pair with 100.64.0.3:4096?")
     #expect(
       freshMultiPending.message
-        == "OpenCode will try 100.64.0.3:4096, 192.168.1.10:4096, and box.local:4096 and switch to the first that answers."
+        == "OpenWork will try 100.64.0.3:4096, 192.168.1.10:4096, and box.local:4096 and switch to the first that answers."
     )
 
     // Redemption deduplicates by (scheme, hostname, effective port) so http://box (80) and https://box (443)
@@ -869,7 +869,7 @@ struct AppFeatureTests {
     )
     #expect(dualSchemePending.hosts == ["box.example.com"])
     #expect(dualSchemePending.title == "Pair with box.example.com?")
-    #expect(dualSchemePending.message == "OpenCode will try box.example.com and switch to the first address that answers.")
+    #expect(dualSchemePending.message == "OpenWork will try box.example.com and switch to the first address that answers.")
 
     // 1. Tapping a pairing link in a transcript stages confirmation without redeeming or leaving Home.
     await store.send(.home(.sessionDetail(.presented(.linkTapped(tailnetPairing))))) {
@@ -913,7 +913,7 @@ struct AppFeatureTests {
     #expect(expectedMultiPending.title == "Pair with 100.64.0.3:4096?")
     #expect(
       expectedMultiPending.message
-        == "OpenCode will try 100.64.0.3:4096 and 192.168.1.10:4096 and switch to the first that answers. Saved credentials for Box Tailnet, Box LAN may be replaced."
+        == "OpenWork will try 100.64.0.3:4096 and 192.168.1.10:4096 and switch to the first that answers. Saved credentials for Box Tailnet, Box LAN may be replaced."
     )
     await store.send(.pairingURLOpened(multiOriginPairing)) {
       $0.pendingPairing = expectedMultiPending
@@ -1401,7 +1401,7 @@ struct AppFeatureTests {
   }
 
   @Test
-  func reconnectingTheSameAddressWithNewCredentialsReplacesTheSavedEntry() async {
+  func anotherUsernameAtTheSameAddressKeepsBothSavedEntries() async {
     let old = OpenCodeServer(url: "http://192.168.1.20:4096", username: "opencode", password: "old")
     let renamed = OpenCodeServer(url: old.url, username: "kit", password: "new")
     let other = OpenCodeServer(url: "http://10.0.0.5:4096", username: "opencode", password: "pw")
@@ -1418,7 +1418,7 @@ struct AppFeatureTests {
 
     await store.send(.connectButtonTapped)
     await store.receive(\.healthResponse)
-    #expect(store.state.savedServers == [renamed, other])
+    #expect(store.state.savedServers == [renamed, old, other])
     await store.receive(\.homeResponse)
     await store.finish()
   }

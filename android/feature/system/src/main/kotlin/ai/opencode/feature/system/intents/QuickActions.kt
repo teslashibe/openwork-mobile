@@ -28,9 +28,9 @@ data class SystemQuickAction(
     val sessionID: String? = null,
 ) {
     enum class Kind(val rawValue: String) {
-        NewSession("ai.opencode.mobilecode.new-session"),
-        StartCall("ai.opencode.mobilecode.start-call"),
-        OpenSession("ai.opencode.mobilecode.open-session"),
+        NewSession("com.makesmores.openwork.mobile.new-session"),
+        StartCall("com.makesmores.openwork.mobile.start-call"),
+        OpenSession("com.makesmores.openwork.mobile.open-session"),
         ;
 
         companion object {

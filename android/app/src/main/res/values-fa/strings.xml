@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">جفت‌سازی با %1$s؟</string>
-    <string name="app_pairing_confirm_try_one">OpenCode اتصال به %1$s را امتحان می‌کند و به اولین آدرسی که پاسخ دهد منتقل می‌شود.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode با %1$s جفت‌سازی می‌کند و به آن منتقل می‌شود.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode اتصال به %1$s و %2$s را امتحان می‌کند و به اولین موردی که پاسخ دهد منتقل می‌شود.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode اتصال به %1$s، و %2$s را امتحان می‌کند و به اولین موردی که پاسخ دهد منتقل می‌شود.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork اتصال به %1$s را امتحان می‌کند و به اولین آدرسی که پاسخ دهد منتقل می‌شود.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork با %1$s جفت‌سازی می‌کند و به آن منتقل می‌شود.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork اتصال به %1$s و %2$s را امتحان می‌کند و به اولین موردی که پاسخ دهد منتقل می‌شود.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork اتصال به %1$s، و %2$s را امتحان می‌کند و به اولین موردی که پاسخ دهد منتقل می‌شود.</string>
     <string name="app_pairing_confirm_replaces">%1$s ممکن است اطلاعات ورود ذخیره‌شده برای %2$s جایگزین شود.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">به %1$s متصل شد</string>
-    <string name="app_pairing_invalid_code">این کد جفت‌سازی OpenCode نیست. در OpenCode Desktop به تنظیمات › جفت‌سازی بروید یا opencode pair --remote را اجرا کنید، سپس کد QR را اسکن کنید یا پیوند را بچسبانید.</string>
+    <string name="app_pairing_invalid_code">این کد جفت‌سازی OpenCode نیست. در OpenWork / OpenCode Desktop به تنظیمات › جفت‌سازی بروید یا opencode pair --remote را اجرا کنید، سپس کد QR را اسکن کنید یا پیوند را بچسبانید.</string>
     <string name="app_pairing_unusable_address">استفاده از «%1$s» در این کد جفت‌سازی ممکن نشد: %2$s.</string>
-    <string name="app_pairing_loopback">این سرور فقط روی localhost گوش می‌دهد، بنابراین این %1$s نمی‌تواند به آن دسترسی داشته باشد. برای اتصال از هر شبکه‌ای، در OpenCode Desktop به تنظیمات › جفت‌سازی بروید یا opencode pair --remote را اجرا کنید.</string>
+    <string name="app_pairing_loopback">این سرور فقط روی localhost گوش می‌دهد، بنابراین این %1$s نمی‌تواند به آن دسترسی داشته باشد. برای اتصال از هر شبکه‌ای، در OpenWork / OpenCode Desktop به تنظیمات › جفت‌سازی بروید یا opencode pair --remote را اجرا کنید.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">سروری که با آن اشتراک‌گذاری کردید دیگر در این دستگاه ذخیره نیست. دوباره به آن متصل شوید، سپس دوباره اشتراک‌گذاری کنید.</string>

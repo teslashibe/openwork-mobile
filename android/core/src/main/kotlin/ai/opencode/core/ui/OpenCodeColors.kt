@@ -123,6 +123,7 @@ class OpenCodeColors(
                 canvas = v.canvas.color,
                 groupedCanvas = (if (isDark) v.canvas else v.canvasWeak).color,
                 groupedCard = when {
+                    !isDark && theme == AppTheme.OpenWork -> ThemeRGBA(1.0, 1.0, 1.0)
                     !isDark -> v.canvas
                     !system && highContrast -> v.surfaceStrong
                     else -> v.userBubble
@@ -136,7 +137,7 @@ class OpenCodeColors(
                 tertiaryText = (if (!system && highContrast) v.textWeak else v.textTertiary).color,
                 defaultBodyText = bodyResolver(0.92),
                 border = (if ((!system && highContrast) || strongBorders) v.borderStrong else v.border).color,
-                accent = v.accent.color,
+                accent = (if (theme == AppTheme.OpenWork && !isDark) v.link else v.accent).color,
                 sendButtonBackground = (if (system) label else v.accent).color,
                 sendButtonForeground = (if (system) v.canvas else v.accent.highContrastForeground).color,
                 link = v.link.color,

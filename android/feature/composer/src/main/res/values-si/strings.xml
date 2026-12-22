@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">රූප ඇමුණුම් %2$dන් %1$d</string>
     <string name="composer_photo_viewer_image_format">රූපය</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode සඳහා මයික්‍රෆෝන ප්‍රවේශය අක්‍රියයි. සැකසීම් තුළ එය සක්‍රිය කරන්න.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork සඳහා මයික්‍රෆෝන ප්‍රවේශය අක්‍රියයි. සැකසීම් තුළ එය සක්‍රිය කරන්න.</string>
     <string name="composer_dictation_locale_unsupported">ඔබේ භාෂාව සඳහා හඬින් ලිවීම තවම ලබාගත නොහැකියි.</string>
     <string name="composer_dictation_audio_unavailable">හඬින් ලිවීම සඳහා ශ්රව්ය සැසියක් ආරම්භ කිරීමට නොහැකි විය.</string>
     <string name="composer_dictation_recognizer_failed">කී දේ පෙළට හැරවීමට නොහැකි විය (දෝෂය %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">හේතුව</string>
     <string name="composer_request_failed">ඉල්ලීම අසාර්ථක විය</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode සඳහා ස්ථාන ප්‍රවේශය අක්‍රියයි. සැකසීම් තුළ එය සක්‍රිය කරන්න.</string>
+    <string name="composer_location_denied">OpenWork සඳහා ස්ථාන ප්‍රවේශය අක්‍රියයි. සැකසීම් තුළ එය සක්‍රිය කරන්න.</string>
     <string name="composer_location_unavailable">ඔබේ ස්ථානය සොයාගැනීමට නොහැකි විය.</string>
     <string name="composer_request_yes">ඔව්</string>
     <string name="composer_request_no">නැහැ</string>

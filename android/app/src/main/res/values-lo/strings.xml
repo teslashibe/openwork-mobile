@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">ຈັບຄູ່ກັບ %1$s ບໍ?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode ຈະລອງ %1$s ແລ້ວສະຫຼັບໄປໃຊ້ທີ່ຢູ່ທຳອິດທີ່ຕອບກັບ.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode ຈະຈັບຄູ່ກັບ %1$s ແລ້ວສະຫຼັບໄປໃຊ້.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode ຈະລອງ %1$s ແລະ %2$s ແລ້ວສະຫຼັບໄປໃຊ້ທີ່ຢູ່ທຳອິດທີ່ຕອບກັບ.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode ຈະລອງ %1$s ແລະ %2$s ແລ້ວສະຫຼັບໄປໃຊ້ທີ່ຢູ່ທຳອິດທີ່ຕອບກັບ.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork ຈະລອງ %1$s ແລ້ວສະຫຼັບໄປໃຊ້ທີ່ຢູ່ທຳອິດທີ່ຕອບກັບ.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork ຈະຈັບຄູ່ກັບ %1$s ແລ້ວສະຫຼັບໄປໃຊ້.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork ຈະລອງ %1$s ແລະ %2$s ແລ້ວສະຫຼັບໄປໃຊ້ທີ່ຢູ່ທຳອິດທີ່ຕອບກັບ.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork ຈະລອງ %1$s ແລະ %2$s ແລ້ວສະຫຼັບໄປໃຊ້ທີ່ຢູ່ທຳອິດທີ່ຕອບກັບ.</string>
     <string name="app_pairing_confirm_replaces">%1$s ຂໍ້ມູນເຂົ້າລະບົບທີ່ບັນທຶກໄວ້ສຳລັບ %2$s ອາດຖືກແທນທີ່.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

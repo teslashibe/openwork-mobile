@@ -177,7 +177,7 @@
     <string name="composer_photo_viewer_image_label">Lampiran gambar %1$d dari %2$d</string>
     <string name="composer_photo_viewer_image_format">Gambar</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">Akses mikrofon untuk OpenCode nonaktif. Aktifkan di Pengaturan.</string>
+    <string name="composer_dictation_microphone_denied">Akses mikrofon untuk OpenWork nonaktif. Aktifkan di Pengaturan.</string>
     <string name="composer_dictation_locale_unsupported">Dikte belum tersedia untuk bahasa Anda.</string>
     <string name="composer_dictation_audio_unavailable">Dikte gagal memulai sesi audio.</string>
     <string name="composer_dictation_recognizer_failed">Gagal mentranskripsikan dikte (kesalahan %1$d)</string>
@@ -194,7 +194,7 @@
     <string name="composer_request_reason_description">Alasan</string>
     <string name="composer_request_failed">Permintaan gagal</string>
     <!-- Location -->
-    <string name="composer_location_denied">Akses lokasi untuk OpenCode nonaktif. Aktifkan di Pengaturan.</string>
+    <string name="composer_location_denied">Akses lokasi untuk OpenWork nonaktif. Aktifkan di Pengaturan.</string>
     <string name="composer_location_unavailable">Gagal menemukan lokasi Anda.</string>
     <string name="composer_request_yes">Ya</string>
     <string name="composer_request_no">Tidak</string>

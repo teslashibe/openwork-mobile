@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">تماس‌ها</string>
-    <string name="voice_notification_channel_description">تماس‌های جاری OpenCode</string>
+    <string name="voice_notification_channel_description">تماس‌های جاری OpenWork</string>
     <string name="voice_notification_connecting">در حال اتصال…</string>
     <string name="voice_notification_reconnecting">در حال اتصال دوباره…</string>
     <string name="voice_notification_call_ended">تماس پایان یافت</string>

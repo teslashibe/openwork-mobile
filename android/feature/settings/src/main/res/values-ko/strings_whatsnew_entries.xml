@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">앱 액션과 단축키</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google 어시스턴트의 앱 액션, 앱 단축키, 빠른 설정에서 통화나 세션을 시작하거나 메시지를 보내세요.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">앱 아이콘을 길게 누르면 최근 세션이 나와요.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“헤이 Google, OpenCode에서 음성 통화 시작해 줘”라고 말해 보세요</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“헤이 Google, OpenWork에서 음성 통화 시작해 줘”라고 말해 보세요</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">원형 상태 표시</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">공유 화면에서 바로 보내기</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">무엇이든 OpenCode로 공유하고 세션을 선택한 뒤 메시지를 덧붙여 보내세요. 앱을 열지 않아도 돼요.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">무엇이든 OpenWork로 공유하고 세션을 선택한 뒤 메시지를 덧붙여 보내세요. 앱을 열지 않아도 돼요.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">공유 화면의 맨 위 행에 최근 세션이 표시돼요.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON 파일과 내보낸 파일은 이름이 바뀌지 않고 파일로 첨부돼요.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">‘OpenCode에서 계속’을 누르면 공유한 내용이 메시지 입력란에 담긴 세션이 열려요.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">‘OpenWork에서 계속’을 누르면 공유한 내용이 메시지 입력란에 담긴 세션이 열려요.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">보낼 수 없을 때 ‘나중에 보내기’를 선택하면 다음에 앱을 열 때 전송해요.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">스크린샷을 OpenCode로 공유하고 질문을 입력한 뒤 보내기를 눌러 보세요</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">스크린샷을 OpenWork로 공유하고 질문을 입력한 뒤 보내기를 눌러 보세요</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">탐색 패널과 함께 움직이는 키보드</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">통화 시작으로 원하는 세션이나 새 세션에서 통화할 수 있어요. 따로 바꾸지 않으면 마지막으로 본 세션에서 통화해요.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">고정된 세션과 최근 세션 중에서 선택하세요. 타일에는 세션의 현재 제목이 표시돼요.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">타일은 앱만 열어요. 말하거나 입력하기 전에는 아무것도 전송되지 않아요.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">빠른 설정을 열고 편집을 누른 뒤 OpenCode의 세션 열기 타일을 원하는 위치로 드래그하세요</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">빠른 설정을 열고 편집을 누른 뒤 OpenWork의 세션 열기 타일을 원하는 위치로 드래그하세요</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">설정을 가리지 않는 키보드</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">펼쳐지는 시작 화면</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">앱을 새로 실행하면 OpenCode 로고가 숨을 들이쉬듯 움츠러들었다가 세션 화면으로 펼쳐져요.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">앱을 새로 실행하면 OpenWork 로고가 숨을 들이쉬듯 움츠러들었다가 세션 화면으로 펼쳐져요.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">세션을 끌어서 고정</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">간결한 시작 화면</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode가 간결한 화면으로 시작하고, 준비되는 즉시 로딩 애니메이션 없이 세션으로 전환돼요.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork가 간결한 화면으로 시작하고, 준비되는 즉시 로딩 애니메이션 없이 세션으로 전환돼요.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">더 부드러운 통화 소리</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">더 안정적인 서버 연결</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode가 서버의 모든 주소에 동시에 연결을 시도하고 가장 먼저 응답하는 주소를 사용해요. 집을 나설 때 VPN을 껐다 켜지 않아도 다시 연결돼요.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork가 서버의 모든 주소에 동시에 연결을 시도하고 가장 먼저 응답하는 주소를 사용해요. 집을 나설 때 VPN을 껐다 켜지 않아도 다시 연결돼요.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">집 네트워크에서 연결됐던 주소를 다른 곳에서도 무조건 먼저 시도하지 않아요.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">잠시 연결이 끊기거나 %1$s 잠금을 해제할 때, 빠른 설정을 내릴 때는 더 이상 배너가 깜빡이지 않아요. \'다시 연결 중\'은 몇 초 뒤에, \'오프라인\'은 약 12초 뒤에 표시되며, %1$s에 네트워크가 없으면 4초 뒤에 표시돼요.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale로 페어링한 서버에서 세션을 연 채 Wi-Fi를 끄고 계속 작업해 보세요</string>

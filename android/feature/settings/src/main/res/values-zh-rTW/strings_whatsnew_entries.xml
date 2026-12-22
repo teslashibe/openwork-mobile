@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">應用程式動作與捷徑</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">透過 Google 助理的應用程式動作、應用程式捷徑或快速設定，即可開始通話、建立工作階段或傳送訊息。</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">長按應用程式圖示，即可查看最近的工作階段。</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">說「Hey Google，在 OpenCode 中開始語音通話」</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">說「Hey Google，在 OpenWork 中開始語音通話」</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">狀態光球</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">從分享面板傳送</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">將任何內容分享到 OpenCode，選擇工作階段、加上訊息即可傳送，不必開啟 App。</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">將任何內容分享到 OpenWork，選擇工作階段、加上訊息即可傳送，不必開啟 App。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">最近使用的工作階段會顯示在分享面板的最上列。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON 檔案和匯出內容會以檔案形式附加，並保留原始檔名。</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">點選「在 OpenCode 中繼續」會開啟工作階段，並將分享的內容放入訊息輸入框。</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">點選「在 OpenWork 中繼續」會開啟工作階段，並將分享的內容放入訊息輸入框。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">若無法傳送，選擇「稍後傳送」就會在下次開啟應用程式時傳送。</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">將螢幕截圖分享到 OpenCode，輸入問題，再點選「傳送」</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">將螢幕截圖分享到 OpenWork，輸入問題，再點選「傳送」</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">鍵盤隨側邊欄滑動</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">「開始通話」可在指定或新增的工作階段中通話。若未變更設定，會使用你上次檢視的工作階段。</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">可從已釘選和最近使用的工作階段中選擇；方塊會顯示工作階段目前的標題。</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">方塊只會開啟應用程式，在你說話或輸入前不會傳送任何內容。</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">開啟快速設定，點選「編輯」，再將 OpenCode 的「開啟工作階段」方塊拖到想要的位置</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">開啟快速設定，點選「編輯」，再將 OpenWork 的「開啟工作階段」方塊拖到想要的位置</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">鍵盤不再擋住設定</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">啟動綻放動畫</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">從完全關閉的狀態開啟應用程式時，OpenCode 標誌會先收縮，再綻放展開你的工作階段。</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">從完全關閉的狀態開啟應用程式時，OpenWork 標誌會先收縮，再綻放展開你的工作階段。</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">拖曳工作階段以釘選</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">簡潔的啟動畫面</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode 啟動時會顯示簡潔畫面，工作階段一就緒便直接切換，不顯示載入動畫。</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork 啟動時會顯示簡潔畫面，工作階段一就緒便直接切換，不顯示載入動畫。</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">更柔和的通話音效</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">伺服器連線更穩定</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode 會同時嘗試伺服器的所有位址，並使用最先回應的位址，讓你離家後也能重新連線，不必關閉再開啟 VPN。</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork 會同時嘗試伺服器的所有位址，並使用最先回應的位址，讓你離家後也能重新連線，不必關閉再開啟 VPN。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">在家中網路可用的位址，不再於其他網路一律優先嘗試。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">短暫斷線、解鎖你的%1$s或下拉快速設定時，不會再閃現橫幅。幾秒後才會顯示「重新連線中」，約 12 秒後顯示「離線」，若你的%1$s沒有網路則為 4 秒。</string>
     <string name="settings_whatsnew_entry_server_addresses_example">在透過 Tailscale 配對的伺服器上開啟工作階段，關閉 Wi-Fi 後繼續工作</string>

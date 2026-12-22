@@ -1,7 +1,7 @@
 # System integrations
 
 Siri, Shortcuts, the Action button, Control Center and Lock Screen controls, quick
-actions, Spotlight, `opencode://` links, the Share Sheet suggestions, and the share
+actions, Spotlight, `openwork://` links, the Share Sheet suggestions, and the share
 extension. Code lives in `OpenCode/System/Intents/`, `OpenCodeShare/`, and
 `OpenCodeWidgets/`.
 
@@ -14,16 +14,17 @@ extension. Code lives in `OpenCode/System/Intents/`, `OpenCodeShare/`, and
   `NotificationAppDelegate.application(_:configurationForConnecting:options:)` (cold) and
   `SystemSceneDelegate` (warm); Spotlight as `CSSearchableItemActionType`;
   links through `onOpenURL`.
-- Pairing links (`https://host:port/auth/connect/<code>`, the universal link
+- Pairing links (`https://host:port/auth/connect/<code>`, the pairing page
   `https://opencode.ai/pair#<payload>` whose fragment is base64url JSON
-  `{"code","urls","name"?}` (`applinks:opencode.ai`; the fragment never reaches a server and is
-  never logged), and custom-scheme
-  `opencode://pair?code=<code>&url=<origin>[&name=<name>]` / `opencode-ios://pair?…`) validate
+  `{"code","urls","name"?}` (the fragment stays local), and
+  `openwork://pair?code=<code>&url=<origin>[&name=<name>]`) validate
   before touching Home or calls, ask for confirmation (`PendingPairing`) when
   opened from `onOpenURL`, a transcript tap, or an in-app browser tap, copy/share
-  as the non-fetching `opencode-ios://pair` deep link, and are excluded from
+  as the non-fetching `openwork://pair` deep link, and are excluded from
   `LinkPreviewPolicy` and `BrowserLinkPolicy` so a preview or browser never
   spends the single-use code.
+  Scanning and pasting also accept `opencode://pair` and `opencode-ios://pair`.
+  Only `openwork` is registered with iOS. The stock app keeps its URL schemes and associated domains.
 - `AppFeature.systemActionReceived` resolves the server like notifications do
   (switching servers, fetching a session the list lacks). Home's `systemActionOpened`
   opens the session (`sessionTapped`), a draft (as New Session), or a call (the call
@@ -200,9 +201,9 @@ feature”). It names nothing compiled out of the App Store build or behind Expe
 - Failure offers Try Again and **Send Later**, which stages a `.send` in `Shares/` with
   the IDs it tried so nothing lands twice; the app sends it when the composer takes it
   (`sharedSendRequested`, no tap haptic), unless something was already typed there.
-- **Continue in OpenCode** stages `.openInComposer` and opens `opencode://share` via the
+- **Continue in OpenWork** stages `.openInComposer` and opens `openwork://share` via the
   responder chain's `UIApplication`, falling back to a notification, then “Saved. Open
-  OpenCode to continue”. The app opens the session with the share in the composer and
+  OpenWork to continue”. The app opens the session with the share in the composer and
   the keyboard up (`composerFocusRequest`).
 - Credentials reach the extension only through one App Group keychain item
   (`ShareCredentialStore.live`, after first unlock, this device only), written when the
@@ -240,7 +241,7 @@ feature”). It names nothing compiled out of the App Store build or behind Expe
   `.privacySensitive()`, so it's redacted while locked and on a hidden-content Lock Screen)
   or Failed. A run stopped from the
   app ends it at once. A settled activity ends with `.after` 4 minutes.
-  Tapping opens `opencode://session/<id>?server=<key>`, where a pending request docks.
+  Tapping opens `openwork://session/<id>?server=<key>`, where a pending request docks.
 - While it works, a step change alone reaches ActivityKit at most every 1.5 s
   (`SessionActivityStepThrottle`: the latest step when the interval ends, or at once when
   the scene goes inactive, since the Lock Screen is next); a start, a

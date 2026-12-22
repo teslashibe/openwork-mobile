@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions and Shortcuts</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Start a call or a session, or send a message, from Google Assistant’s App Actions, app shortcuts, or Quick Settings.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Hold the app icon for your recent sessions.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Say “Hey Google, start a voice call in OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Say “Hey Google, start a voice call in OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Status Orb</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Send From the Share Sheet</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Share anything to OpenCode, pick a session, add a message, and send it without opening the app.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Share anything to OpenWork, pick a session, add a message, and send it without opening the app.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Your recent sessions appear in the share sheet’s top row.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON files and exports attach as files with their names intact.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continue in OpenCode opens the session with what you shared in the message box.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continue in OpenWork opens the session with what you shared in the message box.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">If it can’t send, Send Later sends it the next time you open the app.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Share a screenshot to OpenCode, type a question, and tap Send</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Share a screenshot to OpenWork, type a question, and tap Send</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Keyboard Slides With the Drawer</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Start Call can call into a session you choose, or a new session. Unless you change it, it calls the session you viewed last.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Choose from your pinned and recent sessions; the tile shows the session’s current title.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Tiles only open the app: nothing is sent until you speak or type.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Open Quick Settings, tap Edit, and drag OpenCode’s Open Session tile into place</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Open Quick Settings, tap Edit, and drag OpenWork’s Open Session tile into place</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">No Keyboard Over Settings</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Launch Bloom</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Opening the app from a cold start inhales the OpenCode mark and blooms into your session.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Opening the app from a cold start inhales the OpenWork mark and blooms into your session.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Drag a Session to Pin It</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Plain Launch</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode opens on a plain screen and switches straight to your session as soon as it’s ready, with no loading animation.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork opens on a plain screen and switches straight to your session as soon as it’s ready, with no loading animation.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Softer Call Sounds</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Steadier Server Connections</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode tries all of a server’s addresses at once and uses whichever answers first, so it reconnects when you leave home without you switching your VPN off and on.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork tries all of a server’s addresses at once and uses whichever answers first, so it reconnects when you leave home without you switching your VPN off and on.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">An address that worked on your home network is no longer tried first everywhere else.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">A brief drop, unlocking your %1$s or pulling down Quick Settings no longer flashes a banner. Reconnecting appears after a few seconds, and Offline after about 12, or 4 when your %1$s has no network.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">With a session open on a server paired with Tailscale, turn off Wi-Fi and keep working</string>

@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Pozivi</string>
-    <string name="voice_notification_channel_description">OpenCode pozivi u tijeku</string>
+    <string name="voice_notification_channel_description">OpenWork pozivi u tijeku</string>
     <string name="voice_notification_connecting">Povezivanje…</string>
     <string name="voice_notification_reconnecting">Ponovno povezivanje…</string>
     <string name="voice_notification_call_ended">Poziv je završen</string>

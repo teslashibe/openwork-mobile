@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Llamadas</string>
-    <string name="voice_notification_channel_description">Llamadas de OpenCode en curso</string>
+    <string name="voice_notification_channel_description">Llamadas de OpenWork en curso</string>
     <string name="voice_notification_connecting">Conectando…</string>
     <string name="voice_notification_reconnecting">Reconectando…</string>
     <string name="voice_notification_call_ended">Llamada finalizada</string>

@@ -21,10 +21,10 @@
     <string name="settings_resonance_clipboard_empty">آپ کا کلپ بورڈ خالی ہے</string>
     <string name="settings_resonance_link_problem">ترتیبات ← جوڑنا یا opencode pair --remote سے جوڑنے کا مکمل لنک درج کریں۔</string>
     <string name="settings_resonance_title">اپنے کمپیوٹر کے ساتھ جوڑیں</string>
-    <string name="settings_resonance_mode_label">OpenCode کہاں چلتا ہے</string>
+    <string name="settings_resonance_mode_label">OpenWork کہاں چلتا ہے</string>
     <string name="settings_resonance_mode_desktop">ڈیسک ٹاپ</string>
     <string name="settings_resonance_mode_cli">CLI</string>
-    <string name="settings_resonance_desktop_step_open">اپنے کمپیوٹر پر **OpenCode** کھولیں</string>
+    <string name="settings_resonance_desktop_step_open">اپنے کمپیوٹر پر **OpenWork / OpenCode** کھولیں</string>
     <string name="settings_resonance_desktop_step_settings">**ترتیبات ← جوڑنا** پر جائیں</string>
     <string name="settings_resonance_desktop_step_pair">**ڈیوائس جوڑیں** پر کلک کریں</string>
     <string name="settings_resonance_cli_step_run">اپنے ٹرمینل میں چلائیں</string>

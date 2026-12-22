@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Akcje aplikacji i skróty</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Rozpocznij rozmowę lub sesję albo wyślij wiadomość przez akcje aplikacji Asystenta Google, skróty aplikacji lub szybkie ustawienia.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Przytrzymaj ikonę aplikacji, by zobaczyć ostatnie sesje.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Powiedz „Hej Google, rozpocznij rozmowę głosową w OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Powiedz „Hej Google, rozpocznij rozmowę głosową w OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Kula statusu</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Wysyłaj z panelu udostępniania</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Udostępnij dowolną treść do OpenCode, wybierz sesję, dodaj wiadomość i wyślij bez otwierania aplikacji.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Udostępnij dowolną treść do OpenWork, wybierz sesję, dodaj wiadomość i wyślij bez otwierania aplikacji.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Ostatnie sesje pojawiają się w górnym wierszu panelu udostępniania.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">Pliki JSON i eksporty są dołączane jako pliki z zachowaniem ich nazw.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Opcja „Kontynuuj w OpenCode” otwiera sesję z udostępnioną treścią w polu wiadomości.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Opcja „Kontynuuj w OpenWork” otwiera sesję z udostępnioną treścią w polu wiadomości.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Jeśli wysyłanie się nie uda, opcja „Wyślij później” wyśle treść przy następnym otwarciu aplikacji.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Udostępnij zrzut ekranu w OpenCode, wpisz pytanie i dotknij „Wyślij”</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Udostępnij zrzut ekranu w OpenWork, wpisz pytanie i dotknij „Wyślij”</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klawiatura przesuwa się z panelem</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Kafelek Rozpocznij rozmowę może uruchomić rozmowę w wybranej lub nowej sesji. Domyślnie używa ostatnio przeglądanej sesji.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Wybierz sesję z przypiętych lub ostatnich. Kafelek pokazuje jej aktualny tytuł.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Kafelki tylko otwierają aplikację — nic nie jest wysyłane, dopóki nie zaczniesz mówić lub pisać.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Otwórz szybkie ustawienia, dotknij Edycja i przeciągnij kafelek OpenCode Otwórz sesję na wybrane miejsce</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Otwórz szybkie ustawienia, dotknij Edycja i przeciągnij kafelek OpenWork Otwórz sesję na wybrane miejsce</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Klawiatura nie zasłania ustawień</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Animacja przy uruchamianiu</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Przy uruchamianiu aplikacji od zera logo OpenCode kurczy się, po czym płynnie odsłania sesję.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Przy uruchamianiu aplikacji od zera logo OpenWork kurczy się, po czym płynnie odsłania sesję.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Przeciągnij sesję, aby ją przypiąć</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Prosty start</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode otwiera się na prostym ekranie i przechodzi od razu do sesji, gdy jest gotowa, bez animacji ładowania.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork otwiera się na prostym ekranie i przechodzi od razu do sesji, gdy jest gotowa, bez animacji ładowania.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Łagodniejsze dźwięki rozmów</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilniejsze połączenia z serwerem</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode próbuje wszystkich adresów serwera naraz i używa tego, który odpowie pierwszy. Dzięki temu po wyjściu z domu łączy się ponownie bez wyłączania i włączania VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork próbuje wszystkich adresów serwera naraz i używa tego, który odpowie pierwszy. Dzięki temu po wyjściu z domu łączy się ponownie bez wyłączania i włączania VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Adres, który działał w sieci domowej, nie jest już sprawdzany jako pierwszy w innych sieciach.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Gdy na chwilę stracisz połączenie, odblokujesz %1$s lub rozwiniesz Szybkie ustawienia, baner już nie wyskakuje. „Ponowne łączenie” pojawia się po kilku sekundach, a „Brak połączenia” po ok. 12 – lub po 4, gdy %1$s nie ma sieci.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Otwórz sesję na serwerze sparowanym przez Tailscale, wyłącz Wi-Fi i pracuj dalej</string>

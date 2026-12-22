@@ -35,6 +35,7 @@ internal class OpenCodeReadCache {
     private class CatalogEntry(val catalog: OpenCodeModelCatalog, val storedAt: Duration)
 
     private val modelCatalogs = HashMap<String, CatalogEntry>()
+    private val catalogGenerations = HashMap<String, Long>()
 
     private val versions = HashMap<String, String>()
 
@@ -51,15 +52,21 @@ internal class OpenCodeReadCache {
         entry.catalog
     }
 
-    /** An empty catalog is not kept, so "No Models … then try again" can succeed once a provider connects. */
-    fun storeModelCatalog(catalog: OpenCodeModelCatalog, key: String) {
+    fun catalogGeneration(server: String): Long = synchronized(lock) { catalogGenerations[server] ?: 0L }
+
+    /** A response started before a server upgrade or provider change cannot refill the cache. */
+    fun storeModelCatalog(catalog: OpenCodeModelCatalog, key: String, server: String, generation: Long) {
         synchronized(lock) {
+            if (generation != catalogGeneration(server)) return
             if (catalog.models.isEmpty()) modelCatalogs.remove(key) else modelCatalogs[key] = CatalogEntry(catalog, now())
         }
     }
 
     fun forgetModelCatalogs(server: String) {
-        synchronized(lock) { modelCatalogs.keys.removeAll { it.startsWith("$server|") } }
+        synchronized(lock) {
+            catalogGenerations[server] = catalogGeneration(server) + 1
+            modelCatalogs.keys.removeAll { it.startsWith("$server|") }
+        }
     }
 
     private val sessionParents = HashMap<String, HashMap<String, String?>>()

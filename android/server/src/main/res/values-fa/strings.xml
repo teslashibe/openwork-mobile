@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">این سرور از آرشیو کردن پشتیبانی نمی‌کند. OpenCode را روی رایانه خود به‌روزرسانی کنید.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode اجازه دسترسی به دستگاه‌های شبکه محلی شما را ندارد. در تنظیمات، گزینه «دستگاه‌های نزدیک» را برای OpenCode روشن کنید و دوباره تلاش کنید.</string>
+    <string name="server_local_network_denied">OpenWork اجازه دسترسی به دستگاه‌های شبکه محلی شما را ندارد. در تنظیمات، گزینه «دستگاه‌های نزدیک» را برای OpenWork روشن کنید و دوباره تلاش کنید.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">جلسه بدون عنوان</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">بارگیری جزئیات سرور ممکن نشد</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">این کد جفت‌سازی منقضی شده یا قبلاً استفاده شده است. پیوندهای جفت‌سازی یک‌بارمصرف‌اند و سریع منقضی می‌شوند؛ پیش‌نمایش پیوند در Messages یا Slack می‌تواند آن‌ها را مصرف کند. کد جدیدی از «تنظیمات › جفت‌سازی» در OpenCode Desktop بگیرید یا دستور `opencode pair --remote` را اجرا کنید.</string>
+    <string name="server_error_pairing_expired">این کد جفت‌سازی منقضی شده یا قبلاً استفاده شده است. پیوندهای جفت‌سازی یک‌بارمصرف‌اند و سریع منقضی می‌شوند؛ پیش‌نمایش پیوند در Messages یا Slack می‌تواند آن‌ها را مصرف کند. کد جدیدی از «تنظیمات › جفت‌سازی» در OpenWork / OpenCode Desktop بگیرید یا دستور `opencode pair --remote` را اجرا کنید.</string>
     <string name="server_error_pairing_unsupported">جفت‌سازی ممکن نشد چون این سرور از پیوندهای جفت‌سازی پشتیبانی نمی‌کند. OpenCode Desktop یا CLI را روی رایانه خود به‌روزرسانی کنید یا سرور را دستی وارد کنید.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

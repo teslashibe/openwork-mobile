@@ -43,7 +43,7 @@ data class SystemAction(
     }
 
     companion object {
-        const val URL_SCHEME = "opencode"
+        const val URL_SCHEME = "openwork"
 
         /**
          * `opencode://session/<id>?server=<key>`, `opencode://last-session?server=<key>` and
@@ -53,7 +53,8 @@ data class SystemAction(
          */
         fun fromUrl(url: String): SystemAction? {
             val uri = runCatching { URI(url) }.getOrNull() ?: return null
-            if (uri.scheme?.lowercase() != URL_SCHEME) return null
+            val scheme = uri.scheme?.lowercase()
+            if (scheme != URL_SCHEME && scheme != "opencode") return null
             val query = linkedMapOf<String, String>()
             uri.rawQuery?.split("&")?.forEach { item ->
                 val parts = item.split("=", limit = 2)

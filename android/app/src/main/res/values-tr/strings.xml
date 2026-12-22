@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s ile eşleştirilsin mi?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode, %1$s adresini deneyecek ve ilk yanıt veren adrese geçecek.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode, %1$s ile eşleştirilecek ve ona geçecek.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode, %1$s ve %2$s adreslerini deneyecek ve ilk yanıt verene geçecek.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode, %1$s ve %2$s adreslerini deneyecek ve ilk yanıt verene geçecek.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork, %1$s adresini deneyecek ve ilk yanıt veren adrese geçecek.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork, %1$s ile eşleştirilecek ve ona geçecek.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork, %1$s ve %2$s adreslerini deneyecek ve ilk yanıt verene geçecek.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork, %1$s ve %2$s adreslerini deneyecek ve ilk yanıt verene geçecek.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s için kayıtlı kimlik bilgileri değiştirilebilir.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

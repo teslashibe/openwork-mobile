@@ -129,7 +129,7 @@ final class ComposerExpansionDrawn {
 
 #if DEBUG
 /// Points of Interest around the model list's opening, for Instruments.
-let expansionSignposter = OSSignposter(subsystem: "ai.opencode.mobilecode", category: .pointsOfInterest)
+let expansionSignposter = OSSignposter(subsystem: "com.makesmores.openwork.mobile", category: .pointsOfInterest)
 
 extension Notification.Name {
   static let labExpansionLatency = Notification.Name("lab-expansion-latency")

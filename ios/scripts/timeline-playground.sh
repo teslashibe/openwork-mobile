@@ -11,7 +11,7 @@ set -euo pipefail
 
 ROOT=${0:A:h:h}
 NAME="Timeline Playground"
-BUNDLE=ai.opencode.mobilecode
+BUNDLE=com.makesmores.openwork.mobile
 OUTPUT=$ROOT/.lab-output
 PIDFILE=$OUTPUT/timeline-playground.pid
 build=1 detach=0 simulator=0

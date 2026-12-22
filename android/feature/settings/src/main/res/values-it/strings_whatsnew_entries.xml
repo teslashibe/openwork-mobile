@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Azioni app e scorciatoie</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Avvia una chiamata o una sessione, oppure invia un messaggio, dalle Azioni app dell\'Assistente Google, dalle scorciatoie dell\'app o dalle impostazioni rapide.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Tieni premuta l\'icona dell\'app per vedere le sessioni recenti.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Di\' “Hey Google, avvia una chiamata vocale in OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Di\' “Hey Google, avvia una chiamata vocale in OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Sfera di stato</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Invia dal pannello di condivisione</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Condividi qualsiasi contenuto con OpenCode, scegli una sessione, aggiungi un messaggio e invia senza aprire l\'app.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Condividi qualsiasi contenuto con OpenWork, scegli una sessione, aggiungi un messaggio e invia senza aprire l\'app.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Le sessioni recenti appaiono nella prima riga del pannello di condivisione.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">I file JSON e le esportazioni vengono allegati come file, mantenendo i nomi originali.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continua in OpenCode apre la sessione con ciò che hai condiviso nel campo del messaggio.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continua in OpenWork apre la sessione con ciò che hai condiviso nel campo del messaggio.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Se l\'invio non riesce, Invia più tardi lo invierà la prossima volta che apri l\'app.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Condividi uno screenshot con OpenCode, scrivi una domanda e tocca Invia</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Condividi uno screenshot con OpenWork, scrivi una domanda e tocca Invia</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">La tastiera scorre con il pannello laterale</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Avvia chiamata può chiamare nella sessione che scegli o in una nuova. Se non cambi la scelta, usa l\'ultima sessione visualizzata.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Scegli tra le sessioni fissate e recenti; il riquadro mostra il titolo attuale della sessione.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">I riquadri aprono solo l\'app: non viene inviato nulla finché non parli o scrivi.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Apri le impostazioni rapide, tocca Modifica e trascina al suo posto il riquadro Apri sessione di OpenCode</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Apri le impostazioni rapide, tocca Modifica e trascina al suo posto il riquadro Apri sessione di OpenWork</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Impostazioni senza tastiera</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Animazione di avvio</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">All’avvio da app chiusa, il logo OpenCode si contrae e poi si espande per svelare la tua sessione.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">All’avvio da app chiusa, il logo OpenWork si contrae e poi si espande per svelare la tua sessione.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Trascina una sessione per fissarla</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Avvio semplice</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode si apre su una schermata semplice e passa subito alla sessione appena è pronta, senza animazioni di caricamento.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork si apre su una schermata semplice e passa subito alla sessione appena è pronta, senza animazioni di caricamento.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Suoni di chiamata più delicati</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Connessioni ai server più stabili</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode prova tutti gli indirizzi del server insieme e usa il primo che risponde: così si riconnette quando esci di casa, senza dover disattivare e riattivare la VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork prova tutti gli indirizzi del server insieme e usa il primo che risponde: così si riconnette quando esci di casa, senza dover disattivare e riattivare la VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Un indirizzo che funzionava sulla rete di casa non viene più provato per primo su tutte le altre reti.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Una breve interruzione, lo sblocco del tuo %1$s o l\'apertura delle Impostazioni rapide non fanno più comparire un banner. Riconnessione in corso appare dopo pochi secondi e Offline dopo circa 12, o 4 quando il tuo %1$s non ha rete.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Con una sessione aperta su un server associato tramite Tailscale, disattiva il Wi-Fi e continua a lavorare</string>

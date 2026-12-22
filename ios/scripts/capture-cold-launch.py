@@ -17,7 +17,7 @@ udid = os.environ["SIM_UDID"]
 out = Path(os.environ["LEASE_OUT"]) / sys.argv[1]
 out.mkdir(parents=True, exist_ok=True)
 base = "http://127.0.0.1:" + os.environ["TEST_RUNNER_SESSION_LAB_PORT"]
-bundle = "ai.opencode.mobilecode"
+bundle = "com.makesmores.openwork.mobile"
 
 def sim(*args, **kwargs):
     return subprocess.run(["xcrun", "simctl", *args], check=True, **kwargs)

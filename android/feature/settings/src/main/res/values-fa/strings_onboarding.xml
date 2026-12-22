@@ -21,10 +21,10 @@
     <string name="settings_resonance_clipboard_empty">کلیپ‌بورد شما خالی است</string>
     <string name="settings_resonance_link_problem">یک پیوند جفت‌سازی کامل از تنظیمات ← جفت‌سازی یا opencode pair --remote وارد کنید.</string>
     <string name="settings_resonance_title">جفت‌سازی با رایانه خود</string>
-    <string name="settings_resonance_mode_label">محل اجرای OpenCode</string>
+    <string name="settings_resonance_mode_label">محل اجرای OpenWork</string>
     <string name="settings_resonance_mode_desktop">دسکتاپ</string>
     <string name="settings_resonance_mode_cli">CLI</string>
-    <string name="settings_resonance_desktop_step_open">**OpenCode** را در رایانه خود باز کنید</string>
+    <string name="settings_resonance_desktop_step_open">**OpenWork / OpenCode** را در رایانه خود باز کنید</string>
     <string name="settings_resonance_desktop_step_settings">به **تنظیمات ← جفت‌سازی** بروید</string>
     <string name="settings_resonance_desktop_step_pair">روی **جفت‌سازی دستگاه** کلیک کنید</string>
     <string name="settings_resonance_cli_step_run">در ترمینال خود اجرا کنید</string>

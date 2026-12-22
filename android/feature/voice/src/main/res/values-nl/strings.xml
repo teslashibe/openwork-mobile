@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Oproepen</string>
-    <string name="voice_notification_channel_description">Lopende OpenCode-oproepen</string>
+    <string name="voice_notification_channel_description">Lopende OpenWork-oproepen</string>
     <string name="voice_notification_connecting">Verbinding maken…</string>
     <string name="voice_notification_reconnecting">Opnieuw verbinden…</string>
     <string name="voice_notification_call_ended">Oproep beëindigd</string>

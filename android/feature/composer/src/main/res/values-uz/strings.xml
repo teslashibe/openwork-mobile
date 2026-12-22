@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Biriktirilgan rasm: %1$d / %2$d</string>
     <string name="composer_photo_viewer_image_format">Rasm</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode uchun mikrofonga ruxsat berilmagan. Sozlamalarda ruxsat bering.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork uchun mikrofonga ruxsat berilmagan. Sozlamalarda ruxsat bering.</string>
     <string name="composer_dictation_locale_unsupported">Tilingiz uchun ovozli kiritish hali mavjud emas.</string>
     <string name="composer_dictation_audio_unavailable">Ovozli kiritish audio sessiyani boshlay olmadi.</string>
     <string name="composer_dictation_recognizer_failed">Ovozni matnga aylantirib bo‘lmadi (xato %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Sabab</string>
     <string name="composer_request_failed">Soʻrov bajarilmadi</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode uchun joylashuvga ruxsat berilmagan. Sozlamalarda ruxsat bering.</string>
+    <string name="composer_location_denied">OpenWork uchun joylashuvga ruxsat berilmagan. Sozlamalarda ruxsat bering.</string>
     <string name="composer_location_unavailable">Joylashuvingizni aniqlab bo‘lmadi.</string>
     <string name="composer_request_yes">Ha</string>
     <string name="composer_request_no">Yo‘q</string>

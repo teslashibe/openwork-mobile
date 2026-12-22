@@ -151,6 +151,7 @@ SCRIPT_RANGES = {
 # Names and terms that stay as written in every language, so text made only of them may match
 # the English.
 KEEP_TERMS = [
+    "OpenWork", "S’more",
     "OpenCode", "opencode pair --remote", "opencode", "Claude", "GPT", "Gemini", "macOS", "Linux",
     "Windows", "Android", "iOS", "Tailscale", "Wi-Fi", "GitHub", "Git", "MCP", "LSP", "SSH",
     "HTTP", "HTTPS", "URL", "QR", "API", "CLI", "TUI", "OAuth", "JSON", "Markdown", "Webview",

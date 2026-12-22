@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Ghép cặp với %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode sẽ thử %1$s và chuyển sang địa chỉ phản hồi đầu tiên.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode sẽ ghép cặp với %1$s và chuyển sang đó.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork sẽ thử %1$s và chuyển sang địa chỉ phản hồi đầu tiên.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork sẽ ghép cặp với %1$s và chuyển sang đó.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
     <string name="app_pairing_confirm_replaces">%1$s Thông tin đăng nhập đã lưu cho %2$s có thể bị thay thế.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Đã kết nối với %1$s</string>
-    <string name="app_pairing_invalid_code">Đó không phải mã ghép cặp OpenCode. Mở Cài đặt › Ghép cặp trong OpenCode Desktop hoặc chạy opencode pair --remote, rồi quét mã QR hoặc dán liên kết.</string>
+    <string name="app_pairing_invalid_code">Đó không phải mã ghép cặp OpenCode. Mở Cài đặt › Ghép cặp trong OpenWork / OpenCode Desktop hoặc chạy opencode pair --remote, rồi quét mã QR hoặc dán liên kết.</string>
     <string name="app_pairing_unusable_address">Không thể dùng “%1$s” từ mã ghép cặp này vì địa chỉ này %2$s.</string>
-    <string name="app_pairing_loopback">Máy chủ đó chỉ lắng nghe trên localhost, nên %1$s này không truy cập được. Mở Cài đặt › Ghép cặp trong OpenCode Desktop hoặc chạy opencode pair --remote để kết nối từ mọi mạng.</string>
+    <string name="app_pairing_loopback">Máy chủ đó chỉ lắng nghe trên localhost, nên %1$s này không truy cập được. Mở Cài đặt › Ghép cặp trong OpenWork / OpenCode Desktop hoặc chạy opencode pair --remote để kết nối từ mọi mạng.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Máy chủ bạn đã chia sẻ đến không còn được lưu trên thiết bị này. Hãy kết nối lại rồi chia sẻ lần nữa.</string>

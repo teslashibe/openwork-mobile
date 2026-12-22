@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions އަދި ޝޯޓްކާޓްސް</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant ގެ App Actions، އެޕް ޝޯޓްކާޓްސް، ނުވަތަ Quick Settings އިން ކޯލެއް ނުވަތަ ސެޝަނެއް ފަށާ، ނުވަތަ މެސެޖެއް ފޮނުވާ.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">ފަހުގެ ސެޝަންތައް ބެލުމަށް އެޕް އައިކޮންއަށް އޮބަހައްޓާ.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google، OpenCode ގައި އަޑު ކޯލެއް ފަށާ” މިހެން ބުނޭ</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google، OpenWork ގައި އަޑު ކޯލެއް ފަށާ” މިހެން ބުނޭ</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">ސްޓޭޓަސް އޯބް</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">ޝެއަރ ޝީޓުން ފޮނުވާ</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">ކޮންމެ އެއްޗެއްވެސް OpenCode އަށް ހިއްސާކޮށް، ސެޝަނެއް ހޮވައި، މެސެޖެއް އިތުރުކޮށްފައި، އެޕް ނުހުޅުވާ ފޮނުވާލާ.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">ކޮންމެ އެއްޗެއްވެސް OpenWork އަށް ހިއްސާކޮށް، ސެޝަނެއް ހޮވައި، މެސެޖެއް އިތުރުކޮށްފައި، އެޕް ނުހުޅުވާ ފޮނުވާލާ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">ފަހުގެ ސެޝަންތައް ޝެއަރ ޝީޓުގެ އެންމެ މަތީ ބަރީގައި ފެންނާނެ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON ފައިލްތަކާއި އެކްސްޕޯޓްތައް އޭގެ އަސްލު ނަމާއެކު ފައިލްތަކެއްގެ ގޮތުގައި އެޓޭޗްވާނެ.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">OpenCode ގައި ކުރިއަށްގެންދިޔުން އިން، ހިއްސާކުރި އެތި މެސެޖް ފޮށީގައި ލައިގެން ސެޝަން ހުޅުވާނެ.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">OpenWork ގައި ކުރިއަށްގެންދިޔުން އިން، ހިއްސާކުރި އެތި މެސެޖް ފޮށީގައި ލައިގެން ސެޝަން ހުޅުވާނެ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">ނުފޮނުވޭނަމަ، ފަހުން ފޮނުވާ އިން ދެން އެޕް ހުޅުވާ ފަހަރަކު އެ ފޮނުވާނެ.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">ސްކްރީންޝޮޓެއް OpenCode އަށް ހިއްސާކޮށް، ސުވާލެއް ލިޔެފައި، ފޮނުވުން އަށް ފިތާލާ</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">ސްކްރީންޝޮޓެއް OpenWork އަށް ހިއްސާކޮށް، ސުވާލެއް ލިޔެފައި، ފޮނުވުން އަށް ފިތާލާ</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ޑްރޯވަރއާއެކު ކީބޯޑް ޖެހިލާ</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">ކޯލް ފަށާ އިން ތިބާ ހޮވާ ސެޝަނަކަށް ނުވަތަ އައު ސެޝަނަކަށް ގުޅޭނެ. ބަދަލު ނުކުރާހާ ހިނދަކު ގުޅޭނީ އެންމެ ފަހުން ބެލި ސެޝަނަށް.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">ޕިންކޮށްފައިވާ އަދި ފަހުގެ ސެޝަންތަކުން ޚިޔާރުކުރޭ؛ ޓައިލްގައި ސެޝަންގެ މިހާރުގެ ސުރުޚީ ދައްކާނެ.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">ޓައިލްތަކުން ހުޅުވާނީ ހަމައެކަނި އެޕް: ވާހަކަ ދައްކައި ނުވަތަ ލިޔުމުގެ ކުރިން އެއްވެސް އެއްޗެއް ނުފޮނުވޭނެ.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">ކުއިކް ސެޓިންގްސް ހުޅުވައި، ބަދަލު ގެނައުން އަށް ފިތާލުމަށްފަހު OpenCode ގެ ސެޝަން ހުޅުވާ ޓައިލް ބޭނުންވާ ތަނަކަށް ދަމާލާ</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">ކުއިކް ސެޓިންގްސް ހުޅުވައި، ބަދަލު ގެނައުން އަށް ފިތާލުމަށްފަހު OpenWork ގެ ސެޝަން ހުޅުވާ ޓައިލް ބޭނުންވާ ތަނަކަށް ދަމާލާ</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">ސެޓިންގްސް މަތީގައި ކީބޯޑް ނުހުރޭ</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">ލޯންޗް ބްލޫމް</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">އެޕް އަލުން ފަށާއިރު OpenCode ގެ ނިޝާން އެތެރެއަށް ދަމާލައިފައި ތިބާގެ ސެޝަނަށް ފޮޅިގެންދާނެ.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">އެޕް އަލުން ފަށާއިރު OpenWork ގެ ނިޝާން އެތެރެއަށް ދަމާލައިފައި ތިބާގެ ސެޝަނަށް ފޮޅިގެންދާނެ.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">ސެޝަނެއް ދަމާލައިގެން ޕިން ކުރާ</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">ސާދާކޮށް ހުޅުވުން</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">ލޯޑިންގ އެނިމޭޝަނަކާ ނުލައި، OpenCode ސާދާ ސްކްރީނެއްގައި ހުޅުވި، ތައްޔާރުވުމާއެކު ސީދާ ތިބާގެ ސެޝަނަށް ބަދަލުވާނެއެވެ.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">ލޯޑިންގ އެނިމޭޝަނަކާ ނުލައި، OpenWork ސާދާ ސްކްރީނެއްގައި ހުޅުވި، ތައްޔާރުވުމާއެކު ސީދާ ތިބާގެ ސެޝަނަށް ބަދަލުވާނެއެވެ.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">މަޑު ކޯލް އަޑުތައް</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">އިތުބާރުހުރި ސަރވަރ ގުޅުންތައް</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode އިން ސަރވަރގެ ހުރިހާ އެޑްރެހެއް އެއްފަހަރާ ޓެސްޓުކޮށް، އެންމެ ފުރަތަމަ ޖަވާބުދޭ އެޑްރެސް ބޭނުންކުރެއެވެ. އެހެންކަމުން ގެއިން ނުކުންނައިރު VPN އޮފްކޮށް އޮން ނުކޮށްވެސް އަލުން ގުޅޭނެއެވެ.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork އިން ސަރވަރގެ ހުރިހާ އެޑްރެހެއް އެއްފަހަރާ ޓެސްޓުކޮށް، އެންމެ ފުރަތަމަ ޖަވާބުދޭ އެޑްރެސް ބޭނުންކުރެއެވެ. އެހެންކަމުން ގެއިން ނުކުންނައިރު VPN އޮފްކޮށް އޮން ނުކޮށްވެސް އަލުން ގުޅޭނެއެވެ.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">ގޭގެ ނެޓްވޯކުގައި މަސައްކަތްކުރި އެޑްރެހެއް ދެން އެހެން ހުރިހާ ތަނެއްގައި އެންމެ ފުރަތަމަ ޓެސްޓެއް ނުކުރާނެއެވެ.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">ކުޑަ ވަގުތުކޮޅަކަށް ގުޅުން ކެނޑުމުން، %1$s އަންލޮކްކުރުމުން، ނުވަތަ ކުއިކް ސެޓިންގްސް ތިރިއަށް ދަމާލުމުން ދެން ބެނަރއެއް ނާރާނެއެވެ. “އަލުން ގުޅެމުން” ފެންނާނީ މަދު ސިކުންތުކޮޅަކަށްފަހުއެވެ. އަދި “އޮފްލައިން” ފެންނާނީ ގާތްގަނޑަކަށް 12 ސިކުންތު ފަހުން، ނުވަތަ %1$s ގައި ނެޓްވޯކް ނެތްނަމަ 4 ސިކުންތު ފަހުންނެވެ.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale އާ ޕެއަރކޮށްފައިވާ ސަރވަރެއްގައި ސެޝަނެއް ހުޅުވާފައި، Wi-Fi އޮފްކޮށްލާފައި މަސައްކަތް ކުރިއަށްގެންދާށެވެ</string>

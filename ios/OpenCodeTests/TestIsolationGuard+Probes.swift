@@ -223,8 +223,8 @@ extension TestIsolationGuard {
       "Shared.appTheme",
       key: .appTheme,
       storageKind: .userDefaults(key: "appearance-theme"),
-      expected: "system",
-      initial: .system,
+      expected: "openwork",
+      initial: .openwork,
       snapshot: \.rawValue
     ),
     sharedProbe(

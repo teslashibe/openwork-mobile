@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">ზარები</string>
-    <string name="voice_notification_channel_description">OpenCode-ის მიმდინარე ზარები</string>
+    <string name="voice_notification_channel_description">OpenWork-ის მიმდინარე ზარები</string>
     <string name="voice_notification_connecting">მიმდინარეობს დაკავშირება…</string>
     <string name="voice_notification_reconnecting">ხელახლა უკავშირდება…</string>
     <string name="voice_notification_call_ended">ზარი დასრულდა</string>

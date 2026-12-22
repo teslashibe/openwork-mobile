@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Κλήσεις</string>
-    <string name="voice_notification_channel_description">Κλήσεις OpenCode σε εξέλιξη</string>
+    <string name="voice_notification_channel_description">Κλήσεις OpenWork σε εξέλιξη</string>
     <string name="voice_notification_connecting">Σύνδεση…</string>
     <string name="voice_notification_reconnecting">Επανασύνδεση…</string>
     <string name="voice_notification_call_ended">Η κλήση τερματίστηκε</string>

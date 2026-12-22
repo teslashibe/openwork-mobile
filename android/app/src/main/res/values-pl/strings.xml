@@ -60,10 +60,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Sparować z %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode sprawdzi %1$s i przełączy się na pierwszy adres, który odpowie.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode sparuje się z %1$s i przełączy się na ten serwer.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
+    <string name="app_pairing_confirm_try_one">OpenWork sprawdzi %1$s i przełączy się na pierwszy adres, który odpowie.</string>
+    <string name="app_pairing_confirm_pair_one">OpenWork sparuje się z %1$s i przełączy się na ten serwer.</string>
+    <string name="app_pairing_confirm_try_two">OpenWork sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
+    <string name="app_pairing_confirm_try_many">OpenWork sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
     <string name="app_pairing_confirm_replaces">%1$s Zapisane dane logowania do %2$s mogą zostać zastąpione.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -91,9 +91,9 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Połączono z %1$s</string>
-    <string name="app_pairing_invalid_code">To nie jest kod parowania OpenCode. Otwórz Ustawienia › Parowanie w OpenCode Desktop lub uruchom opencode pair --remote, a następnie zeskanuj kod QR lub wklej link.</string>
+    <string name="app_pairing_invalid_code">To nie jest kod parowania OpenCode. Otwórz Ustawienia › Parowanie w OpenWork / OpenCode Desktop lub uruchom opencode pair --remote, a następnie zeskanuj kod QR lub wklej link.</string>
     <string name="app_pairing_unusable_address">Nie można użyć adresu „%1$s” z tego kodu parowania: %2$s.</string>
-    <string name="app_pairing_loopback">Ten serwer nasłuchuje tylko na localhost, więc ten %1$s nie może się z nim połączyć. Otwórz Ustawienia › Parowanie w OpenCode Desktop lub uruchom opencode pair --remote, aby połączyć się z dowolnej sieci.</string>
+    <string name="app_pairing_loopback">Ten serwer nasłuchuje tylko na localhost, więc ten %1$s nie może się z nim połączyć. Otwórz Ustawienia › Parowanie w OpenWork / OpenCode Desktop lub uruchom opencode pair --remote, aby połączyć się z dowolnej sieci.</string>
 
     <!-- Shares (AppFeatureShares) -->
     <string name="app_share_server_no_longer_saved">Serwer, na który udostępniono dane, nie jest już zapisany na tym urządzeniu. Połącz się z nim ponownie i spróbuj udostępnić jeszcze raz.</string>

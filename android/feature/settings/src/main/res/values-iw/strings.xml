@@ -57,7 +57,7 @@
     <string name="settings_notifications_level_all">הכול</string>
     <string name="settings_notifications_level_attention">רק כשצריך אותי</string>
     <string name="settings_notifications_off_footer">קבל התראה כשהפעלה מסתיימת, שואלת שאלה או דורשת הרשאה.</string>
-    <string name="settings_notifications_blocked_footer">התראות עבור OpenCode כבויות בהגדרות Android.</string>
+    <string name="settings_notifications_blocked_footer">התראות עבור OpenWork כבויות בהגדרות Android.</string>
     <string name="settings_notifications_unsupported_footer">השרת הזה לא תומך בהתראות. עדכן את OpenCode במחשב שלך.</string>
     <string name="settings_notifications_open_android_settings">פתח את הגדרות Android</string>
 
@@ -129,7 +129,7 @@
     <string name="settings_connections_connect_title">חבר את %1$s</string>
     <string name="settings_connections_methods_description">בחר איך לחבר את %1$s.</string>
     <string name="settings_connections_environment_only">%1$s מוגדר באמצעות משתני סביבה ב-%2$s. אין מה לחבר מה%3$s הזה.</string>
-    <string name="settings_connections_key_description">הזן את מפתח ה-API שלך ל-%1$s כדי להשתמש במודלים של %1$s ב-OpenCode.</string>
+    <string name="settings_connections_key_description">הזן את מפתח ה-API שלך ל-%1$s כדי להשתמש במודלים של %1$s ב-OpenWork.</string>
     <string name="settings_connections_key_label">מפתח API של %1$s</string>
     <string name="settings_connections_continue">המשך</string>
     <string name="settings_connections_skip">דלג</string>
@@ -323,5 +323,5 @@
     <string name="settings_pairing_nothing_to_paste_message">אין קישור צימוד בלוח ההעתקה. העתק את הקישור שהפקודה opencode pair מדפיסה, ואז נסה שוב.</string>
     <string name="settings_pairing_point_camera">כוון את המצלמה אל קוד ה-QR</string>
     <string name="settings_pairing_paste_link">הדבק קישור צימוד</string>
-    <string name="settings_pairing_computer_hint">במחשב שלך, פתח את הגדרות ← צימוד ב-OpenCode, או הרץ %1$s במסוף.</string>
+    <string name="settings_pairing_computer_hint">במחשב שלך, פתח את הגדרות ← צימוד ב-OpenWork / OpenCode, או הרץ %1$s במסוף.</string>
 </resources>

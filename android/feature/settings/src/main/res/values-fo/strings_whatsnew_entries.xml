@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions og snarvegir</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Byrja eina samrøðu ella setu, ella send boð, við App Actions hjá Google Assistant, forritssnarvegum ella skundinnstillingum.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Halt forritsikonið inni fyri at síggja tínar nýligu setur.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sig “Hey Google, byrja eina raddsamrøðu í OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sig “Hey Google, byrja eina raddsamrøðu í OpenWork”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Støðukúla</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Send úr deilivalmyndini</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Deil okkurt við OpenCode, vel eina setu, legg boð afturat og send uttan at opna appina.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Deil okkurt við OpenWork, vel eina setu, legg boð afturat og send uttan at opna appina.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Tínar nýliga brúktu setur síggjast í ovastu rað í deilivalmyndini.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON-fílur og útflutningar verða viðheft sum fílur við óbroyttum nøvnum.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Halt fram í OpenCode opnar setuna við tí, tú deildi, í boðareitinum.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Halt fram í OpenWork opnar setuna við tí, tú deildi, í boðareitinum.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ber ikki til at senda, sendir Send seinni tað næstu ferð, tú opnar forritið.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Deil eina skíggjamynd við OpenCode, skriva ein spurning og trýst á Send</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Deil eina skíggjamynd við OpenWork, skriva ein spurning og trýst á Send</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Knappaborðið fylgir síðukarminum</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Byrja samrøðu kann ringja í eina valda ella nýggja setu. Broytir tú einki, ringir hon í setuna, tú hugdi at seinast.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Vel millum festar og nýliga brúktar setur; flísin vísir núverandi heitið á setuni.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Flísarnar opna bert forritið: einki verður sent, fyrr enn tú tosar ella skrivar.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Opna skjótinnstillingarnar, trýst á Rætta og drag OpenCode-flísina Opna setu upp á pláss</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Opna skjótinnstillingarnar, trýst á Rætta og drag OpenWork-flísina Opna setu upp á pláss</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Einki knappaborð yvir innstillingum</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Bleyt byrjan</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Tá ið forritið verður opnað frá grundini, dregst OpenCode-merkið saman og breiðir seg síðani út í setuna.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Tá ið forritið verður opnað frá grundini, dregst OpenWork-merkið saman og breiðir seg síðani út í setuna.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Drag eina setu fyri at festa hana</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Einføld byrjan</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode byrjar við einum einføldum skíggja og fer beint til setuna, so skjótt hon er klár, uttan innlesingarrørslur.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork byrjar við einum einføldum skíggja og fer beint til setuna, so skjótt hon er klár, uttan innlesingarrørslur.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Mildari samrøðuljóð</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Støðugari ambætarasambond</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode roynir allar adressurnar hjá einum ambætara í senn og brúkar ta, sum svarar fyrst. So fæst samband aftur, tá tú fert heimanífrá, uttan at tú sløkkir og tendrar VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork roynir allar adressurnar hjá einum ambætara í senn og brúkar ta, sum svarar fyrst. So fæst samband aftur, tá tú fert heimanífrá, uttan at tú sløkkir og tendrar VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Ein adressa, sum riggaði á heimanetinum, verður ikki longur roynd fyrst allastaðni aðrastaðni.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Eitt stutt sambandsslit, at læsa %1$s hjá tær upp ella at draga snarinnstillingar niður fær ikki longur ein bannara at blunka fram. “Fær samband aftur” kemur fram eftir nøkrum sekundum, og “Uttan samband” eftir umleið 12, ella 4 tá ið tín %1$s ikki hevur net.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Hav eina setu opna á einum ambætara paraðum við Tailscale, sløkk Wi-Fi og halt fram at arbeiða</string>

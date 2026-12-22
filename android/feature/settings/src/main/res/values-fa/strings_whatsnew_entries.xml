@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">اقدامات و میانبرهای برنامه</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">از طریق App Actions در Google Assistant، میانبرهای برنامه یا تنظیمات سریع، تماس یا جلسه‌ای شروع کنید یا پیام بفرستید.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">برای دیدن جلسات اخیر، نماد برنامه را نگه دارید.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">بگویید «Hey Google، در OpenCode یک تماس صوتی شروع کن»</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">بگویید «Hey Google، در OpenWork یک تماس صوتی شروع کن»</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">گوی وضعیت</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">ارسال از صفحه اشتراک‌گذاری</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">هر چیزی را با OpenCode به اشتراک بگذارید، جلسه‌ای انتخاب کنید، پیامی اضافه کنید و بدون باز کردن برنامه بفرستید.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">هر چیزی را با OpenWork به اشتراک بگذارید، جلسه‌ای انتخاب کنید، پیامی اضافه کنید و بدون باز کردن برنامه بفرستید.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">جلسات اخیر شما در ردیف بالای صفحه اشتراک‌گذاری نمایش داده می‌شوند.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">فایل‌های JSON و خروجی‌ها به‌صورت فایل و با همان نام اصلی پیوست می‌شوند.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«ادامه در OpenCode» جلسه را با مورد اشتراک‌گذاشته‌شده در کادر پیام باز می‌کند.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«ادامه در OpenWork» جلسه را با مورد اشتراک‌گذاشته‌شده در کادر پیام باز می‌کند.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">اگر ارسال نشود، «ارسال بعداً» آن را دفعه بعد که برنامه را باز کنید می‌فرستد.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">یک اسکرین‌شات را با OpenCode به اشتراک بگذارید، سؤالی تایپ کنید و روی «ارسال» ضربه بزنید</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">یک اسکرین‌شات را با OpenWork به اشتراک بگذارید، سؤالی تایپ کنید و روی «ارسال» ضربه بزنید</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">حرکت صفحه‌کلید همراه منوی کشویی</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">«شروع تماس» می‌تواند با جلسه‌ای که انتخاب می‌کنید یا یک جلسه جدید تماس بگیرد. تا وقتی تغییرش ندهید، با آخرین جلسه‌ای که دیده‌اید تماس می‌گیرد.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">از میان جلسات سنجاق‌شده و اخیر انتخاب کنید؛ کاشی عنوان فعلی جلسه را نشان می‌دهد.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">کاشی‌ها فقط برنامه را باز می‌کنند: تا وقتی صحبت یا تایپ نکنید چیزی ارسال نمی‌شود.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">تنظیمات سریع را باز کنید، روی ویرایش بزنید و کاشی «باز کردن جلسه» OpenCode را به جای دلخواه بکشید</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">تنظیمات سریع را باز کنید، روی ویرایش بزنید و کاشی «باز کردن جلسه» OpenWork را به جای دلخواه بکشید</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">بسته شدن صفحه‌کلید روی تنظیمات</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">جلوه شکفتن هنگام اجرا</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">هنگام باز کردن برنامه از ابتدا، نشان OpenCode به درون کشیده می‌شود و در جلسه شما می‌شکفد.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">هنگام باز کردن برنامه از ابتدا، نشان OpenWork به درون کشیده می‌شود و در جلسه شما می‌شکفد.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">کشیدن جلسه برای سنجاق کردن</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">اجرای ساده</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode با یک صفحه ساده باز می‌شود و به‌محض آماده شدن، بدون انیمیشن بارگیری مستقیماً به جلسه شما می‌رود.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork با یک صفحه ساده باز می‌شود و به‌محض آماده شدن، بدون انیمیشن بارگیری مستقیماً به جلسه شما می‌رود.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">صداهای ملایم‌تر تماس</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">اتصال پایدارتر به سرور</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode همه آدرس‌های سرور را هم‌زمان امتحان می‌کند و از اولین آدرسی که پاسخ دهد استفاده می‌کند؛ بنابراین وقتی از خانه بیرون می‌روید بدون نیاز به خاموش و روشن کردن VPN دوباره وصل می‌شود.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork همه آدرس‌های سرور را هم‌زمان امتحان می‌کند و از اولین آدرسی که پاسخ دهد استفاده می‌کند؛ بنابراین وقتی از خانه بیرون می‌روید بدون نیاز به خاموش و روشن کردن VPN دوباره وصل می‌شود.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">آدرسی که روی شبکه خانگی کار کرده، دیگر در همه جا در اولویت اول امتحان نمی‌شود.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">قطعی کوتاه، باز کردن قفل %1$s یا پایین کشیدن تنظیمات سریع دیگر نوار هشدار را چشمک‌زن نشان نمی‌دهد. «در حال اتصال دوباره» پس از چند ثانیه و «آفلاین» حدود ۱۲ ثانیه بعد ظاهر می‌شود، یا ۴ ثانیه بعد وقتی %1$s به شبکه وصل نباشد.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">وقتی جلسه‌ای روی سرور جفت‌شده با Tailscale باز است، Wi-Fi را خاموش کنید و به کارتان ادامه دهید</string>

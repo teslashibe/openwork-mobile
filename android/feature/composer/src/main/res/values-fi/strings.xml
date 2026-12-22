@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Kuvaliite %1$d/%2$d</string>
     <string name="composer_photo_viewer_image_format">Kuva</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode ei saa käyttää mikrofonia. Salli käyttö asetuksissa.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork ei saa käyttää mikrofonia. Salli käyttö asetuksissa.</string>
     <string name="composer_dictation_locale_unsupported">Sanelu ei ole vielä käytettävissä kielelläsi.</string>
     <string name="composer_dictation_audio_unavailable">Sanelun ääni-istunnon aloitus epäonnistui.</string>
     <string name="composer_dictation_recognizer_failed">Sanelun muuttaminen tekstiksi epäonnistui (virhe %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Syy</string>
     <string name="composer_request_failed">Pyyntö epäonnistui</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode ei saa käyttää sijaintia. Salli käyttö asetuksissa.</string>
+    <string name="composer_location_denied">OpenWork ei saa käyttää sijaintia. Salli käyttö asetuksissa.</string>
     <string name="composer_location_unavailable">Sijaintiasi ei löytynyt.</string>
     <string name="composer_request_yes">Kyllä</string>
     <string name="composer_request_no">Ei</string>

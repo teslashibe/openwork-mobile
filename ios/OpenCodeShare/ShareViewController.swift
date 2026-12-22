@@ -195,7 +195,7 @@ final class ShareViewController: UIViewController {
         self.isModalInPresentation = model.isSendingOrSaving
       }
       guard await model.saveToContinue() else { return }
-      let title = model.destination?.title ?? "OpenCode"
+      let title = model.destination?.title ?? "OpenWork"
       openApp(ShareConversation.continueURL) { [weak self] opened in
         Task { @MainActor in
           if opened {

@@ -9,7 +9,7 @@ nonisolated struct SessionWindowTarget: Codable, Hashable, Sendable {
   var serverID: String
   var sessionID: String
 
-  static let activityType = "ai.opencode.mobilecode.session-window"
+  static let activityType = "com.makesmores.openwork.mobile.session-window"
 
   init(serverID: String, sessionID: String) {
     self.serverID = serverID

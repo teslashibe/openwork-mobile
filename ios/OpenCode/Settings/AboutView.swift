@@ -50,6 +50,6 @@ struct AboutView: View {
 
 /// Where Settings' policy and help links go.
 nonisolated enum AppLinks {
-  static let privacyPolicy = URL(string: "https://opencode.ai/legal/privacy-policy")!
-  static let support = URL(string: "https://github.com/anomalyco/opencode/issues")!
+  static let privacyPolicy = URL(string: "https://makesmores.com/privacy")!
+  static let support = URL(string: "https://makesmores.com/openwork/")!
 }

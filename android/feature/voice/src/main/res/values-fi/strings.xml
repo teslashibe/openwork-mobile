@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Puhelut</string>
-    <string name="voice_notification_channel_description">Käynnissä olevat OpenCode-puhelut</string>
+    <string name="voice_notification_channel_description">Käynnissä olevat OpenWork-puhelut</string>
     <string name="voice_notification_connecting">Yhdistetään…</string>
     <string name="voice_notification_reconnecting">Yhdistetään uudelleen…</string>
     <string name="voice_notification_call_ended">Puhelu päättynyt</string>

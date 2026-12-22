@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Apeluri</string>
-    <string name="voice_notification_channel_description">Apeluri OpenCode în desfășurare</string>
+    <string name="voice_notification_channel_description">Apeluri OpenWork în desfășurare</string>
     <string name="voice_notification_connecting">Se conectează…</string>
     <string name="voice_notification_reconnecting">Se reconectează…</string>
     <string name="voice_notification_call_ended">Apel încheiat</string>

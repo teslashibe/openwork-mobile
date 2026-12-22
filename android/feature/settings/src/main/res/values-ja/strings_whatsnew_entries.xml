@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">アプリアクションとショートカット</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google アシスタントのアプリアクション、アプリのショートカット、クイック設定から、通話やセッションの開始、メッセージの送信ができます。</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">アプリアイコンを長押しすると、最近のセッションが表示されます。</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">「OK Google、OpenCodeで音声通話を始めて」と話しかける</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">「OK Google、OpenWorkで音声通話を始めて」と話しかける</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">状態を示すオーブ</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">共有シートから送信</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenCodeに共有してセッションを選び、メッセージを添えて送信できます。アプリを開く必要はありません。</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">OpenWorkに共有してセッションを選び、メッセージを添えて送信できます。アプリを開く必要はありません。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">最近使ったセッションが共有シートの一番上の行に表示されます。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSONファイルやエクスポートしたデータは、名前を変えずにファイルとして添付されます。</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">「OpenCodeで続行」でセッションを開くと、共有した内容がメッセージ欄に入ります。</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">「OpenWorkで続行」でセッションを開くと、共有した内容がメッセージ欄に入ります。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">送信できない場合は「後で送信」を選ぶと、次にアプリを開いたときに送信します。</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">スクリーンショットをOpenCodeに共有し、質問を入力して「送信」をタップ</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">スクリーンショットをOpenWorkに共有し、質問を入力して「送信」をタップ</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ドロワーと一緒に動くキーボード</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">「通話を開始」では、指定したセッションや新しいセッションで通話できます。設定を変えなければ、最後に表示したセッションで通話を始めます。</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">ピン留め済みや最近使用したセッションから選べます。タイルにはセッションの現在のタイトルが表示されます。</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">タイルはアプリを開くだけです。話すか入力するまで、何も送信されません。</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">クイック設定を開いて「編集」をタップし、OpenCodeの「セッションを開く」タイルをドラッグして配置</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">クイック設定を開いて「編集」をタップし、OpenWorkの「セッションを開く」タイルをドラッグして配置</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">設定ではキーボードを非表示に</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">起動時のアニメーション</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">アプリを新たに起動すると、OpenCodeのマークがすっと縮み、花開くようにセッションが現れます。</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">アプリを新たに起動すると、OpenWorkのマークがすっと縮み、花開くようにセッションが現れます。</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">セッションをドラッグしてピン留め</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">シンプルな起動画面</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCodeはシンプルな画面で起動し、準備ができ次第、セッションに切り替わります。読み込みアニメーションは表示しません。</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWorkはシンプルな画面で起動し、準備ができ次第、セッションに切り替わります。読み込みアニメーションは表示しません。</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">やさしい通話音</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">サーバー接続を安定化</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCodeはサーバーの全アドレスに同時に接続を試み、最初に応答したものを使います。外出時もVPNをオフ・オンせずに再接続できます。</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWorkはサーバーの全アドレスに同時に接続を試み、最初に応答したものを使います。外出時もVPNをオフ・オンせずに再接続できます。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">自宅のネットワークで使えたアドレスを、外出先でも優先して試すことはなくなりました。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">一時的な切断や%1$sのロック解除、クイック設定を引き下げたときにバナーが一瞬表示されることはなくなりました。「再接続中」は数秒後、「オフライン」は約12秒後（%1$sがネットワーク未接続の場合は4秒後）に表示されます。</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscaleでペアリングしたサーバーのセッションを開き、Wi-Fiをオフにして作業を続けてみよう</string>

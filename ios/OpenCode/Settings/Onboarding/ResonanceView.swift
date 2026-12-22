@@ -264,7 +264,7 @@ struct ResonanceView: View {
   }
 }
 
-/// “Pair with your computer” (`.ob`): the Desktop or CLI steps, Scan Code and
+/// “Pair with OpenWork” (`.ob`): the Desktop or CLI steps, Scan Code and
 /// Add Server Manually, over the field. Its column hangs from the actions, so
 /// larger Dynamic Type raises the title, which the field then clears.
 private struct ResonanceOnboardingPage: View {
@@ -342,7 +342,7 @@ private struct ResonanceOnboardingPage: View {
   }
 
   private var title: some View {
-    Text("Pair with your computer")
+    Text("Pair with OpenWork")
       .resonanceText(.title)
       .foregroundStyle(palette.fg)
       .multilineTextAlignment(.center)
@@ -377,7 +377,7 @@ private struct ResonanceOnboardingPage: View {
 
   private func desktopSteps(shown: Bool) -> some View {
     VStack(alignment: .leading, spacing: Self.rowGap) {
-      step(1, "Open **OpenCode** on your computer")
+      step(1, "Open **OpenWork** or **OpenCode**")
       step(2, "Go to **Settings → Pairing**")
       step(3, "Click **Pair device**")
     }

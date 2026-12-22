@@ -587,7 +587,7 @@ nonisolated enum ConnectionDoctorEngine {
         ? "Your computer is reachable on \(primary?.endpoint ?? "the network") — only the one-time QR code expired or was already used."
         : "Pairing codes are single-use and expire quickly."
       return make(.pairingCodeExpired, "Pairing code expired", note,
-        steps: ["Generate a fresh QR code in OpenCode Desktop or run `opencode pair --remote`.", "Scan the new code right away."],
+        steps: ["Generate a fresh QR code in OpenWork / OpenCode Desktop or run `opencode pair --remote`.", "Scan the new code right away."],
         command: "opencode pair --remote", action: .scanNewQR)
     }
 
@@ -644,8 +644,8 @@ nonisolated enum ConnectionDoctorEngine {
 
     if probes.contains(where: { $0.tcp == .localNetworkDenied }) && device.isWiFi {
       return make(.localNetworkDenied, "Local Network access is off",
-        "iOS blocked OpenCode from reaching local Wi-Fi devices like \(primary?.host ?? "your computer").",
-        steps: ["Open iOS Settings and enable Local Network for OpenCode, then try again."],
+        "iOS blocked OpenWork from reaching local Wi-Fi devices like \(primary?.host ?? "your computer").",
+        steps: ["Open iOS Settings and enable Local Network for OpenWork, then try again."],
         action: .openIOSSettings)
     }
 

@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">ጥሪዎች</string>
-    <string name="voice_notification_channel_description">በሂደት ላይ ያሉ የOpenCode ጥሪዎች</string>
+    <string name="voice_notification_channel_description">በሂደት ላይ ያሉ የOpenWork ጥሪዎች</string>
     <string name="voice_notification_connecting">በመገናኘት ላይ…</string>
     <string name="voice_notification_reconnecting">እንደገና በመገናኘት ላይ…</string>
     <string name="voice_notification_call_ended">ጥሪው ተጠናቋል</string>

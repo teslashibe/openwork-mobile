@@ -336,7 +336,7 @@ struct AppIconBadgeTests {
     #expect(blocked == nil)
     // The same fallback is delivered on timeout; the app can retry the box later.
     let fallback = NotificationContent.content(original, verified: blocked)
-    #expect(fallback.title == "OpenCode")
+    #expect(fallback.title == "OpenWork")
     #expect(fallback.body == "New activity")
     #expect(fallback.threadIdentifier.isEmpty)
     #expect(fallback.badge == nil)
@@ -576,7 +576,7 @@ struct AppIconBadgeTests {
     }
   }
 
-  @Test func rePairingForgetsTheOldIdentityEvenWhenItsSessionsFailToLoad() async {
+  @Test func anotherUsernameKeepsTheOriginalIdentityWhenItsSessionsFailToLoad() async {
     let old = OpenCodeServer(url: "http://192.168.1.20:4096", username: "opencode", password: "old")
     let repaired = OpenCodeServer(url: old.url, username: "kit", password: "new")
     let forgotten = Forgotten()
@@ -593,10 +593,10 @@ struct AppIconBadgeTests {
     await store.receive(\.healthResponse)
     await store.receive(\.homeResponse)
     await store.finish()
-    #expect(store.state.savedServers == [repaired])
-    #expect(forgotten.badges.value == [old.persistenceID])
-    #expect(forgotten.notifications.value == [old.persistenceID])
-    #expect(forgotten.system.value == [ShareConversation.serverKey(for: old.persistenceID)])
+    #expect(store.state.savedServers == [repaired, old])
+    #expect(forgotten.badges.value.isEmpty)
+    #expect(forgotten.notifications.value.isEmpty)
+    #expect(forgotten.system.value.isEmpty)
   }
 
   func makeEditedServerStore(

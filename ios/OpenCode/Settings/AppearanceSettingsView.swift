@@ -17,7 +17,7 @@ nonisolated enum AppearanceTunables {
 /// (`Settings › Appearance › Themes`).
 struct AppearanceSettingsView: View {
   var send: (HomeFeature.SettingsAction) -> Void = { _ in }
-  @Shared(.appTheme) private var appTheme = .system
+  @Shared(.appTheme) private var appTheme = .openwork
   @Shared(.appearanceColorScheme) private var appearanceColorScheme = .system
   @Environment(\.colorScheme) private var systemColorScheme
   @Environment(\.colorSchemeContrast) private var contrast
@@ -147,7 +147,7 @@ struct AppearanceSettingsView: View {
 /// curated theme list scrolls independently below across a soft scroll edge.
 struct ThemesSettingsView: View {
   var send: (HomeFeature.SettingsAction) -> Void = { _ in }
-  @Shared(.appTheme) private var appTheme = .system
+  @Shared(.appTheme) private var appTheme = .openwork
   @Shared(.appearanceColorScheme) private var appearanceColorScheme = .system
   @Environment(\.colorScheme) private var systemColorScheme
   @Environment(\.colorSchemeContrast) private var contrast

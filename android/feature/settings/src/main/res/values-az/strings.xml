@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Hər şey</string>
     <string name="settings_notifications_level_attention">Yalnız mənə ehtiyac olanda</string>
     <string name="settings_notifications_off_footer">Sessiya bitəndə, sual verəndə və ya icazə lazım olanda bildiriş alın.</string>
-    <string name="settings_notifications_blocked_footer">Android tənzimləmələrində OpenCode üçün bildirişlər söndürülüb.</string>
+    <string name="settings_notifications_blocked_footer">Android tənzimləmələrində OpenWork üçün bildirişlər söndürülüb.</string>
     <string name="settings_notifications_unsupported_footer">Bu server bildirişləri dəstəkləmir. Kompüterinizdə OpenCode-u yeniləyin.</string>
     <string name="settings_notifications_open_android_settings">Android tənzimləmələrini aç</string>
 
@@ -126,7 +126,7 @@
     <string name="settings_connections_connect_title">%1$s qoş</string>
     <string name="settings_connections_methods_description">%1$s üçün qoşulma üsulunu seçin.</string>
     <string name="settings_connections_environment_only">%1$s %2$s üzərində mühit dəyişənləri ilə quraşdırılıb. Bu %3$s üzərindən qoşulacaq heç nə yoxdur.</string>
-    <string name="settings_connections_key_description">OpenCode-da %1$s modellərindən istifadə etmək üçün %1$s API açarınızı daxil edin.</string>
+    <string name="settings_connections_key_description">OpenWork-da %1$s modellərindən istifadə etmək üçün %1$s API açarınızı daxil edin.</string>
     <string name="settings_connections_key_label">%1$s API açarı</string>
     <string name="settings_connections_continue">Davam et</string>
     <string name="settings_connections_skip">Keç</string>
@@ -318,5 +318,5 @@
     <string name="settings_pairing_nothing_to_paste_message">Buferdə cütləşdirmə linki yoxdur. opencode pair əmrinin göstərdiyi linki kopyalayıb yenidən cəhd edin.</string>
     <string name="settings_pairing_point_camera">Kameranı QR koda yönəldin</string>
     <string name="settings_pairing_paste_link">Cütləşdirmə linkini yapışdır</string>
-    <string name="settings_pairing_computer_hint">Kompüterinizdə OpenCode tətbiqində Tənzimləmələr → Cütləşdirmə bölməsini açın və ya terminalda %1$s əmrini işlədin.</string>
+    <string name="settings_pairing_computer_hint">Kompüterinizdə OpenWork / OpenCode tətbiqində Tənzimləmələr → Cütləşdirmə bölməsini açın və ya terminalda %1$s əmrini işlədin.</string>
 </resources>

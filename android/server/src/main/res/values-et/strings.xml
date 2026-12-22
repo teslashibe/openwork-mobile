@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">See server ei toeta arhiveerimist. Uuenda OpenCode\'i oma arvutis.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode\'il pole luba kohaliku võrgu seadmetega ühendust luua. Luba seadetes OpenCode\'ile juurdepääs läheduses olevatele seadmetele ja proovi uuesti.</string>
+    <string name="server_local_network_denied">OpenWork\'il pole luba kohaliku võrgu seadmetega ühendust luua. Luba seadetes OpenWork\'ile juurdepääs läheduses olevatele seadmetele ja proovi uuesti.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Pealkirjata seanss</string>

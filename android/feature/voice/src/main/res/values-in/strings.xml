@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Panggilan</string>
-    <string name="voice_notification_channel_description">Panggilan OpenCode yang berlangsung</string>
+    <string name="voice_notification_channel_description">Panggilan OpenWork yang berlangsung</string>
     <string name="voice_notification_connecting">Menghubungkan…</string>
     <string name="voice_notification_reconnecting">Menghubungkan kembali…</string>
     <string name="voice_notification_call_ended">Panggilan berakhir</string>

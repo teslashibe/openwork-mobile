@@ -180,7 +180,7 @@
     <string name="composer_photo_viewer_image_label">Şəkil əlavəsi: %1$d / %2$d</string>
     <string name="composer_photo_viewer_image_format">Şəkil</string>
     <!-- Dictation errors -->
-    <string name="composer_dictation_microphone_denied">OpenCode üçün mikrofona giriş bağlıdır. Tənzimləmələrdə aktivləşdirin.</string>
+    <string name="composer_dictation_microphone_denied">OpenWork üçün mikrofona giriş bağlıdır. Tənzimləmələrdə aktivləşdirin.</string>
     <string name="composer_dictation_locale_unsupported">Diliniz üçün diktə hələ əlçatan deyil.</string>
     <string name="composer_dictation_audio_unavailable">Diktə üçün səs sessiyası başladıla bilmədi.</string>
     <string name="composer_dictation_recognizer_failed">Diktəni mətnə çevirmək mümkün olmadı (xəta %1$d)</string>
@@ -197,7 +197,7 @@
     <string name="composer_request_reason_description">Səbəb</string>
     <string name="composer_request_failed">Sorğu uğursuz oldu</string>
     <!-- Location -->
-    <string name="composer_location_denied">OpenCode üçün yer məlumatına giriş bağlıdır. Tənzimləmələrdə aktivləşdirin.</string>
+    <string name="composer_location_denied">OpenWork üçün yer məlumatına giriş bağlıdır. Tənzimləmələrdə aktivləşdirin.</string>
     <string name="composer_location_unavailable">Yeriniz müəyyən edilə bilmədi.</string>
     <string name="composer_request_yes">Bəli</string>
     <string name="composer_request_no">Xeyr</string>

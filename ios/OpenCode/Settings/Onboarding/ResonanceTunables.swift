@@ -85,7 +85,7 @@ nonisolated struct ResonancePalette: Equatable, Sendable {
     let lift = increasedContrast
     if dark {
       return Self(
-        canvas: .black,
+        canvas: Color(red: 0x08 / 255, green: 0x08 / 255, blue: 0x08 / 255),
         fg: Color(red: 0xf7 / 255, green: 0xf7 / 255, blue: 0xf8 / 255),
         fg2: Color(red: 235 / 255, green: 235 / 255, blue: 245 / 255, opacity: lift ? 0.8 : 0.62),
         fg3: Color(red: 235 / 255, green: 235 / 255, blue: 245 / 255, opacity: lift ? 0.6 : 0.34),
@@ -94,9 +94,9 @@ nonisolated struct ResonancePalette: Equatable, Sendable {
         track: Color(red: 118 / 255, green: 118 / 255, blue: 128 / 255, opacity: 0.22),
         thumb: Color(white: 1, opacity: 0.15),
         well: Color(white: 1, opacity: 0.045),
-        ctaBackground: .white,
-        ctaForeground: Color(red: 0x0a / 255, green: 0x0a / 255, blue: 0x0c / 255),
-        sheet: Color(red: 0x1c / 255, green: 0x1c / 255, blue: 0x1e / 255),
+        ctaBackground: Color(red: 0xFF / 255, green: 0x6A / 255, blue: 0x2B / 255),
+        ctaForeground: Color(red: 0x16 / 255, green: 0x16 / 255, blue: 0x16 / 255),
+        sheet: Color(red: 0x16 / 255, green: 0x16 / 255, blue: 0x16 / 255),
         group: Color(red: 118 / 255, green: 118 / 255, blue: 128 / 255, opacity: 0.18),
         scrim: Color(white: 0, opacity: 0.5),
         glass: Color(red: 38 / 255, green: 38 / 255, blue: 41 / 255, opacity: 0.78),
@@ -105,7 +105,7 @@ nonisolated struct ResonancePalette: Equatable, Sendable {
       )
     }
     return Self(
-      canvas: Color(red: 0xf6 / 255, green: 0xf6 / 255, blue: 0xf4 / 255),
+      canvas: Color(red: 0xFB / 255, green: 0xFA / 255, blue: 0xF6 / 255),
       fg: Color(red: 0x11 / 255, green: 0x11 / 255, blue: 0x13 / 255),
       fg2: Color(red: 17 / 255, green: 17 / 255, blue: 19 / 255, opacity: lift ? 0.8 : 0.62),
       fg3: Color(red: 17 / 255, green: 17 / 255, blue: 19 / 255, opacity: lift ? 0.6 : 0.38),
@@ -114,9 +114,9 @@ nonisolated struct ResonancePalette: Equatable, Sendable {
       track: Color(red: 118 / 255, green: 118 / 255, blue: 128 / 255, opacity: 0.14),
       thumb: .white,
       well: Color(white: 0, opacity: 0.035),
-      ctaBackground: Color(red: 0x11 / 255, green: 0x11 / 255, blue: 0x13 / 255),
-      ctaForeground: .white,
-      sheet: Color(red: 0xf2 / 255, green: 0xf2 / 255, blue: 0xf4 / 255),
+      ctaBackground: Color(red: 0xFF / 255, green: 0x6A / 255, blue: 0x2B / 255),
+      ctaForeground: Color(red: 0x16 / 255, green: 0x16 / 255, blue: 0x16 / 255),
+      sheet: Color(red: 0xF5 / 255, green: 0xF4 / 255, blue: 0xEE / 255),
       group: .white,
       scrim: Color(white: 0, opacity: 0.22),
       glass: Color(red: 250 / 255, green: 250 / 255, blue: 250 / 255, opacity: 0.8),

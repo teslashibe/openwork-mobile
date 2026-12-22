@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Aramalar</string>
-    <string name="voice_notification_channel_description">Devam eden OpenCode aramaları</string>
+    <string name="voice_notification_channel_description">Devam eden OpenWork aramaları</string>
     <string name="voice_notification_connecting">Bağlanılıyor…</string>
     <string name="voice_notification_reconnecting">Yeniden bağlanılıyor…</string>
     <string name="voice_notification_call_ended">Arama sona erdi</string>

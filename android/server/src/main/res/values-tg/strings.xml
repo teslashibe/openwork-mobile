@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">Ин сервер архивкуниро дастгирӣ намекунад. OpenCode-ро дар компютери худ навсозӣ кунед.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode барои дастрасӣ ба дастгоҳҳои шабакаи маҳаллии шумо иҷозат надорад. Дар танзимотҳо «Дастгоҳҳои наздик»-ро барои OpenCode фаъол кунед ва аз нав кӯшиш кунед.</string>
+    <string name="server_local_network_denied">OpenWork барои дастрасӣ ба дастгоҳҳои шабакаи маҳаллии шумо иҷозат надорад. Дар танзимотҳо «Дастгоҳҳои наздик»-ро барои OpenWork фаъол кунед ва аз нав кӯшиш кунед.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Сессияи беном</string>
@@ -113,7 +113,7 @@
     <string name="server_error_load_server_details">Бор кардани тафсилоти сервер нашуд</string>
 
     <!-- LiveConnection.kt -->
-    <string name="server_error_pairing_expired">Муҳлати ин рамзи ҷуфткунӣ гузаштааст ё он аллакай истифода шудааст. Пайвандҳои ҷуфткунӣ танҳо як бор кор мекунанд ва муҳлаташон зуд мегузарад — пешнамоиши истинод дар Messages ё Slack метавонад онҳоро истифода барад. Дар OpenCode Desktop аз Танзимотҳо › Ҷуфткунӣ рамзи нав гиред ё `opencode pair --remote`-ро иҷро кунед.</string>
+    <string name="server_error_pairing_expired">Муҳлати ин рамзи ҷуфткунӣ гузаштааст ё он аллакай истифода шудааст. Пайвандҳои ҷуфткунӣ танҳо як бор кор мекунанд ва муҳлаташон зуд мегузарад — пешнамоиши истинод дар Messages ё Slack метавонад онҳоро истифода барад. Дар OpenWork / OpenCode Desktop аз Танзимотҳо › Ҷуфткунӣ рамзи нав гиред ё `opencode pair --remote`-ро иҷро кунед.</string>
     <string name="server_error_pairing_unsupported">Ҷуфтшавӣ нашуд, зеро ин сервер пайвандҳои ҷуфткуниро дастгирӣ намекунад. Дар компютери худ OpenCode Desktop ё CLI-ро навсозӣ кунед ё серверро дастӣ ворид кунед.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->

@@ -309,8 +309,8 @@ struct AppFeature {
     func errorReport(appVersion: String, build: String, generatedAt: Date) -> String? {
       guard let message = errorMessage else { return nil }
       var lines = [
-        "OpenCode connection error",
-        "App: OpenCode \(appVersion) (\(build))",
+        "OpenWork connection error",
+        "App: OpenWork \(appVersion) (\(build))",
         "Report generated at: \(generatedAt.ISO8601Format())",
       ]
       if let context = errorContext {
@@ -935,19 +935,13 @@ struct AppFeature {
         let saved = server.keepingAddressOrder(of: state.connectionAttempt?.server)
         state.load(saved)
         // An edited entry is replaced only after its sessions load.
-        var forgotten: [Effect<Action>] = []
         if state.editingSavedServer == nil {
-          // Re-pairing can give a saved server a new identity; forget the old
-          // one's now, since remembering this one drops it whatever the
-          // sessions' read does.
-          let superseded = Set(state.knownServers.filter { server.supersedes($0) && $0.persistenceID != server.persistenceID }.map(\.persistenceID))
-          forgotten = superseded.sorted().map { forgetIdentity($0, &state) }
           if let currentReturn = state.returnServer, saved.supersedes(currentReturn) {
             state.returnServer = saved
           }
           saved.remember()
         }
-        return .merge(forgotten + [.run { send in
+        return .run { send in
           do throws(OpenCodeClientError) {
             LabMarks.mark("home_snapshot_request")
             let snapshot = try await openCodeClient.homeSnapshot(server)
@@ -957,7 +951,7 @@ struct AppFeature {
             await send(.homeResponse(attemptID: attemptID, .failure(error)))
           }
         }
-        .cancellable(id: CancelID.home, cancelInFlight: true)])
+        .cancellable(id: CancelID.home, cancelInFlight: true)
 
       case let .healthResponse(attemptID, .failure(error)):
         guard let attempt = state.connectionAttempt,

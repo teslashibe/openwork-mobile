@@ -62,7 +62,7 @@
     <string name="server_error_archiving_unsupported">このサーバーはアーカイブに対応していません。コンピューターのOpenCodeを更新してください。</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCodeにはローカルネットワーク上のデバイスへの接続が許可されていません。設定でOpenCodeの「付近のデバイス」を許可してから、もう一度試してください。</string>
+    <string name="server_local_network_denied">OpenWorkにはローカルネットワーク上のデバイスへの接続が許可されていません。設定でOpenWorkの「付近のデバイス」を許可してから、もう一度試してください。</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">無題のセッション</string>

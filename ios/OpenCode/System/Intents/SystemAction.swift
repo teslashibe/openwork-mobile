@@ -44,13 +44,13 @@ nonisolated struct SystemAction: Equatable, Sendable {
 // MARK: Links
 
 nonisolated extension SystemAction {
-  static let urlScheme = "opencode"
+  static let urlScheme = "openwork"
 
   /// `opencode://session/<id>?server=<key>` and
   /// `opencode://new-session?server=<key>&project=<id>`. Links only open:
   /// a web page must never be able to start a call.
   init?(url: URL) {
-    guard url.scheme?.lowercased() == Self.urlScheme,
+    guard let scheme = url.scheme?.lowercased(), scheme == Self.urlScheme || scheme == "opencode",
           let components = URLComponents(url: url, resolvingAgainstBaseURL: false) else { return nil }
     let query = Dictionary(
       (components.queryItems ?? []).compactMap { item in item.value.map { (item.name, $0) } },

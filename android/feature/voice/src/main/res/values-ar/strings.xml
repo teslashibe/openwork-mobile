@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">المكالمات</string>
-    <string name="voice_notification_channel_description">مكالمات OpenCode الجارية</string>
+    <string name="voice_notification_channel_description">مكالمات OpenWork الجارية</string>
     <string name="voice_notification_connecting">جارٍ الاتصال…</string>
     <string name="voice_notification_reconnecting">جارٍ إعادة الاتصال…</string>
     <string name="voice_notification_call_ended">انتهت المكالمة</string>

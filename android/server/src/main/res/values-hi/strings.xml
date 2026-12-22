@@ -68,7 +68,7 @@
     <string name="server_error_archiving_unsupported">यह सर्वर सेशन संग्रहित करने का समर्थन नहीं करता। अपने कंप्यूटर पर OpenCode अपडेट करें।</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode को आपके स्थानीय नेटवर्क के डिवाइस से जुड़ने की अनुमति नहीं है। सेटिंग्स में OpenCode के लिए आस-पास के डिवाइस की अनुमति चालू करें, फिर से कोशिश करें।</string>
+    <string name="server_local_network_denied">OpenWork को आपके स्थानीय नेटवर्क के डिवाइस से जुड़ने की अनुमति नहीं है। सेटिंग्स में OpenWork के लिए आस-पास के डिवाइस की अनुमति चालू करें, फिर से कोशिश करें।</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">बिना शीर्षक का सेशन</string>

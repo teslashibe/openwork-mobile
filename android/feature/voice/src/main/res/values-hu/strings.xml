@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Hívások</string>
-    <string name="voice_notification_channel_description">Folyamatban lévő OpenCode-hívások</string>
+    <string name="voice_notification_channel_description">Folyamatban lévő OpenWork-hívások</string>
     <string name="voice_notification_connecting">Csatlakozás…</string>
     <string name="voice_notification_reconnecting">Újracsatlakozás…</string>
     <string name="voice_notification_call_ended">A hívás véget ért</string>

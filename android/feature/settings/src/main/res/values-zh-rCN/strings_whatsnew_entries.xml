@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">应用操作与快捷方式</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">通过 Google 助理的应用操作、应用快捷方式或快捷设置，即可发起通话、新建会话或发送消息。</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">长按应用图标即可查看最近会话。</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">说“嘿 Google，在 OpenCode 中发起语音通话”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">说“嘿 Google，在 OpenWork 中发起语音通话”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">状态球</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">从分享面板直接发送</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">将内容分享到 OpenCode，选择会话、补充消息即可发送，无需打开应用。</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">将内容分享到 OpenWork，选择会话、补充消息即可发送，无需打开应用。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">最近使用的会话会显示在分享面板的第一行。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON 文件和导出内容会作为文件附件添加，并保留原文件名。</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">点按“在 OpenCode 中继续”会打开会话，并将分享的内容放入消息框。</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">点按“在 OpenWork 中继续”会打开会话，并将分享的内容放入消息框。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">如果无法发送，选择“稍后发送”，下次打开应用时就会发送。</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">将截图分享到 OpenCode，输入问题，然后点按“发送”</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">将截图分享到 OpenWork，输入问题，然后点按“发送”</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">键盘随侧边栏滑动</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">“开始通话”可在选定的会话或新会话中发起通话。默认使用你上次查看的会话，也可自行更改。</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">可从已置顶和最近使用的会话中选择，图块会显示会话的当前标题。</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">图块只会打开应用，在你说话或输入之前不会发送任何内容。</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">打开快捷设置，点按“编辑”，将 OpenCode 的“打开会话”图块拖到所需位置</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">打开快捷设置，点按“编辑”，将 OpenWork 的“打开会话”图块拖到所需位置</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">键盘不再遮挡设置</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">绽放启动动画</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">冷启动应用时，OpenCode 标志会先收拢，再绽放展开，进入你的会话。</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">冷启动应用时，OpenWork 标志会先收拢，再绽放展开，进入你的会话。</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">拖动会话即可置顶</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">简洁启动</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode 启动时显示简洁页面，会话准备好后便直接切换过去，不显示加载动画。</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenWork 启动时显示简洁页面，会话准备好后便直接切换过去，不显示加载动画。</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">通话音效更柔和</string>
@@ -840,7 +840,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">服务器连接更稳定</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode 会同时尝试服务器的所有地址，使用最先响应的地址。离开家后也能重新连接，无需关闭再开启 VPN。</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenWork 会同时尝试服务器的所有地址，使用最先响应的地址。离开家后也能重新连接，无需关闭再开启 VPN。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">离开家庭网络后，不再优先尝试曾在家中可用的地址。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">短暂断连、解锁%1$s或下拉快捷设置时，不再闪现横幅。几秒后会显示“正在重新连接”，约 12 秒后显示“离线”（当你的%1$s没有网络时约为 4 秒）。</string>
     <string name="settings_whatsnew_entry_server_addresses_example">在通过 Tailscale 配对的服务器上打开会话，关闭 Wi-Fi，继续工作</string>

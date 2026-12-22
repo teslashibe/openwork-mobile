@@ -150,7 +150,11 @@ struct WhatsNewTests {
   @Test
   func splitDayAdditionsEachNameAnEntry() {
     let all = Set(WhatsNewEntry.all.map(\.id))
+#if APP_STORE
+    #expect(all.isEmpty)
+#else
     #expect(addedOnSplitDayMissing(from: all).isEmpty, "No entry with this ID: \(addedOnSplitDayMissing(from: all))")
+#endif
     #expect(Self.addedOnSplitDay.isDisjoint(with: Self.previousIDs))
   }
 
@@ -175,7 +179,11 @@ struct WhatsNewTests {
 
     // Seen everything but the newest of the merged voice entries: Voice Calls is new.
     $seenIDs.withLock { $0 = Self.previousIDs.union(added).subtracting(["call-voice"]) }
+#if APP_STORE
+    #expect(WhatsNewFeature.State().unseenFeatures.isEmpty)
+#else
     #expect(WhatsNewFeature.State().unseenFeatures.map(\.id) == ["call-voice"])
+#endif
 
     // Seen only that newest one: the whole merged feature counts as seen.
     $seenIDs.withLock { $0 = Self.previousIDs.union(added).subtracting(["voice-gpt-live", "voice-live-activity", "hold-stop-to-call"]) }
@@ -521,7 +529,11 @@ struct WhatsNewTests {
     #expect(state.developerFeatures == [dev])
     #expect(state.unseenFeatures.isEmpty)
     #expect(!state.showsButton, "Developer-only entries never bring back the drawer What’s New button")
+#if APP_STORE
+    #expect(WhatsNewEntry.developerFeatures.isEmpty)
+#else
     #expect(WhatsNewEntry.developerFeatures.map(\.id).contains("mac-motion-playgrounds"))
+#endif
     #expect(!WhatsNewEntry.features.map(\.id).contains("mac-motion-playgrounds"))
   }
 
@@ -532,9 +544,13 @@ struct WhatsNewTests {
     let dates = entries.compactMap { Calendar.current.date(from: $0.day) }
     #expect(dates.count == entries.count)
     #expect(dates == dates.sorted(by: >), "Newest first")
+#if APP_STORE
+    #expect(entries.isEmpty)
+#else
     #expect(WhatsNewEntry.features.count >= 10)
     #expect(!WhatsNewEntry.developerFeatures.isEmpty)
     #expect(!WhatsNewEntry.smallerChanges.isEmpty)
+#endif
     #expect(WhatsNewEntry.features.count + WhatsNewEntry.developerFeatures.count + WhatsNewEntry.smallerChanges.count == entries.count)
     #expect(!entries.contains { $0.id == "problem-reports" }, "Report a Problem is gone from the app")
     for entry in entries {
