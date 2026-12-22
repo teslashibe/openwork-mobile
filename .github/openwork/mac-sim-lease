@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Lease one existing simulator and isolated DerivedData on a disposable GitHub Mac."""
+import fcntl
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+if os.environ.get("RUNNER_ENVIRONMENT") != "github-hosted" or sys.argv[1:2] != ["--"]:
+    sys.exit("This lease is only for a disposable GitHub-hosted macOS runner.")
+temp = Path(os.environ["RUNNER_TEMP"])
+with (temp / "openwork-build.lock").open("w") as lock:
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    env = os.environ.copy()
+    env["SIM_DD"] = tempfile.mkdtemp(prefix="openwork-", dir=temp)
+    simulator = sys.argv[-1] == "iphonesimulator"
+    if simulator:
+        devices = json.loads(subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"]))["devices"]
+        available = [
+            d["udid"] for runtime in sorted(devices, reverse=True) if ".iOS-26-" in runtime
+            for d in devices[runtime] if d["name"] == "iPhone 17 Pro Max" and d["state"] == "Shutdown"
+        ]
+        if not available:
+            sys.exit("No idle iPhone 17 Pro Max running iOS 26")
+        env["SIM_UDID"] = available[0]
+    try:
+        sys.exit(subprocess.call(sys.argv[2:], env=env))
+    finally:
+        if simulator:
+            subprocess.run(["xcrun", "simctl", "shutdown", env["SIM_UDID"]], stderr=subprocess.DEVNULL)
