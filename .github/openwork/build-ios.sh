@@ -51,7 +51,7 @@ zip="$out/Smore-OpenWork-0.1.0-ios-$kind.zip"
 ditto -c -k --keepParent "$app" "$zip"
 unzip -tq "$zip"
 if [[ "$sdk" == iphonesimulator ]]; then
-  suites=(PairingLinkNameTests ThemePaletteTests AppStoreBuildTests BrowserLinkPolicyTests WhatsNewTests)
+  suites=(PairingLinkNameTests ThemePaletteTests AppStoreBuildTests BrowserLinkPolicyTests WhatsNewTests ShareSenderTests)
   selection=()
   for suite in "${suites[@]}"; do
     selection+=("-only-testing:OpenCodeTests/$suite")
