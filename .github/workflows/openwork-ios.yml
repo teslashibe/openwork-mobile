@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       host:
-        description: Hosted Mac architecture
+        description: Hosted Mac for the device build (the simulator requires Apple silicon)
         type: choice
         options: [arm64, intel]
         default: arm64
@@ -15,7 +15,8 @@ concurrency:
 jobs:
   build:
     if: github.repository == 'teslashibe/openwork-mobile' && github.ref == 'refs/heads/dev'
-    runs-on: ${{ inputs.host == 'intel' && 'macos-26-intel' || 'macos-26' }}
+    # Project.swift excludes x86_64 from the simulator app. Intel can cross-compile for a device.
+    runs-on: ${{ matrix.sdk == 'iphoneos' && inputs.host == 'intel' && 'macos-26-intel' || 'macos-26' }}
     timeout-minutes: 55
     strategy:
       fail-fast: false
