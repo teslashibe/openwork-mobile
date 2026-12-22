@@ -17,7 +17,8 @@ jobs:
     if: github.repository == 'teslashibe/openwork-mobile' && github.ref == 'refs/heads/dev'
     # Project.swift excludes x86_64 from the simulator app. Intel can cross-compile for a device.
     runs-on: ${{ matrix.sdk == 'iphoneos' && inputs.host == 'intel' && 'macos-26-intel' || 'macos-26' }}
-    timeout-minutes: 55
+    # A cold simulator builds the whole app twice (Release, then Debug for tests).
+    timeout-minutes: 85
     strategy:
       fail-fast: false
       matrix:

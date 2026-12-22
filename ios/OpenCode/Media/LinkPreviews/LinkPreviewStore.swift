@@ -146,6 +146,11 @@ nonisolated struct DeferredRetries<Payload> {
   private var order: [String] = []
   private var retries: [String: Int] = [:]
 
+  init(limit: Int, retryLimit: Int) {
+    self.limit = limit
+    self.retryLimit = retryLimit
+  }
+
   /// A snapshot, safe to walk while retrying.
   var all: [String: Entry] { entries }
 
@@ -204,6 +209,10 @@ nonisolated private struct BoundedCache<Value> {
   let limit: Int
   private(set) var values: [String: Value] = [:]
   private var order: [String] = []
+
+  init(limit: Int) {
+    self.limit = limit
+  }
 
   var count: Int { values.count }
 

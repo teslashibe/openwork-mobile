@@ -51,15 +51,22 @@ zip="$out/Smore-OpenWork-0.1.0-ios-$kind.zip"
 ditto -c -k --keepParent "$app" "$zip"
 unzip -tq "$zip"
 if [[ "$sdk" == iphonesimulator ]]; then
-  suites=(PairingLinkNameTests ThemePaletteTests AppStoreBuildTests BrowserLinkPolicyTests WhatsNewTests ShareSenderTests)
+  suites=(
+    PairingLinkNameTests ThemePaletteTests AppStoreBuildTests BrowserLinkPolicyTests WhatsNewTests ShareSenderTests
+    FirstComputerPairingTests ServerSwitchingTests SelectedTranscriptCancellationTests
+    ProjectIconTests P1server1Tests LinkPreviewStoreTests LinkPreviewStorePressureTests
+  )
   selection=()
   for suite in "${suites[@]}"; do
     selection+=("-only-testing:OpenCodeTests/$suite")
   done
   results="$SIM_DD/OpenWork.xcresult"
+  status=0
   xcodebuild "${common[@]}" -quiet -configuration Debug ENABLE_TESTABILITY=YES -parallel-testing-enabled NO \
-    -resultBundlePath "$results" "${selection[@]}" test
+    -resultBundlePath "$results" "${selection[@]}" test || status=$?
+  # Keep the failed case names when Xcode reports an assertion failure.
   xcrun xcresulttool get test-results tests --path "$results" --compact > "$out/tests.json"
+  if ((status)); then exit "$status"; fi
   python3 - "$out/tests.json" "${suites[@]}" <<'PY'
 import json,sys
 from pathlib import Path
@@ -70,6 +77,8 @@ def cases(nodes, path=()):
             yield "/".join(labels),node.get("result")
         yield from cases(node.get("children") or [],labels)
 tests=list(cases(json.loads(Path(sys.argv[1]).read_text())["testNodes"]))
+for name,result in tests:
+    if result!="Passed": sys.exit(f"{name}: {result}")
 for suite in sys.argv[2:]:
     passed=sum(suite in name and result=="Passed" for name,result in tests)
     if not passed: sys.exit(f"No passing cases recorded for {suite}")
