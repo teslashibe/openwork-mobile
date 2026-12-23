@@ -62,8 +62,8 @@ struct NewMessagesReceiptTests {
       $0.openCodeClient.familyPendingRequests = { _, _, _ throws(OpenCodeClientError) in throw OpenCodeClientError(message: "Offline") }
       $0.openCodeClient.pendingInputs = { _, _ in [] }
       $0.openCodeClient.contextUsage = { _, _ in .inconclusive }
-      $0.openCodeClient.viewSession = { server, sessionID, viewedAt throws(OpenCodeClientError) in
-        try await OpenCodeClient.requestViewSession(server, sessionID: sessionID, viewedAtMilliseconds: viewedAt)
+      $0.openCodeClient.viewSession = { server, sessionID, idle throws(OpenCodeClientError) in
+        try await OpenCodeClient.requestViewSession(server, sessionID: sessionID, idle: idle)
       }
     }
   }
