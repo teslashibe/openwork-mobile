@@ -216,12 +216,15 @@ struct TestIsolationGuardTests {
   func interleavingAsyncScopesSerializeAndNestedScopesDoNotResetLiveState() async {
     let gate = TestIsolationGuard.ScopeGate()
     let timeline = Mutex<[String]>([])
+    // Swift 6.2's region isolation refuses the Mutex captured into two async let
+    // bodies; one @Sendable recorder formed up front carries the same appends.
+    let record: @Sendable (String) -> Void = { event in timeline.withLock { $0.append(event) } }
 
     async let first: [String] = TestIsolationGuard.capturingViolations(
       in: "firstInterleavingAsyncTest()",
       gate: gate
     ) {
-      timeline.withLock { $0.append("first:start") }
+      record("first:start")
       AnimationTimeScale.shared.setScale(0.25)
       UIView.setAnimationsEnabled(false)
       try? await Task.sleep(for: .milliseconds(25))
@@ -229,19 +232,19 @@ struct TestIsolationGuardTests {
       #expect(!UIView.areAnimationsEnabled)
       AnimationTimeScale.shared.reset()
       UIView.setAnimationsEnabled(true)
-      timeline.withLock { $0.append("first:end") }
+      record("first:end")
     }
 
     async let second: [String] = TestIsolationGuard.capturingViolations(
       in: "secondInterleavingAsyncTest()",
       gate: gate
     ) {
-      timeline.withLock { $0.append("second:start") }
+      record("second:start")
       AnimationTimeScale.shared.setScale(0.5)
       try? await Task.sleep(for: .milliseconds(25))
       #expect(AnimationTimeScale.shared.scale == 0.5)
       AnimationTimeScale.shared.reset()
-      timeline.withLock { $0.append("second:end") }
+      record("second:end")
     }
 
     let (firstViolations, secondViolations) = await (first, second)
