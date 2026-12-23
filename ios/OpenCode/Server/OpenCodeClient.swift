@@ -186,7 +186,10 @@ nonisolated struct OpenCodeClient: Sendable {
 
 nonisolated extension OpenCodeClient: DependencyKey, TestDependencyKey {
 
-  static let liveValue = Self(
+  static let liveValue = makeLiveValue()
+
+  private static func makeLiveValue() -> Self {
+    Self(
     health: requestHealth,
     redeemPairing: requestRedeemPairing,
     homeSnapshot: requestHomeSnapshotSharingWindows,
@@ -275,7 +278,8 @@ nonisolated extension OpenCodeClient: DependencyKey, TestDependencyKey {
     },
     markdownImage: requestMarkdownImage,
     events: subscribeEventsSharingWindows
-  )
+    )
+  }
 
   /// Tests override only the endpoints they exercise. Keeping the concrete
   /// client as the base preserves that long-standing pattern without an
