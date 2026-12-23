@@ -2,7 +2,7 @@
 
 Check a build on your laptop, answer your agent and switch to your desktop from the same phone
 
-**[Download the Android APK](https://github.com/teslashibe/openwork-mobile/releases/download/android/v0.1.0-preview.1/Smore-OpenWork-0.1.0-android.apk)** · [Release notes and checksum](https://github.com/teslashibe/openwork-mobile/releases/tag/android/v0.1.0-preview.1) · [iOS project](ios/) · [OpenWork for Mac](https://github.com/teslashibe/openwork)
+**[Download the Android APK](https://github.com/teslashibe/openwork-mobile/releases/download/android/v0.1.0-preview.1/Smore-OpenWork-0.1.0-android.apk)** · [Release notes and checksum](https://github.com/teslashibe/openwork-mobile/releases/tag/android/v0.1.0-preview.1) · [OpenWork for Mac](https://makesmores.com/openwork/)
 
 OpenWork is a free, open source remote for [OpenWork](https://makesmores.com/openwork/) and [OpenCode](https://opencode.ai/mobile). Your sessions keep running on the computer where you started them. Pair each computer once, then tap its name to switch. You can keep your laptop on one version and try a newer one on your desktop.
 
@@ -17,12 +17,14 @@ OpenWork is a free, open source remote for [OpenWork](https://makesmores.com/ope
 | Platform | Availability |
 | --- | --- |
 | Android 13 or later | [Signed APK, 0.1.0 preview 1](https://github.com/teslashibe/openwork-mobile/releases/tag/android/v0.1.0-preview.1) |
-| iPhone and iPad, iOS 26 or later | [Swift source](ios/) · No TestFlight or App Store download yet |
+| iPhone and iPad, iOS 26 or later | No public install yet · [Swift source](ios/) |
+
+We’ve built the iPhone and iPad app and tested it in Simulator. The device build still needs Apple signing and provisioning. We’ll post the public install link on the [OpenWork page](https://makesmores.com/openwork/#mobile) when it’s available.
 
 ## Connect a computer
 
 1. On the computer, open **Settings → Pairing → Pair device**. For the OpenCode CLI, run `opencode pair --remote`. The code works once and expires after five minutes.
-2. In OpenWork on your phone, tap **Scan Code**. You can also paste a pairing link or enter the server address and credentials manually. Treat the link like a password.
+2. In OpenWork on your phone, tap **Scan Code**. In Simulator, choose **Copy link** on the Mac, then **Scan Code → Paste Link** in OpenWork. You can also enter the server address and credentials manually. Treat the link like a password.
 3. To add another computer, open the sessions drawer, tap the computer’s name, then choose **Manage Servers… → Add Server**. Tap a saved computer in the drawer menu to switch.
 
 Each computer keeps its own sessions, credentials and server version. Give computers short names in Settings. If two names match, the menu distinguishes them with a port or number. If a computer is offline or refuses sign-in, the app returns to the previous computer. Pairing with a different username or set of addresses creates a separate entry. Use Edit Server to replace a saved entry.
@@ -50,7 +52,7 @@ Open pull requests against `teslashibe/openwork-mobile:dev`. To bring in changes
 
 We version the apps separately in [GitHub Releases](https://github.com/teslashibe/openwork-mobile/releases). Tags start with `android/v` or `ios/v` and point to the source used for that build.
 
-The apps use `com.makesmores.openwork.mobile` and store their credentials separately from OpenCode. Push delivery, automatic diagnostic uploads and upstream feedback submissions are disabled. The upstream release scripts target Anomaly’s accounts. Do not run them to publish OpenWork.
+The apps use `com.makesmores.openwork.mobile` and store their credentials separately from OpenCode. Push delivery, automatic diagnostic uploads and upstream feedback submissions are disabled. The Xcode Cloud and store release instructions in the platform folders describe Anomaly’s accounts. Do not use those scripts to publish OpenWork.
 
 For Android, use JDK 17 and the Android SDK with platform 37.1 and build tools 37.0.0. From `android/`, run `./gradlew :app:assembleDebug` for a local build or `./gradlew :app:assembleRelease` for an unsigned APK. Use your own signing key for your builds.
 

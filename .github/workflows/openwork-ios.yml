@@ -29,7 +29,7 @@ jobs:
     env:
       DEVELOPER_DIR: ${{ matrix.sdk == 'iphonesimulator' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode_26.6.app/Contents/Developer' }}
     # A cold simulator builds the whole app twice (Release, then Debug for tests).
-    timeout-minutes: 85
+    timeout-minutes: ${{ matrix.sdk == 'iphonesimulator' && 165 || 85 }}
     strategy:
       fail-fast: false
       matrix:
@@ -44,6 +44,7 @@ jobs:
           install -m 755 .github/openwork/mac-sim-lease "$HOME/bin/mac-sim-lease"
           python3 ios/scripts/correct-check.py
           python3 ios/scripts/test-plans.py --check
+          python3 .github/openwork/test_verify_ios.py
       - name: Build and inspect the native app
         run: ~/bin/mac-sim-lease -- bash .github/openwork/build-ios.sh "${{ matrix.sdk }}"
       - name: Save the app, dependency versions and simulator evidence
