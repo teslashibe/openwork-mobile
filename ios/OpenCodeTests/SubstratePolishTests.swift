@@ -383,9 +383,13 @@ struct SubstratePolishTests {
 
   // MARK: What’s New vocabulary
 
+  // The App Store build compiles the Entries folder out (Project.swift), so
+  // there is no shipped entry to check there.
+  #if !APP_STORE
   @Test func breathPingCallSoundsUsesSessionVocabulary() {
     let entry = WhatsNewShipped.breathPingCallSounds
     #expect(entry.summary.contains("session"))
     #expect(!entry.summary.localizedCaseInsensitiveContains("conversation"))
   }
+  #endif
 }
