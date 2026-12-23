@@ -2,7 +2,7 @@
 
 Check a build on your laptop, answer your agent and switch to your desktop from the same phone
 
-**[Download the Android APK](https://github.com/teslashibe/openwork-mobile/releases/download/android/v0.1.0-preview.1/Smore-OpenWork-0.1.0-android.apk)** · [Release notes and checksum](https://github.com/teslashibe/openwork-mobile/releases/tag/android/v0.1.0-preview.1) · [OpenWork for Mac](https://makesmores.com/openwork/)
+**[Download the Android APK](https://github.com/teslashibe/openwork-mobile/releases/download/android/v0.1.0-preview.1/Smore-OpenWork-0.1.0-android.apk)** · [Release notes and checksum](https://github.com/teslashibe/openwork-mobile/releases/tag/android/v0.1.0-preview.1) · [OpenWork desktop downloads](https://makesmores.com/openwork/)
 
 OpenWork is a free, open source remote for [OpenWork](https://makesmores.com/openwork/) and [OpenCode](https://opencode.ai/mobile). Your sessions keep running on the computer where you started them. Pair each computer once, then tap its name to switch. You can keep your laptop on one version and try a newer one on your desktop.
 
