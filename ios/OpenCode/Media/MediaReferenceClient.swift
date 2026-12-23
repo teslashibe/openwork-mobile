@@ -55,8 +55,8 @@ nonisolated extension MediaReferenceClient: DependencyKey {
   static func live(
     directory: URL? = nil,
     maxDiskBytes: Int = MediaReferenceLoader.maxDiskBytes,
-    fetch: @escaping MediaReferenceLoader.Fetch = MediaReferenceLoader.liveFetch,
-    probe: @escaping MediaReferenceLoader.Probe = MediaReferenceLoader.liveProbe,
+    fetch: @escaping MediaReferenceLoader.Fetch = { try await MediaReferenceLoader.liveFetch(server: $0, hash: $1) },
+    probe: @escaping MediaReferenceLoader.Probe = { try await MediaReferenceLoader.liveProbe(server: $0, hash: $1) },
     notificationCenter: NotificationCenter = .default
   ) -> Self {
     Self(loader: MediaReferenceLoader(
@@ -146,8 +146,8 @@ actor MediaReferenceLoader: CoalescedLoaderActor {
     directory: URL?,
     maxDiskBytes: Int = MediaReferenceLoader.maxDiskBytes,
     persistsSizes: Bool = false,
-    fetch: @escaping Fetch = MediaReferenceLoader.liveFetch,
-    probe: @escaping Probe = MediaReferenceLoader.liveProbe,
+    fetch: @escaping Fetch = { try await MediaReferenceLoader.liveFetch(server: $0, hash: $1) },
+    probe: @escaping Probe = { try await MediaReferenceLoader.liveProbe(server: $0, hash: $1) },
     notificationCenter: NotificationCenter = .default
   ) {
     self.directory = directory
