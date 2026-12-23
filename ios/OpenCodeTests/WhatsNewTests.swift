@@ -550,6 +550,7 @@ struct WhatsNewTests {
     #expect(WhatsNewEntry.features.count >= 10)
     #expect(!WhatsNewEntry.developerFeatures.isEmpty)
     #expect(!WhatsNewEntry.smallerChanges.isEmpty)
+    #expect(entries.contains { $0.destination == .open(.themes) }, "Themes opens its page")
 #endif
     #expect(WhatsNewEntry.features.count + WhatsNewEntry.developerFeatures.count + WhatsNewEntry.smallerChanges.count == entries.count)
     #expect(!entries.contains { $0.id == "problem-reports" }, "Report a Problem is gone from the app")
@@ -583,7 +584,6 @@ struct WhatsNewTests {
         #expect(!text.isEmpty, "\(entry.id) types a prompt")
       }
     }
-    #expect(entries.contains { $0.destination == .open(.themes) }, "Themes opens its page")
   }
 }
 

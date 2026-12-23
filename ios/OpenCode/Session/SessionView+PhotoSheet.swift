@@ -111,7 +111,8 @@ extension SessionView {
     }
     .photosPicker(
       isPresented: $showsAllPhotos,
-      selection: Binding(get: { allPhotosSelection }, set: receiveAllPhotos),
+      // Passing the method directly crashes Swift 6.2 and 6.3 during Release code generation.
+      selection: Binding(get: { allPhotosSelection }, set: { receiveAllPhotos($0) }),
       maxSelectionCount: AttachmentPickerButton.maxPhotoSelection,
       selectionBehavior: .ordered,
       matching: store.supportsFileUploads ? .any(of: [.images, .videos]) : .images,

@@ -55,6 +55,7 @@ if [[ "$sdk" == iphonesimulator ]]; then
     PairingLinkNameTests ThemePaletteTests AppStoreBuildTests BrowserLinkPolicyTests WhatsNewTests ShareSenderTests
     FirstComputerPairingTests ServerSwitchingTests SelectedTranscriptCancellationTests
     ProjectIconTests P1server1Tests LinkPreviewStoreTests LinkPreviewStorePressureTests
+    ComposerAutocompleteTests VoicePreviewPlaybackTests InlinePhotoSelectionTests
   )
   selection=()
   for suite in "${suites[@]}"; do

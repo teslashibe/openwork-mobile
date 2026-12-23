@@ -1,5 +1,10 @@
 name: OpenWork iOS build
 on:
+  # Check changes on the fork before merge, then build the exact dev commit.
+  # Push events keep pull requests from other forks out of this build.
+  push:
+    branches: [dev, 'ios-*']
+    paths: ['ios/**', '.github/openwork/**', '.github/workflows/openwork-ios.yml']
   workflow_dispatch:
     inputs:
       host:
@@ -14,9 +19,15 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    if: github.repository == 'teslashibe/openwork-mobile' && github.ref == 'refs/heads/dev'
+    if: >-
+      github.repository == 'teslashibe/openwork-mobile' &&
+      (github.ref == 'refs/heads/dev' ||
+       (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/ios-')))
     # Project.swift excludes x86_64 from the simulator app. Intel can cross-compile for a device.
-    runs-on: ${{ matrix.sdk == 'iphoneos' && inputs.host == 'intel' && 'macos-26-intel' || 'macos-26' }}
+    # Use the macOS 15 Apple silicon pool for Simulator when macOS 26 is oversubscribed.
+    runs-on: ${{ matrix.sdk == 'iphonesimulator' && 'macos-15' || (github.event_name == 'push' || inputs.host == 'intel') && 'macos-26-intel' || 'macos-26' }}
+    env:
+      DEVELOPER_DIR: ${{ matrix.sdk == 'iphonesimulator' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode_26.6.app/Contents/Developer' }}
     # A cold simulator builds the whole app twice (Release, then Debug for tests).
     timeout-minutes: 85
     strategy:

@@ -385,12 +385,15 @@ enum RetryScopeProbe: Equatable {
   @Test func serverContactWakesOnlyThatServersWaiters() async {
     let contact = ServerContact()
     let woke = Mutex<[String]>([])
+    // Swift 6.2's region isolation refuses the Mutex captured into two addTask
+    // bodies; one @Sendable recorder formed up front carries the same appends.
+    let record: @Sendable (String) -> Void = { server in woke.withLock { $0.append(server) } }
     let mine = contact.answers(from: "a")
     let other = contact.answers(from: "b")
     let waiters = Task {
       await withTaskGroup(of: Void.self) { group in
-        group.addTask { for await _ in mine { woke.withLock { $0.append("a") }; return } }
-        group.addTask { for await _ in other { woke.withLock { $0.append("b") }; return } }
+        group.addTask { for await _ in mine { record("a"); return } }
+        group.addTask { for await _ in other { record("b"); return } }
         await group.next()
         group.cancelAll()
       }

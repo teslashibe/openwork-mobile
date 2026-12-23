@@ -420,7 +420,13 @@ struct SelectedTranscriptCancellationTests {
       cancelledTranscripts.value.filter { $0 == "other" }.count == 4
     })
     // The parent under the subagent stops its timers.
+    // TCA reports skipped received actions through withExpectedIssue even on an
+    // exhaustive store, which Swift Testing rolls up as Expected Failure. Take
+    // the file's non-exhaustive reporting for the skip, then restore exhaustive
+    // mode so deinit still checks everything else.
+    store.exhaustivity = .off(showSkippedAssertions: false)
     await store.skipReceivedActions(strict: false)
+    store.exhaustivity = .on
   }
 
   /// Verifies that `isInitialTranscriptInFlight` clears on every completion,
