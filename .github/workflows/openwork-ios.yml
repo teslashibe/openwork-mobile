@@ -1,57 +1,51 @@
-name: OpenWork iOS build
+name: OpenWork iOS Simulator on macOS 26
 on:
-  # Check changes on the fork before merge, then build the exact dev commit.
-  # Push events keep pull requests from other forks out of this build.
   push:
-    branches: [dev, 'ios-*']
-    paths: ['ios/**', '.github/openwork/**', '.github/workflows/openwork-ios.yml']
-  workflow_dispatch:
-    inputs:
-      host:
-        description: Hosted Mac for the device build (the simulator requires Apple silicon)
-        type: choice
-        options: [arm64, intel]
-        default: arm64
+    branches: [ios-sim-check]
 permissions:
   contents: read
 concurrency:
-  group: openwork-ios-${{ github.ref }}-${{ inputs.host }}
+  group: openwork-ios-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build:
-    if: >-
-      github.repository == 'teslashibe/openwork-mobile' &&
-      (github.ref == 'refs/heads/dev' ||
-       (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/ios-')))
-    # Project.swift excludes x86_64 from the simulator app. Intel can cross-compile for a device.
-    # Use the macOS 15 Apple silicon pool for Simulator when macOS 26 is oversubscribed.
-    runs-on: ${{ matrix.sdk == 'iphonesimulator' && 'macos-15' || (github.event_name == 'push' || inputs.host == 'intel') && 'macos-26-intel' || 'macos-26' }}
+    if: github.repository == 'teslashibe/openwork-mobile'
+    # Replay only the queued Simulator job, at the device build's exact source.
+    runs-on: macos-26
     env:
-      DEVELOPER_DIR: ${{ matrix.sdk == 'iphonesimulator' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode_26.6.app/Contents/Developer' }}
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+      SOURCE_SHA: 1668c88bb27c2b27e9c77c2758b4d8c60b887527
     # A cold simulator builds the whole app twice (Release, then Debug for tests).
-    timeout-minutes: ${{ matrix.sdk == 'iphonesimulator' && 165 || 85 }}
+    timeout-minutes: 165
     strategy:
       fail-fast: false
       matrix:
-        sdk: [iphoneos, iphonesimulator]
+        sdk: [iphonesimulator]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+          ref: ${{ env.SOURCE_SHA }}
       - name: Prepare a private build directory on the hosted Mac
         run: |
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          test "$(uname -m)" = arm64
+          git diff --exit-code
           mkdir -p "$HOME/bin"
           install -m 755 .github/openwork/mac-sim-lease "$HOME/bin/mac-sim-lease"
           python3 ios/scripts/correct-check.py
           python3 ios/scripts/test-plans.py --check
           python3 .github/openwork/test_verify_ios.py
       - name: Build and inspect the native app
-        run: ~/bin/mac-sim-lease -- bash .github/openwork/build-ios.sh "${{ matrix.sdk }}"
+        run: |
+          ~/bin/mac-sim-lease -- bash .github/openwork/build-ios.sh "${{ matrix.sdk }}"
+          git diff --exit-code HEAD
+          git rev-parse HEAD > out/source.txt
       - name: Save the app, dependency versions and simulator evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: openwork-${{ matrix.sdk }}-${{ github.sha }}
+          name: openwork-${{ matrix.sdk }}-${{ env.SOURCE_SHA }}
           path: out/
           retention-days: 7
           if-no-files-found: warn
