@@ -187,6 +187,13 @@ struct LabTraceWindow {
   private var window: UIWindow?
   private weak var element: UIView?
 
+  // Swift 6.2 makes the memberwise initializer private when any stored
+  // property is private; declare the two-parameter form every caller uses.
+  init(identifier: String, label: String) {
+    self.identifier = identifier
+    self.label = label
+  }
+
   var value: String? {
     get { element?.accessibilityValue }
     set { element?.accessibilityValue = newValue }
