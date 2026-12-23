@@ -322,13 +322,17 @@ actor VoiceDelegatorWorkspace {
 
     case "send_message":
       // One budget for the tool: finding the session, the pick, the prompt.
+      // Read the arguments before the budget call sends them off-actor;
+      // `text` holds its error until the session resolves, as before.
       let budget = RetryBudget(start.latency.total)
-      let session = try await budget.required { () throws(OpenCodeClientError) in try await target(arguments) }
       let delivery: OpenCodeDelivery = (arguments["delivery"] as? String) == "queue" ? .queue : .steer
       let attachCallLog = arguments["attach_call_log"] as? Bool ?? false
+      let text: Result<String, OpenCodeClientError>
+      do { text = .success(try Self.string(arguments, "text")) } catch { text = .failure(error) }
+      let session = try await budget.required { () throws(OpenCodeClientError) in try await target(arguments) }
       if delivery == .steer, let held = await heldByRequest(session, budget: budget) { return held }
       let outcome = try await send(
-        try Self.string(arguments, "text"),
+        try text.get(),
         to: session,
         delivery: delivery,
         attachCallLog: attachCallLog,
@@ -340,8 +344,8 @@ actor VoiceDelegatorWorkspace {
 
     case "send_call_log":
       let budget = RetryBudget(start.latency.total)
-      let session = try await budget.required { () throws(OpenCodeClientError) in try await target(arguments) }
       let instruction = Self.note(arguments) ?? "Inspect the attached voice call log from this call."
+      let session = try await budget.required { () throws(OpenCodeClientError) in try await target(arguments) }
       if let held = await heldByRequest(session, budget: budget) { return held }
       let outcome = try await send(instruction, to: session, delivery: .steer, attachCallLog: true, budget: budget)
       return Self.json([
@@ -364,6 +368,9 @@ actor VoiceDelegatorWorkspace {
         return Self.json(["error": failure.message, "screenshot_attached": false] as [String: Any])
       }
       let budget = RetryBudget(start.latency.total)
+      let attachAppLog = arguments["attach_app_log"] as? Bool == true
+      let attachCallLog = arguments["attach_call_log"] as? Bool ?? false
+      let feedback = (arguments["text"] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
       let session = try await budget.required { () throws(OpenCodeClientError) in try await target(arguments) }
       if let held = await heldByRequest(session, budget: budget) { return held }
       var appState = start.appState
@@ -371,13 +378,12 @@ actor VoiceDelegatorWorkspace {
       appState?.appearance = capture.appearance
       appState?.home = start.board()?.home
       let screenshot = OpenCodeOutgoingAttachment(data: capture.jpeg, mime: "image/jpeg", name: "screenshot.jpg")
-      let appLog = arguments["attach_app_log"] as? Bool == true ? VoiceAppLog.attachment(start.appLog()) : nil
-      let feedback = (arguments["text"] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+      let appLog = attachAppLog ? VoiceAppLog.attachment(start.appLog()) : nil
       let outcome = try await send(
         feedback.isEmpty ? "Look at the attached screenshot of the app." : feedback,
         to: session,
         delivery: .steer,
-        attachCallLog: arguments["attach_call_log"] as? Bool ?? false,
+        attachCallLog: attachCallLog,
         attachments: [screenshot] + (appLog.map { [$0] } ?? []),
         appState: appState,
         budget: budget
