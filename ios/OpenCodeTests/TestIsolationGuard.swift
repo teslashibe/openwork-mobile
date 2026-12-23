@@ -473,9 +473,16 @@ nonisolated enum TestIsolationGuard {
     let rank = String(format: "%08llx", hash & 0xFFFF_FFFF)
     let fileSuffix = loc.fileID.split(separator: "/", maxSplits: 1).last.map(String.init) ?? loc.fileID
     let syntheticLine = Int((hash >> 32) % 900_000) + 1
+    let filePath: String
+    #if compiler(>=6.3)
+    filePath = loc.filePath
+    #else
+    // Swift 6.2's Testing exposes the storage; the filePath getter lands in 6.3.
+    filePath = loc._filePath
+    #endif
     return Testing.SourceLocation(
       fileID: "OpenCodeTests/\(rank)-\(fileSuffix)",
-      filePath: loc.filePath,
+      filePath: filePath,
       line: syntheticLine,
       column: loc.column
     )
