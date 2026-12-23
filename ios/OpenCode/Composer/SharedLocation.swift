@@ -1,6 +1,6 @@
 import ComposableArchitecture
 import CoreLocation
-import MapKit
+@preconcurrency import MapKit
 import SwiftUI
 import Synchronization
 

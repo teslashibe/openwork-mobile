@@ -179,28 +179,28 @@ nonisolated enum TranscriptDragPayload: Equatable, Sendable {
           }
         }
         if file.kind == .text, !utType.conforms(to: .plainText) {
-          provider.registerDataRepresentation(forTypeIdentifier: UTType.utf8PlainText.identifier, visibility: .all) { completion in
+          provider.registerDataRepresentation(forTypeIdentifier: UTType.utf8PlainText.identifier, visibility: .all) { @Sendable completion in
             Self.runDetachedProgress { progress in
               do {
                 let url = try await coalesced.fetch()
                 let data = try Data(contentsOf: url, options: .mappedIfSafe)
                 progress.completedUnitCount = 100
-                completion(data, nil)
+                await completion(data, nil)
               } catch {
-                completion(Data(target.absolutePath.utf8), nil)
+                await completion(Data(target.absolutePath.utf8), nil)
               }
             }
           }
         }
         if !utType.conforms(to: .image) {
-          provider.registerDataRepresentation(forTypeIdentifier: UTType.fileURL.identifier, visibility: .ownProcess) { completion in
+          provider.registerDataRepresentation(forTypeIdentifier: UTType.fileURL.identifier, visibility: .ownProcess) { @Sendable completion in
             Self.runDetachedProgress { progress in
               do {
                 let url = try await coalesced.fetch()
                 progress.completedUnitCount = 100
-                completion(url.dataRepresentation, nil)
+                await completion(url.dataRepresentation, nil)
               } catch {
-                completion(nil, error)
+                await completion(nil, error)
               }
             }
           }
